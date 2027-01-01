@@ -11,6 +11,8 @@ Frank Schaefer and Frances Basbagill were married in Columbus, Ohio, on 11 July 
 | Joseph Basbagill | 1850 | Vescheim, Lorraine | 66 |
 | Elizabeth Seberig | 1858 | Miltenberg, Lower Franconia | 78 |
 
+Researched and compiled by **Martin Gallagher**, who also keeps these family trees: [Ancestry](https://www.ancestry.com/family-tree/tree/198177481/family), [Geneanet](https://gw.geneanet.org/martingallagher), [MyHeritage](https://www.myheritage.com/family-trees/gallagher/OYYV6OAJLMQTEFCJX5SGF7I3QKX34HI) and WikiTree ([Frank Schaefer](https://www.wikitree.com/wiki/Schaefer-4760), [Frances Basbagill](https://www.wikitree.com/wiki/Basbagill-1)).
+
 ## What is where
 
 | Folder | What it holds |
@@ -35,7 +37,7 @@ Each document starts with a few lines of facts between two `---`. Below them is 
 
 Pages of church registers are not copied here, because the archives do not allow it. The links lead to the pages themselves. Matricula and the Moselle and Bohemian archives are free. Archion and Ancestry charge.
 
-No living person is described here, apart from one daughter of Frank and Frances, who is named with the year of her birth.
+No living person is described here, apart from the compiler, who is named, and one daughter of Frank and Frances, who is named with the year of her birth.
 
 ## To change something
 

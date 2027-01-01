@@ -17,7 +17,7 @@ SITE = "The Schaefers and the Basbagills"
 lib = Library()
 esc = html.escape
 MARK = {"Documented": ("doc", "Documented: a record of the time says so"), "Probable": ("prob", "Probable: several records fit together"), "Tradition": ("trad", "Tradition: handed down in the family"), "Open": ("open", "Open: a lead, or the records disagree")}
-CHAPTERS = [(d["id"], re.sub(r"^\d-", "", d["id"]), d["title"]) for d in lib.story.values()]
+CHAPTERS = [(d["id"], re.sub(r"^\d-", "", d["id"]), d["title"]) for d in lib.story.values() if d["id"][0].isdigit()]
 SHORT = {"1-introduction": "Introduction", "2-overview": "Overview", "3-adam-schaefer": "Adam", "4-elisabeth-schneider": "Elisabeth", "5-joseph-basbagill": "Joseph", "6-elizabeth-seberig": "Elizabeth", "7-columbus": "Columbus", "8-frank-and-frances": "Frank & Frances"}
 mentioned = {}
 
@@ -160,6 +160,9 @@ def render(body, tx, chapter=""):
             rows = [[c.strip() for c in r.split("|")] for r in b.split("\n")[1:]]
             cell = lambda t, c: f"<{t}>{tx.inline(c)}</{t}>"
             out.append('<div class="scroll" tabindex="0"><table><thead><tr>' + "".join(cell("th", c) for c in rows[0]) + "</tr></thead><tbody>" + "".join("<tr>" + cell("th", r[0]) + "".join(cell("td", c) for c in r[1:]) + "</tr>" for r in rows[1:]) + "</tbody></table></div>")
+        elif b.startswith("@links"):
+            rows = [[c.strip() for c in r.split("|")] for r in b.split("\n")[1:]]
+            out.append('<div class="arms">' + "".join(f'<div><a class="arm right" href="{esc(u, True)}">{esc(n)}</a><p>{esc(t)}</p></div>' for n, u, t in rows) + "</div>")
         elif b.startswith("- "):
             out.append("<ul>" + "".join(f"<li>{tx.inline(x[2:])}</li>" for x in b.split("\n")) + "</ul>")
         else:
@@ -203,7 +206,7 @@ def write(path, title, main, tx=None, cls="", about=""):
 {main}
 {slips(tx) if tx else ""}
 </main>
-<footer><p><a href="documents.html">Documents to print</a> <a href="introduction.html#how-sure-we-are">How sure we are</a> <a href="pictures.html">Pictures and credits</a> <a href="https://github.com/MartinGallagher-code/SchaeferGenealogy">The files behind this site</a></p></footer>
+<footer><p class="by">Researched and compiled by <a href="about.html">Martin Gallagher</a></p><p><a href="about.html">About, and the family trees</a> <a href="documents.html">Documents to print</a> <a href="introduction.html#how-sure-we-are">How sure we are</a> <a href="pictures.html">Pictures and credits</a> <a href="https://github.com/MartinGallagher-code/SchaeferGenealogy">The files behind this site</a></p></footer>
 <div id="slip" role="dialog" aria-label="Record" hidden></div>
 <script src="site/site.js" defer></script>
 </body>
@@ -251,6 +254,7 @@ def front():
     main = f"""<div class="front">
 <h1>{esc(SITE)}</h1>
 <p class="lead">Frank Schaefer and Frances Basbagill were married in Columbus, Ohio, on 11 July 1928. These are the families of their four parents, who came from a Bavarian farm, a village in the Palatinate, a village in Lorraine and a boatmen’s town on the Main.</p>
+<p class="by">Researched and compiled by <a href="about.html">Martin Gallagher</a></p>
 </div>
 {street(lib)}
 <p class="caption">Frank and Frances live on the ground floor, their parents at the windows, their grandparents above. Each tile is an ancestor further back. Dark red is documented, pale red is probable, and the grey tiles are still blank. Every part of the houses can be opened.</p>
@@ -425,6 +429,13 @@ def picture_page():
     write("pictures.html", f"Pictures · {SITE}", main, None, "index")
 
 
+def about_page():
+    d = lib.story["about"]
+    body = re.sub(r"\[([^\]]+)\]\((https:[^)]+)\)", lambda m: f"LINK{m[1]}LINK{m[2]}LINK", d["body"])
+    body = re.sub(r"LINK(.+?)LINK(.+?)LINK", r'<a href="\2">\1</a>', render(body, Text()))
+    write("about.html", f"{d['title']} · {SITE}", f'<header class="lintel plain"><h1>{esc(d["title"])}</h1></header><div class="text">{body}</div>', None, "index", "Who made this history, and the family trees that go with it.")
+
+
 def document_page():
     docs = [("Parents-of-Frank-Schaefer-and-Frances-Basbagill.docx", "The whole history in one book"), ("Ancestry-of-Adam-Schaefer.docx", "Adam Schaefer"), ("Ancestry-of-Elisabeth-Schneider.docx", "Elisabeth Schneider"), ("Ancestry-of-Joseph-Basbagill.docx", "Joseph Basbagill"), ("Ancestry-of-Elizabeth-Seberig.docx", "Elizabeth Seberig")]
     li = "".join(f'<li><a href="documents/{f}">{esc(t)}</a> <small>Word, {os.path.getsize(os.path.join(ROOT, "documents", f)) / 1e6:.0f} MB</small></li>' for f, t in docs if os.path.exists(os.path.join(ROOT, "documents", f)))
@@ -437,7 +448,7 @@ def main():
     for d in ("pictures", "site", "documents"):
         shutil.copytree(os.path.join(ROOT, d), os.path.join(OUT, d), ignore=shutil.ignore_patterns("README.md"))
     open(os.path.join(OUT, ".nojekyll"), "w").close()
-    story_pages(), front(), people_page(), person_pages(), place_pages(), record_pages(), picture_page(), document_page()
+    story_pages(), front(), people_page(), person_pages(), place_pages(), record_pages(), picture_page(), document_page(), about_page()
     gedcom.write(lib, os.path.join(OUT, "schaefer-basbagill.ged"))
     print(sum(len(f) for _, _, f in os.walk(OUT)), "files in", OUT)
 
