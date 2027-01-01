@@ -4,8 +4,7 @@ wife: maria-margaretha-1720
 married: 17 January 1747
 place: Mönchberg
 standing: Documented
-children: franz-weis-1760
-also: They had at least three other sons: Franz Anton, baptised in 1748, Johann Wendelin, who was killed by a falling rock in 1770, aged 14, and Joseph, who married in 1779.
+children: franz-anton-weis-1748 johann-wendelin-weis-1756 franz-weis-1760 joseph-weis-1779
 ---
 
 # Johann Weis and Maria Margaretha (probably Reinfurt)
@@ -16,4 +15,7 @@ He was 29 and she was 26 {MOE-3267.5}. Two couples were married at Mönchberg th
 
 ## Children
 
+- [Franz Anton Weis](../people/seberig/franz-anton-weis-1748.md)
+- [Johann Wendelin Weis](../people/seberig/johann-wendelin-weis-1756.md)
 - [Franz Weis](../people/seberig/franz-weis-1760.md)
+- [Joseph Weis](../people/seberig/joseph-weis-1779.md)

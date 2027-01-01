@@ -4,8 +4,7 @@ wife: anne-marie-roos-1745
 married: 22 June 1745
 place: Vescheim
 standing: Probable
-children: pierre-montweiler-1745
-also: Another son was Ludwig, who married Catharina Rohr at Vescheim in 1771.
+children: pierre-montweiler-1745 ludwig-montweiler-1771
 ---
 
 # Jean Pierre Montweiler and Anne Marie Roos
@@ -17,5 +16,4 @@ The groom was the widower of Jeanne Bris, whom he had married on 30 December 174
 ## Children
 
 - [Pierre Montweiler](../people/basbagill/pierre-montweiler-1745.md)
-
-Another son was Ludwig, who married Catharina Rohr at Vescheim in 1771.
+- [Ludwig Montweiler](../people/basbagill/ludwig-montweiler-1771.md)

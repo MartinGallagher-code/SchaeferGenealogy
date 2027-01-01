@@ -4,8 +4,7 @@ wife: maria-eva-doerr-1761
 married: February 1797
 place: Miltenberg
 standing: Documented
-children: philipp-joseph-seberich-1798
-also: A second son, Johann Joseph, was born on 7 January 1804. He was a shipwright, and married Barbara Backmann in 1830 and Eva Theresia Hartig in 1836.
+children: philipp-joseph-seberich-1798 johann-joseph-seberich-1804
 ---
 
 # Franz Anton Seberich the younger and Maria Eva Doerr
@@ -17,3 +16,4 @@ He was 24, and his father was dead. The register of her death makes her about el
 ## Children
 
 - [Philipp Joseph Seberich](../people/seberig/philipp-joseph-seberich-1798.md)
+- [Johann Joseph Seberich](../people/seberig/johann-joseph-seberich-1804.md)

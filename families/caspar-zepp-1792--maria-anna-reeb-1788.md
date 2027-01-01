@@ -4,8 +4,7 @@ wife: maria-anna-reeb-1788
 married: 17 July 1814
 place: Rockenhausen
 standing: Documented
-children: maria-philippina-zepp-1815
-also: Their other known children were Jacob (born 1820, died 1886) and Elisabetha (born 1826).
+children: maria-philippina-zepp-1815 jacob-zepp-1820 elisabetha-zepp-1826
 ---
 
 # Caspar Zepp and Maria Anna Reeb
@@ -17,5 +16,5 @@ The banns were read at Katzenbach on 3 and 10 July 1814. He was 22 and she was 2
 ## Children
 
 - [Maria Philippina Zepp](../people/schneider/maria-philippina-zepp-1815.md)
-
-Their other known children were Jacob (born 1820, died 1886) and Elisabetha (born 1826).
+- [Jacob Zepp](../people/schneider/jacob-zepp-1820.md)
+- [Elisabetha Zepp](../people/schneider/elisabetha-zepp-1826.md)

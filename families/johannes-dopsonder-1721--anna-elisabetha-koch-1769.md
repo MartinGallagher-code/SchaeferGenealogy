@@ -4,8 +4,7 @@ wife: anna-elisabetha-koch-1769
 married: 19 February 1754
 place: Gundersweiler
 standing: Probable
-children: anna-margaretha-dopsonder-1755
-also: Their other children were Anna Catharina (1760) and Johann Jacob (1767).
+children: anna-margaretha-dopsonder-1755 anna-catharina-dopsonder-1760 johann-jacob-dopsonder-1767
 ---
 
 # Johannes Dopsonder and Anna Elisabetha Koch
@@ -17,5 +16,5 @@ She was of Gundersweiler. He came from another village, whose name is hard to re
 ## Children
 
 - [Anna Margaretha Dopsonder](../people/schneider/anna-margaretha-dopsonder-1755.md)
-
-Their other children were Anna Catharina (1760) and Johann Jacob (1767).
+- [Anna Catharina Dopsonder](../people/schneider/anna-catharina-dopsonder-1760.md)
+- [Johann Jacob Dopsonder](../people/schneider/johann-jacob-dopsonder-1767.md)

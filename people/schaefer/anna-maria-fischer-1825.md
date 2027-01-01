@@ -2,8 +2,9 @@
 name: Anna Maria Fischer
 line: schaefer
 standing: Documented
-born: 16 December 1825
-died: 6 November 1902
+born: 16 December 1825, Hammelburg
+died: 6 November 1902, Untererthal
+sex: f
 sibling_of: katharina-fischer-1822
 ---
 

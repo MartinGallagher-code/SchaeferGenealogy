@@ -2,7 +2,7 @@
 husband: sebastian-schmitt-1689
 wife: anna-margaretha-1755
 standing: Probable
-children: martin-schmitt-1723
+children: anna-maria-schmitt-1715 martin-schmitt-1723 maria-eva-schmitt-1746
 ---
 
 # Sebastian Schmitt and Anna Margaretha
@@ -11,4 +11,6 @@ The marriage is not in the book of Mönchberg. From about 1688 to 1709 marriages
 
 ## Children
 
+- [Anna Maria Schmitt](../people/seberig/anna-maria-schmitt-1715.md)
 - [Martin Schmitt](../people/seberig/martin-schmitt-1723.md)
+- [Maria Eva Schmitt](../people/seberig/maria-eva-schmitt-1746.md)

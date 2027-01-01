@@ -2,7 +2,8 @@
 name: Carl Joseph Weis
 line: seberig
 standing: Documented
-born: February 1787
+born: February 1787, Mönchberg
+sex: m
 sibling_of: valentin-weis-1789
 ---
 

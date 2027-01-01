@@ -2,8 +2,9 @@
 name: Clara Barbara Seberich
 line: seberig
 standing: Documented
-born: 21 June 1825
+born: 21 June 1825, Miltenberg
 died: 2 December 1826
+sex: f
 sibling_of: martin-joseph-seberich-1823
 ---
 

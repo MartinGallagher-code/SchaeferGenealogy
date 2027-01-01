@@ -2,8 +2,7 @@
 husband: melchior-schneider-1717
 wife: gertrud
 standing: Probable
-children: philipp-schneider-1757
-also: Their other known children were Urban, who married in 1775, and Elisabetha (1762).
+children: urban-schneider-1775 philipp-schneider-1757 elisabetha-schneider-1762
 ---
 
 # Melchior Schneider and Gertrud
@@ -12,6 +11,6 @@ Their marriage has not been found. They were of Winterthal in 1762 {ROCC-326721.
 
 ## Children
 
+- [Urban Schneider](../people/schneider/urban-schneider-1775.md)
 - [Philipp Schneider](../people/schneider/philipp-schneider-1757.md)
-
-Their other known children were Urban, who married in 1775, and Elisabetha (1762).
+- [Elisabetha Schneider](../people/schneider/elisabetha-schneider-1762.md)

@@ -5,7 +5,7 @@ region: lorraine
 volume: 9 NUM/712EC2
 holds: civil registers of Vescheim 1833-1871
 kept_by: Archives départementales de la Moselle, Saint-Julien-lès-Metz. On archives57.com, free.
-entries: 15
+entries: 17
 ---
 
 # Vescheim, 9 NUM/712EC2
@@ -129,3 +129,19 @@ Deaths 1842, nos. 5 and 8, view 132. Read 12 Dec 2026.
 > Marie, aged four, died on 28 January, and Antoine, aged three months, on 1 February: children of Antoine Schneider and Marie Hinschberger.
 
 <https://www.archives57.com/ark:/23948/1449736.1829239/dao/0/132>
+
+## VES-EC2.16
+
+Births 1836, no. 10, view 40. Read 26 Nov 2026.
+
+> Marie Barbe, born 15 September 1836, daughter of Antoine Hinsperger, 40, farmer, and his wife Barbe Baspagil, 35.
+
+<https://www.archives57.com/ark:/23948/1449736.1829239/dao/0/40>
+
+## VES-EC2.17
+
+Births 1839, no. 12, view 85; 1841; and 1845, no. 11, view 162. Read 12 Dec 2026.
+
+> Children of Nicolas Schneider, weaver, and Marguerite Ambri: Catherine, 31 August 1839; Jean Pierre, 26 June 1841; Jacques, 29 July 1845.
+
+<https://www.archives57.com/ark:/23948/1449736.1829239/dao/0/85>

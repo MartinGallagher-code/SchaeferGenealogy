@@ -2,7 +2,8 @@
 name: Franz Schneider
 line: schneider
 standing: Documented
-born: 9 November 1865
+born: 9 November 1865, Katzenbach
+sex: m
 sibling_of: elisabeth-schneider-1862
 ---
 

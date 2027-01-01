@@ -4,8 +4,7 @@ wife: magdalene-berendorffer-1794
 married: 2 May 1741
 place: Brouviller
 standing: Documented
-children: antoine-schneider-1753
-also: Another son was Melchior, born about 1744.
+children: melchior-schneider-1744 antoine-schneider-1753
 ---
 
 # Antoine Schneider the elder and Magdalene Berendorffer
@@ -16,6 +15,5 @@ The groom was a widower. The priest of Vescheim had given him leave to marry at 
 
 ## Children
 
+- [Melchior Schneider](../people/basbagill/melchior-schneider-1744.md)
 - [Antoine Schneider](../people/basbagill/antoine-schneider-1753.md)
-
-Another son was Melchior, born about 1744.

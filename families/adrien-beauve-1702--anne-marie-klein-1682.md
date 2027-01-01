@@ -4,8 +4,8 @@ wife: anne-marie-klein-1682
 married: 30 July 1702
 place: Mittelbronn
 standing: Probable
-children: anne-marie-boffe-1703
-also: Other children were Christine (1706), Antonin (1708) and Gertrude (1711). Adrien also had a daughter Marguerite (1701) with his first wife.
+children: anne-marie-boffe-1703 christine-beauve-1706 antonin-beauve-1708 gertrude-beauve-1711
+half: marguerite-beauve-1701
 ---
 
 # Adrien Beauve and Anne Marie Klein
@@ -16,6 +16,8 @@ The groom was the widower of Marie Bourgeois, who had died six months before. Th
 
 ## Children
 
+- [Marguerite Beauve](../people/basbagill/marguerite-beauve-1701.md) (by another marriage)
 - [Anne Marie Boffe (Beauve)](../people/basbagill/anne-marie-boffe-1703.md)
-
-Other children were Christine (1706), Antonin (1708) and Gertrude (1711). Adrien also had a daughter Marguerite (1701) with his first wife.
+- [Christine Beauve](../people/basbagill/christine-beauve-1706.md)
+- [Antonin Beauve](../people/basbagill/antonin-beauve-1708.md)
+- [Gertrude Beauve](../people/basbagill/gertrude-beauve-1711.md)

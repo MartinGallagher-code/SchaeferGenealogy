@@ -4,8 +4,7 @@ wife: maria-anna-hagel-1753
 married: 27 January 1782
 place: Mönchberg
 standing: Documented
-children: franz-anton-weis-1784 carl-joseph-weis-1787 valentin-weis-1789 dorothea-weis-1799
-also: Their first child, Anna Regina, died aged 13 days and was buried on 14 January 1783.
+children: anna-regina-weis-1783 franz-anton-weis-1784 carl-joseph-weis-1787 valentin-weis-1789 dorothea-weis-1799
 ---
 
 # Franz Weis and Maria Anna Hagel
@@ -16,6 +15,7 @@ Both were of Mönchberg. His parents and her mother were dead. The witnesses wer
 
 ## Children
 
+- [Anna Regina Weis](../people/seberig/anna-regina-weis-1783.md)
 - [Franz Anton Weis](../people/seberig/franz-anton-weis-1784.md)
 - [Carl Joseph Weis](../people/seberig/carl-joseph-weis-1787.md)
 - [Valentin Weis](../people/seberig/valentin-weis-1789.md)

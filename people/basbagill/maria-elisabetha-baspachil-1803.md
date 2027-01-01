@@ -2,9 +2,11 @@
 name: Maria Elisabetha Baspachil
 line: basbagill
 standing: Documented
-born: 29 April 1803
+born: 29 April 1803, Vescheim
+sex: f
 sibling_of: joseph-basbagil-1821
 half: yes
+father: joseph-baspachil-1769
 ---
 
 # Maria Elisabetha Baspachil

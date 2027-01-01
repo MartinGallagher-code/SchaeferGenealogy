@@ -2,8 +2,7 @@
 husband: andreas-scheidel
 wife: maria-elisabetha
 standing: Probable
-children: christoph-scheidel-1733
-also: Their other children were Johann Gregorius (1728), Johann Andreas (1730), Maria Agnes (1735) and Valentin (1737).
+children: johann-gregorius-scheidel-1728 johann-andreas-scheidel-1730 christoph-scheidel-1733 maria-agnes-scheidel-1735 valentin-scheidel-1737
 ---
 
 # Andreas Scheidel and Maria Elisabetha, wife of Andreas Scheidel
@@ -12,6 +11,8 @@ The marriage has not been found. Five children were baptised from the Reiterhof 
 
 ## Children
 
+- [Johann Gregorius Scheidel](../people/schneider/johann-gregorius-scheidel-1728.md)
+- [Johann Andreas Scheidel](../people/schneider/johann-andreas-scheidel-1730.md)
 - [Christoph Scheidel](../people/schneider/christoph-scheidel-1733.md)
-
-Their other children were Johann Gregorius (1728), Johann Andreas (1730), Maria Agnes (1735) and Valentin (1737).
+- [Maria Agnes Scheidel](../people/schneider/maria-agnes-scheidel-1735.md)
+- [Valentin Scheidel](../people/schneider/valentin-scheidel-1737.md)

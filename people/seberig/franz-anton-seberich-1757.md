@@ -2,9 +2,11 @@
 name: Franz Anton Seberich (the second)
 line: seberig
 standing: Documented
-born: 19 September 1757
+born: 19 September 1757, Miltenberg
+sex: m
 sibling_of: franz-anton-seberich-the-younger-1772
 half: yes
+father: franz-anton-seberich-the-elder-1716
 ---
 
 # Franz Anton Seberich (the second)

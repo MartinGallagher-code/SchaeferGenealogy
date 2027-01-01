@@ -1,12 +1,12 @@
 ---
 code: OH-SERVICE
-title: Army service in the First World War
+title: Military service
 region: ohio
 kept_by: State of Ohio and National Archives (US). On Ancestry.
-entries: 2
+entries: 3
 ---
 
-# Army service in the First World War
+# Military service
 
 ## OH-SERVICE.1
 
@@ -19,3 +19,9 @@ Official Roster of Ohio Soldiers, Sailors and Marines in the World War, 1917-18,
 World War I draft registration card, Draft Board 1, Columbus, 1917-18, Arthur John Schaefer. Ancestry. Read 15 Sep 2026.
 
 > Born 26 November 1891, of 757 Germania Street; medium height and build, dark hair, brown eyes.
+
+## OH-SERVICE.3
+
+Service after 1945: U.S. Veterans' Gravesites, Fort Custer National Cemetery, Augusta, Michigan, section P1, plot 230; and the Department of Veterans Affairs death file (BIRLS). Ancestry (index entries). Read 15 Sep 2026.
+
+> Mary Schaefer Randall, airman first class, United States Air Force, Korean War period; a veteran in her own right. Richard Arthur Schaefer, born 7 January 1933, died 11 June 1999; enlisted in the army on 3 January 1955, discharged on 19 December 1956.

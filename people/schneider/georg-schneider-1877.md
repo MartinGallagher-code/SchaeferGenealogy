@@ -2,7 +2,8 @@
 name: Georg Schneider
 line: schneider
 standing: Documented
-born: 30 August 1877
+born: 30 August 1877, Katzenbach
+sex: m
 sibling_of: elisabeth-schneider-1862
 ---
 

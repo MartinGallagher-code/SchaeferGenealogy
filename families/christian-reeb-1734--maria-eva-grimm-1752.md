@@ -4,8 +4,7 @@ wife: maria-eva-grimm-1752
 married: 28 April 1772
 place: Katzenbach
 standing: Documented
-children: maria-anna-reeb-1788
-also: Their other known children were Christian (1781), Maria Elisabetha (1783) and Johannes (1786).
+children: christian-reeb-1781 maria-elisabetha-reeb-1783 johannes-reeb-1786 maria-anna-reeb-1788
 ---
 
 # Christian Reeb and Maria Eva Grimm
@@ -16,6 +15,7 @@ He was single and she was a widow, called Müller after her first husband. Wilhe
 
 ## Children
 
+- [Christian Reeb](../people/schneider/christian-reeb-1781.md)
+- [Maria Elisabetha Reeb](../people/schneider/maria-elisabetha-reeb-1783.md)
+- [Johannes Reeb](../people/schneider/johannes-reeb-1786.md)
 - [Maria Anna Reeb](../people/schneider/maria-anna-reeb-1788.md)
-
-Their other known children were Christian (1781), Maria Elisabetha (1783) and Johannes (1786).

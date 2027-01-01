@@ -5,7 +5,7 @@ region: lorraine
 volume: 9 NUM/472ED/GG1
 holds: parish register of Mittelbronn 1679-1708
 kept_by: Archives départementales de la Moselle, Saint-Julien-lès-Metz. On archives57.com, free.
-entries: 14
+entries: 15
 ---
 
 # Mittelbronn, 9 NUM/472ED/GG1
@@ -119,5 +119,13 @@ Burials, July 1700 and January 1704, view 70 and 72. Read 29 Sep 2026.
 Marriages 1697, view 61. Read 29 Sep 2026.
 
 > 'Jean Vasserode, mayor of the place' is a witness at a wedding.
+
+<https://www.archives57.com/ark:/23948/1357089.1826231/dao/0/61>
+
+## MIT-GG1.15
+
+Marriages, about 1696, view 61. Read 30 Sep 2026.
+
+> Jean Claude François Dubourg, son of Pierre, of Phalsbourg, and Marie, daughter of Nicolas Lhuillier of Mittelbronn. Nicolas Lhuillier was a witness.
 
 <https://www.archives57.com/ark:/23948/1357089.1826231/dao/0/61>

@@ -2,7 +2,8 @@
 name: Joseph Anton Späth
 line: seberig
 standing: Documented
-born: 31 August 1789
+born: 31 August 1789, Miltenberg
+sex: m
 sibling_of: maria-juliana-spaeth-1794
 ---
 

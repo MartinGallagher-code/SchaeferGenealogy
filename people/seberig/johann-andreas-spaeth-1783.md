@@ -2,8 +2,9 @@
 name: Johann Andreas Späth
 line: seberig
 standing: Documented
-born: April 1783
+born: April 1783, Miltenberg
 died: 6 July 1807
+sex: m
 sibling_of: maria-juliana-spaeth-1794
 ---
 

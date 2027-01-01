@@ -2,10 +2,12 @@
 name: Charlotte Schneider
 line: schneider
 standing: Documented
-born: 14 December 1818
+born: 14 December 1818, Würzweiler
 died: 1891
+sex: f
 sibling_of: johann-ludwig-schneider-1827
 half: yes
+father: johann-urban-schneider-1794
 ---
 
 # Charlotte Schneider

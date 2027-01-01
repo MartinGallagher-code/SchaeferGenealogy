@@ -2,6 +2,7 @@
 name: Anne Marie Baspachil
 line: basbagill
 standing: Documented
+sex: f
 sibling_of: joseph-basbagil-1821
 ---
 

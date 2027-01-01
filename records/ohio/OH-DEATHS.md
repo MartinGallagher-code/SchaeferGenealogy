@@ -3,7 +3,7 @@ code: OH-DEATHS
 title: Ohio death certificates and index
 region: ohio
 kept_by: State of Ohio. On FamilySearch and Ancestry.
-entries: 15
+entries: 18
 ---
 
 # Ohio death certificates and index
@@ -123,5 +123,29 @@ State of Ohio, certificate of death, file no. 30132, Mary B. Seberig, Columbus, 
 State of Ohio, death record for 1985, certificate no. 004468, and the national index of Find a Grave. Ancestry, collections 5763 and 60525 (index entries). Read 13 Sep 2026.
 
 > Harriet Nairn, widow, 85, of Worthington, died 11 January 1985 at Newark, Licking County. Buried at New Lexington, Perry County.
+
+<https://www.ancestry.com/search/collections/5763/>
+
+## OH-DEATHS.16
+
+State of Ohio, certificate of death, file no. 2311, Francis William Schaefer, Columbus, 29 January 1931. FamilySearch, 'Ohio, Deaths, 1908-1953', 1931, image 2552 of 3,519. Read 4 Nov 2026.
+
+> Born 31 October 1930, died 29 January 1931 at 757 Stewart Avenue of influenza, aged 2 months and 29 days. Father Frank L. Schaefer, mother Frances C. Basbagill, both born at Columbus. The informant was the father. Buried at St. Joseph Cemetery on 30 January 1931.
+
+<https://www.familysearch.org/ark:/61903/1:1:X8QC-BDL>
+
+## OH-DEATHS.17
+
+State of Ohio, certificate of death, no. 30246, Robert J. Schaefer, Columbus, 13 May 1935. FamilySearch, 'Ohio, Deaths, 1908-1953', 1935, image 815 of 3,282. Read 4 Nov 2026.
+
+> Born 20 February 1934, died 13 May 1935 at Children's Hospital, Columbus, after an infection of both ears, aged 1 year, 2 months and 23 days. Of 757 Stewart Avenue. Father Frank L. Schaefer, mother Frances Basbagill (the spelling is hard to read), both born at Columbus. The informant was the father. Buried at St. Joseph on 15 May 1935.
+
+<https://www.familysearch.org/ark:/61903/1:1:XZVD-DSN>
+
+## OH-DEATHS.18
+
+State of Ohio, death records: 1978, certificate no. 002526, and 1999, certificate no. 050759. Ancestry, collection 5763 (index entries). Read 15 Sep 2026.
+
+> Fred C. Schaefer, 41, died at home in Columbus on 7 January 1978. Richard Arthur Schaefer died on 11 June 1999 in Licking County, aged 66; he had served in the army.
 
 <https://www.ancestry.com/search/collections/5763/>

@@ -38,6 +38,7 @@ if (q) {
     let n = 0;
     for (const [el, t] of bells) { const on = words.every((w) => t.includes(w)); el.hidden = !on; el.style.display = on ? "" : "none"; n += on; }
     for (const part of document.querySelectorAll(".panel-of-bells")) part.hidden = words.length > 0 && ![...part.querySelectorAll(".bell")].some((el) => !el.hidden);
+    for (const few of document.querySelectorAll(".bells, .kin > div")) { const on = [...few.querySelectorAll(".bell")].some((el) => !el.hidden); few.hidden = !on; few.style.display = on ? "" : "none"; if (few.previousElementSibling && few.previousElementSibling.tagName === "H3") few.previousElementSibling.hidden = !on; }
     document.getElementById("found").textContent = words.length ? `${n} found` : "";
   });
 }

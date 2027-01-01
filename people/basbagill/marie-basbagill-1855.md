@@ -2,7 +2,8 @@
 name: Marie Basbagill
 line: basbagill
 standing: Documented
-born: 28 May 1855
+born: 28 May 1855, Vescheim
+sex: f
 sibling_of: joseph-basbagill-1850
 ---
 

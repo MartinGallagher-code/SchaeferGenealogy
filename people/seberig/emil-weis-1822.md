@@ -2,7 +2,8 @@
 name: Emil Weis
 line: seberig
 standing: Documented
-born: 21 January 1822
+born: 21 January 1822, Mönchberg
+sex: m
 sibling_of: maria-theresia-weis-1834
 ---
 

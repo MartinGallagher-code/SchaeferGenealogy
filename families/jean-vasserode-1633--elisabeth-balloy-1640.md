@@ -2,8 +2,7 @@
 husband: jean-vasserode-1633
 wife: elisabeth-balloy-1640
 standing: Probable
-children: marie-vasserode-1674
-also: Another daughter was Elisabeth (1681).
+children: marie-vasserode-1674 elisabeth-vasserode-1681
 ---
 
 # Jean Vasserode and Elisabeth Balloy
@@ -13,5 +12,4 @@ They had a daughter Elisabeth baptised at Mittelbronn in June 1681 {LUT-1.2}. Ma
 ## Children
 
 - [Marie Vasserode](../people/basbagill/marie-vasserode-1674.md)
-
-Another daughter was Elisabeth (1681).
+- [Elisabeth Vasserode](../people/basbagill/elisabeth-vasserode-1681.md)

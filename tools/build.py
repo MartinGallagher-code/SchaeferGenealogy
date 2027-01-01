@@ -254,6 +254,7 @@ def story_pages():
 
 def front():
     n = sum(1 for p in lib.people.values() if numbers(p))
+    kin = sum(1 for p in lib.people.values() if p.get("sibling_of") and p["line"] != CHILDREN)
     main = f"""<div class="front">
 <h1>{esc(SITE)}</h1>
 <p class="lead">Frank Schaefer and Frances Basbagill were married in Columbus, Ohio, on 11 July 1928. These are the families of their four parents, who came from a Bavarian farm, a village in the Palatinate, a village in Lorraine and a boatmen’s town on the Main.</p>
@@ -262,7 +263,7 @@ def front():
 {street(lib)}
 <p class="caption">Frank and Frances live on the ground floor, their parents at the windows, their grandparents above. Each tile is an ancestor further back. Dark red is documented, pale red is probable, and the grey tiles are still blank. Every part of the houses can be opened.</p>
 <div class="text front-text">
-<p>{n} ancestors are known by now. The oldest date is 1567, when a boy named Georg Schellenberger was baptised at Lohr on the Main. Most of them were farmers, weavers, boatmen, labourers and craftsmen, and what is known about them comes from the priests who baptised, married and buried them.</p>
+<p>{n} ancestors are known by now, and {kin} of their brothers and sisters. The oldest date is 1567, when a boy named Georg Schellenberger was baptised at Lohr on the Main. Most of them were farmers, weavers, boatmen, labourers and craftsmen, and what is known about them comes from the priests who baptised, married and buried them.</p>
 <p class="go"><a class="arm right" href="introduction.html"><small>begin with</small>The introduction</a></p>
 </div>
 <section class="doors">
@@ -280,21 +281,21 @@ def bell(p):
 
 
 def people_page():
-    main = '<header class="lintel plain"><h1>People</h1></header><p class="text lone">The names are set out like the bells of four houses. The blue number is a person’s place in the family: number 1 is the one whose family it is, a father has twice his child’s number, and a mother one more. Below each house are brothers and sisters, who have no number.</p><p class="find"><label for="q">Find a name</label><input id="q" type="search" autocomplete="off"><output id="found"></output></p>'
+    main = '<header class="lintel plain"><h1>People</h1></header><p class="text lone">The names are set out like the bells of four houses. The blue number is a person’s place in the family: number 1 is the one whose family it is, a father has twice his child’s number, and a mother one more. Below each house are the brothers and sisters of the people in it, who have no number.</p><p class="find"><label for="q">Find a name</label><input id="q" type="search" autocomplete="off"><output id="found"></output></p>'
     for key, who in [(CHILDREN, "Frank and Frances")] + list(LINES.items()):
         mine = [p for p in lib.people.values() if p["line"] == key]
+        near = {}
+        for p in mine:
+            if p.get("sibling_of"):
+                near.setdefault(p["sibling_of"], []).append(p)
+        age = lambda p: year(p.get("born")) or year(p.get("died")) or 9999
         if key == CHILDREN:
-            couple = sorted((p for p in mine if not p.get("sibling_of")), key=lambda p: p["sex"], reverse=True)
-            main += f'<section class="panel-of-bells"><h2 class="beam" id="{key}"><span>{who}</span></h2>{chips(couple)}'
-            for q in couple:
-                near = sorted((p for p in mine if p.get("sibling_of") == q["id"]), key=lambda p: year(p.get("born")) or 9999)
-                if near:
-                    main += f"<h3>{esc(q['name'].split()[0])}’s brothers and sisters</h3>{chips(near)}"
-            main += "</section>"
+            couple = [lib.people[i] for i in ("frank-schaefer-1893", "frances-basbagill-1901")]
+            main += f'<section class="panel-of-bells"><h2 class="beam" id="{key}"><span>{who}</span></h2>{chips(couple)}<h3>Their children</h3>' + chips(sorted((p for p in mine if p.get("father") == couple[0]["id"]), key=age))
+            main += "".join(f"<h3>{esc(q['name'].split()[0])}’s brothers and sisters</h3>{chips(sorted(near[q['id']], key=age))}" for q in couple) + "</section>"
             continue
         first = sorted((p for p in mine if numbers(p)), key=lambda p: numbers(p)[0])
-        rest = sorted((p for p in mine if not numbers(p)), key=lambda p: year(p.get("born")) or 9999)
-        main += f'<section class="panel-of-bells {key}"><h2 class="beam" id="{key}"><span>{esc(who)}</span></h2>{chips(first)}<h3>Brothers and sisters</h3>{chips(rest)}</section>'
+        main += f'<section class="panel-of-bells {key}"><h2 class="beam" id="{key}"><span>{esc(who)}</span></h2>{chips(first)}<h3>Brothers and sisters</h3><dl class="kin">' + "".join(f'<div><dt><a href="people/{q["id"]}.html">{esc(q["name"])}</a> <small>{esc(life(q))}</small></dt><dd>{chips(sorted(near[q["id"]], key=age))}</dd></div>' for q in first if q["id"] in near) + "</dl></section>"
     write("people.html", f"People · {SITE}", main, None, "index")
 
 
@@ -326,10 +327,6 @@ def wedding(family):
 
 
 def person_pages():
-    brothers = {}
-    for p in lib.people.values():
-        if p.get("sibling_of"):
-            brothers.setdefault(p["sibling_of"], []).append(p)
     for p in lib.people.values():
         tx = Text(p["line"])
         tx.names = {}
@@ -355,16 +352,16 @@ def person_pages():
                 main += f"<h3>{'The marriage with ' + esc(other['name']) if other else 'The marriage'}</h3>" + render(words, tx)
         if p["id"] in mentioned:
             main += "<h3>In the story</h3><p>" + ", ".join(f'<a href="{s}.html">{esc(next(t for c, x, t in CHAPTERS if x == s))}</a>' for s in mentioned[p["id"]]) + "</p>"
-        main += "</div>" + small_tree(of if of and not p.get("half") and False else p)
+        main += "</div>" + small_tree(p)
         kids = [lib.people[c] for f, _ in p["marriages"] for c in f.get("children", "").split() if c in lib.people]
         if kids:
             main += f'<h2 class="beam"><span>{"Children" if len(kids) > 1 else "Child"}</span></h2>{chips(dict((k["id"], k) for k in kids).values())}'
         for f, _ in p["marriages"]:
             if f.get("also"):
                 main += f'<p class="text lone">{esc(f["also"])}</p>'
-        sib = brothers.get(p["id"], []) if not of else [x for x in brothers.get(of["id"], []) + [of] if x["id"] != p["id"]]
-        if sib:
-            main += f'<h2 class="beam"><span>Brothers and sisters</span></h2>{chips(sorted(sib, key=lambda x: year(x.get("born")) or 9999))}'
+        for title, group in zip(("Brothers and sisters", "Half-brothers and half-sisters"), lib.siblings(p)):
+            if group:
+                main += f'<h2 class="beam"><span>{title}</span></h2>{chips(group)}'
         write(f"people/{p['id']}.html", f"{p['name']} · {SITE}", main, tx, "entry", f"{p['name']}, {life(p)}")
 
 

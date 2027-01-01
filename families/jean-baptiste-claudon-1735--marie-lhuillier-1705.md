@@ -4,8 +4,8 @@ wife: marie-lhuillier-1705
 married: 13 January 1728
 place: Mittelbronn
 standing: Probable
-children: dominique-claudon-1735
-also: Another son was Jean Baptiste, who died in 1745 aged about eleven.
+children: jean-baptiste-claudon-1745 dominique-claudon-1735
+half: catharina-schneider-1765
 ---
 
 # Jean Baptiste Claudon and Marie Lhuillier
@@ -16,6 +16,6 @@ The banns were read only at Mittelbronn, where both families lived. The groom an
 
 ## Children
 
+- [Jean Baptiste Claudon the younger](../people/basbagill/jean-baptiste-claudon-1745.md)
 - [Dominique Claudon](../people/basbagill/dominique-claudon-1735.md)
-
-Another son was Jean Baptiste, who died in 1745 aged about eleven.
+- [Catharina Schneider](../people/basbagill/catharina-schneider-1765.md) (by another marriage)

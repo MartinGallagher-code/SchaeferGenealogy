@@ -2,7 +2,8 @@
 name: Barbara Wammes
 line: schneider
 standing: Documented
-born: 23 March 1852
+born: 23 March 1852, Katzenbach
+sex: f
 sibling_of: maria-anna-wammes-1836
 ---
 

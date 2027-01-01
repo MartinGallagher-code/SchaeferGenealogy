@@ -2,7 +2,8 @@
 name: Johannes Schneider
 line: schneider
 standing: Documented
-born: 5 April 1864
+born: 5 April 1864, Katzenbach
+sex: m
 sibling_of: elisabeth-schneider-1862
 ---
 

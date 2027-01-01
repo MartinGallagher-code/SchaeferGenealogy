@@ -3,7 +3,7 @@ code: OH-BIRTHS
 title: Birth registers of Columbus
 region: ohio
 kept_by: Franklin County and City of Columbus, Ohio. On FamilySearch.
-entries: 6
+entries: 7
 ---
 
 # Birth registers of Columbus
@@ -55,3 +55,9 @@ Ohio births and christenings index, 1891 and 1895. Ancestry, collection 2541, re
 > Arthur Schaefer, born 26 March 1891 at Columbus, son of Adam Schaefer and Lizzie Schneider. Anna Schaefer, born 21 May 1895 at Columbus, of the same parents.
 
 <https://www.ancestry.com/search/collections/2541/>
+
+## OH-BIRTHS.7
+
+Ohio Birth Index, 1908-2003: certificates 1931101016 and 1934009547, Franklin County. Ancestry (index entries). Read 15 Sep 2026.
+
+> Mary Elizabeth Schaefer (spelled Schaeffer), born 8 December 1931. Robert Schaefer, born 20 February 1934. In both entries the father's first name is Frank.

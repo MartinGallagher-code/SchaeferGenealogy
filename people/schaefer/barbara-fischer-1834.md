@@ -3,6 +3,7 @@ name: Barbara Fischer
 line: schaefer
 standing: Documented
 born: 30 November 1834
+sex: f
 sibling_of: katharina-fischer-1822
 ---
 

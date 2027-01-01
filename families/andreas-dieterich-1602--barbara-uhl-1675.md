@@ -4,8 +4,7 @@ wife: barbara-uhl-1675
 married: 19 June 1632
 place: Untererthal
 standing: Probable
-children: caspar-dieterich-1710
-also: Two more children are known from their marriages: Dorothea (1655) and Hans (1667).
+children: caspar-dieterich-1710 dorothea-dieterich hans-dieterich
 ---
 
 # Andreas Dieterich and Barbara Uhl
@@ -17,5 +16,5 @@ The wedding was on a Monday. He was a single man, and she was the widow of Basti
 ## Children
 
 - [Caspar Dieterich](../people/schaefer/caspar-dieterich-1710.md)
-
-Two more children are known from their marriages: Dorothea (1655) and Hans (1667).
+- [Dorothea Dieterich](../people/schaefer/dorothea-dieterich.md)
+- [Hans Dieterich](../people/schaefer/hans-dieterich.md)

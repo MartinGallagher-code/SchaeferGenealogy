@@ -4,8 +4,7 @@ wife: anna-margaretha-dopsonder-1755
 married: 22 August 1784
 place: Gundersweiler
 standing: Documented
-children: caspar-zepp-1792
-also: Their other children were Katarina Friederika (1785), Johann Peter (1788), Johann Philipp (1789), Jacobina (1795) and Johann Ludwig (about 1797).
+children: katarina-friederika-zepp-1785 johann-peter-zepp-1788 johann-philipp-zepp-1789 caspar-zepp-1792 jacobina-zepp-1795 johann-ludwig-zepp-1797
 ---
 
 # Jacob Zepp and Anna Margaretha Dopsonder
@@ -16,6 +15,9 @@ The wedding was in the village of the bride, whose father was dead. The groom wa
 
 ## Children
 
+- [Katarina Friederika Zepp](../people/schneider/katarina-friederika-zepp-1785.md)
+- [Johann Peter Zepp](../people/schneider/johann-peter-zepp-1788.md)
+- [Johann Philipp Zepp](../people/schneider/johann-philipp-zepp-1789.md)
 - [Caspar Zepp](../people/schneider/caspar-zepp-1792.md)
-
-Their other children were Katarina Friederika (1785), Johann Peter (1788), Johann Philipp (1789), Jacobina (1795) and Johann Ludwig (about 1797).
+- [Jacobina Zepp](../people/schneider/jacobina-zepp-1795.md)
+- [Johann Ludwig Zepp](../people/schneider/johann-ludwig-zepp-1797.md)

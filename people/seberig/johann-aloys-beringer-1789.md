@@ -2,7 +2,8 @@
 name: Johann Aloys Beringer
 line: seberig
 standing: Documented
-born: 23 May 1789
+born: 23 May 1789, Mönchberg
+sex: m
 sibling_of: margaretha-beringer-1792
 ---
 

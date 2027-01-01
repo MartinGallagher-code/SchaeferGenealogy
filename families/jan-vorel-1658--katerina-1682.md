@@ -4,8 +4,7 @@ wife: katerina-1682
 married: 25 October 1682
 place: Česká Třebová
 standing: Probable
-children: dorothea-vorel-1698
-also: Other children were probably Leopold (1689) and Adam (1692).
+children: leopold-vorel-1689 adam-vorel-1692 dorothea-vorel-1698
 ---
 
 # Jan Vorel and Kateřina, daughter of Václav Kučera (?)
@@ -16,6 +15,6 @@ The father of the bride was dead. His surname is hard to read {CT-1968.2}.
 
 ## Children
 
+- [Leopold Vorel](../people/basbagill/leopold-vorel-1689.md)
+- [Adam Vorel](../people/basbagill/adam-vorel-1692.md)
 - [Dorothea Vorel](../people/basbagill/dorothea-vorel-1698.md)
-
-Other children were probably Leopold (1689) and Adam (1692).

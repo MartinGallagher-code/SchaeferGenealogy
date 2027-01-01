@@ -2,7 +2,9 @@
 name: Catharina Schneider
 line: schneider
 standing: Documented
-born: 25 June 1874
+born: 25 June 1874, Katzenbach
+died: 3 July 1874, Katzenbach
+sex: f
 sibling_of: elisabeth-schneider-1862
 ---
 

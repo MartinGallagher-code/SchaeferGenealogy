@@ -2,8 +2,7 @@
 husband: peter-schellenberger
 wife: margaretha-4
 standing: Probable
-children: georg-schellenberger-1567
-also: Their other known children were Peter (1569), Anna (1572) and probably Barbara (1574).
+children: georg-schellenberger-1567 peter-schellenberger-1569 anna-schellenberger-1572 barbara-schellenberger-1574
 ---
 
 # Peter Schellenberger and Margaretha
@@ -13,3 +12,6 @@ Their marriage is not in the books of Lohr. Four children are known, baptised be
 ## Children
 
 - [Georg Schellenberger](../people/seberig/georg-schellenberger-1567.md)
+- [Peter Schellenberger the younger](../people/seberig/peter-schellenberger-1569.md)
+- [Anna Schellenberger](../people/seberig/anna-schellenberger-1572.md)
+- [Barbara Schellenberger](../people/seberig/barbara-schellenberger-1574.md)

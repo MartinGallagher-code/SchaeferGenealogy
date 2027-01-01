@@ -2,8 +2,9 @@
 name: Robert Schäfer
 line: schaefer
 standing: Documented
-born: 4 June 1819
-died: 28 June 1876
+born: 4 June 1819, Untererthal
+died: 28 June 1876, Untererthal
+sex: m
 sibling_of: georg-franz-schaefer-1821
 ---
 

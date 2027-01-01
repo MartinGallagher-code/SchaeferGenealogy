@@ -3,7 +3,7 @@ code: US-CENSUS
 title: United States census
 region: ohio
 kept_by: National Archives (US). On Ancestry, FamilySearch and elsewhere.
-entries: 16
+entries: 18
 ---
 
 # United States census
@@ -135,3 +135,17 @@ United States census, Columbus, the household of John A. Schaefer: 1930, 701 Sie
 > 1930: John A. Schaefer, his wife Anna, their son, and her two children by her first husband, named Riddle. 1950: John Arthur, Anna F. and their son.
 
 <https://www.ancestry.com/search/collections/6224/>
+
+## US-CENSUS.17
+
+United States census, Columbus, the household of Frank L. Schaefer: 1940, Stewart Avenue, sheet 4B. Ancestry, collection 2442 (index entry). Read 15 Sep 2026.
+
+> Frank L. Schaefer, 48, and Frances, 30, with Joseph, 10, Mary Elizabeth, 8, Richard, 7, Freddie, 4, Shirley Ann, 2, and Donny, 1. The ages given for the parents are wrong.
+
+<https://www.ancestry.com/search/collections/2442/>
+
+## US-CENSUS.18
+
+United States census, Columbus, the household of Frank L. Schaefer: 1950. Ancestry (index entry). Read 15 Sep 2026.
+
+> Frank L. Schaefer, 56, and Frances C., 48, with Joseph F., 20, a meat cutter, Mary E., 18, a mangle operator in a laundry, working 48 hours a week, Richard A., 17, Frederic C., 14, Shirley A., 12, Donald E., 10, Frances C., 9, and Beatrice A., 7.

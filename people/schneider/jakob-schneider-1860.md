@@ -2,7 +2,8 @@
 name: Jakob Schneider
 line: schneider
 standing: Documented
-born: 16 February 1860
+born: 16 February 1860, Katzenbach
+sex: m
 sibling_of: elisabeth-schneider-1862
 ---
 

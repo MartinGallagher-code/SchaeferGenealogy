@@ -5,6 +5,7 @@ married: 19 July 1813
 place: Rockenhausen
 standing: Documented
 children: johannes-wammes-1814
+half: christian-wammes-1798
 ---
 
 # Martin Wammes and Elisabetha Bauer
@@ -17,4 +18,5 @@ His first wife was Philippina Kieffer. They married on 19 May 1795 {ROCC-326722.
 
 ## Children
 
+- [Christian Wammes](../people/schneider/christian-wammes-1798.md) (by another marriage)
 - [Johannes Wammes](../people/schneider/johannes-wammes-1814.md)

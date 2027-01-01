@@ -2,7 +2,8 @@
 name: Barbara Schneider
 line: schneider
 standing: Documented
-born: 14 October 1867
+born: 14 October 1867, Katzenbach
+sex: f
 sibling_of: elisabeth-schneider-1862
 ---
 

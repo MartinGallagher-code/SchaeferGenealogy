@@ -2,9 +2,11 @@
 name: Anna Margaretha Seberich
 line: seberig
 standing: Documented
-born: 31 October 1750
+born: 31 October 1750, Miltenberg
+sex: f
 sibling_of: franz-anton-seberich-the-younger-1772
 half: yes
+father: franz-anton-seberich-the-elder-1716
 ---
 
 # Anna Margaretha Seberich

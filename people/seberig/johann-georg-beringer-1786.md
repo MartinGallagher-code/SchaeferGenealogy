@@ -2,7 +2,8 @@
 name: Johann Georg Beringer
 line: seberig
 standing: Documented
-born: 6 October 1786
+born: 6 October 1786, Mönchberg
+sex: m
 sibling_of: margaretha-beringer-1792
 ---
 

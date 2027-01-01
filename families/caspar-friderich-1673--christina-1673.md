@@ -4,8 +4,7 @@ wife: christina-1673
 married: 10 January 1673
 place: Seehof
 standing: Probable
-children: anna-friderich-1679
-also: Two more daughters were Anna Maria (1683) and Margaretha (1691).
+children: anna-friderich-1679 anna-maria-friderich-1683 margaretha-friderich-1691
 ---
 
 # Caspar Friderich and Christina (name not known)
@@ -17,5 +16,5 @@ He was a son of Cyriacus Friderich, she a daughter of Nicolaus of Feuerthal {THU
 ## Children
 
 - [Anna Friderich](../people/schaefer/anna-friderich-1679.md)
-
-Two more daughters were Anna Maria (1683) and Margaretha (1691).
+- [Anna Maria Friderich](../people/schaefer/anna-maria-friderich-1683.md)
+- [Margaretha Friderich](../people/schaefer/margaretha-friderich-1691.md)

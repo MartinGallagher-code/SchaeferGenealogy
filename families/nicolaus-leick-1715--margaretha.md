@@ -2,8 +2,7 @@
 husband: nicolaus-leick-1715
 wife: margaretha
 standing: Probable
-children: maria-elisabetha-leick-1744
-also: Their other children were Anna Maria (1740), Johann Stephan, the twin (1744-1750), Matthäus (1747-1750), Maria Christina (1751) and Johanna Eva (1754).
+children: anna-maria-leick-1740 maria-elisabetha-leick-1744 johann-stephan-leick-1744 matthaeus-leick-1747 maria-christina-leick-1751 johanna-eva-leick-1754
 ---
 
 # Nicolaus Leick and Margaretha, wife of Nicolaus Leick
@@ -12,6 +11,9 @@ Their marriage has not been found. They had a daughter by October 1740 {WINC-315
 
 ## Children
 
+- [Anna Maria Leick](../people/schneider/anna-maria-leick-1740.md)
 - [Maria Elisabetha Leick](../people/schneider/maria-elisabetha-leick-1744.md)
-
-Their other children were Anna Maria (1740), Johann Stephan, the twin (1744-1750), Matthäus (1747-1750), Maria Christina (1751) and Johanna Eva (1754).
+- [Johann Stephan Leick](../people/schneider/johann-stephan-leick-1744.md)
+- [Matthäus Leick](../people/schneider/matthaeus-leick-1747.md)
+- [Maria Christina Leick](../people/schneider/maria-christina-leick-1751.md)
+- [Johanna Eva Leick](../people/schneider/johanna-eva-leick-1754.md)

@@ -2,7 +2,8 @@
 name: Margaretha Fischer
 line: schaefer
 standing: Documented
-born: 30 July 1827
+born: 30 July 1827, Hammelburg
+sex: f
 sibling_of: katharina-fischer-1822
 ---
 

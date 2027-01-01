@@ -2,7 +2,8 @@
 name: Michael Fischer
 line: schaefer
 standing: Documented
-born: 30 June 1832
+born: 30 June 1832, Hammelburg
+sex: m
 sibling_of: katharina-fischer-1822
 ---
 

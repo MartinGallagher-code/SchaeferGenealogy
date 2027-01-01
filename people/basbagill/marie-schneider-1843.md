@@ -2,7 +2,8 @@
 name: Marie Schneider
 line: basbagill
 standing: Documented
-born: 23 July 1843
+born: 23 July 1843, Vescheim
+sex: f
 sibling_of: marie-anne-schneider-1825
 ---
 

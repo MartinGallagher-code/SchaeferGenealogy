@@ -4,6 +4,7 @@ line: schaefer
 standing: Documented
 born: 29 September 1833
 died: 1 October 1833
+sex: m
 sibling_of: katharina-fischer-1822
 ---
 

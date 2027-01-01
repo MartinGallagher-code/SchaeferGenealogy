@@ -4,8 +4,8 @@ wife: anna-maria-fusch-1765
 married: 10 September 1765
 place: Rockenhausen
 standing: Probable
-children: johann-adam-scheidel-1770
-also: Their other known sons were Franz (1768) and Christian (1776). Christoph also had a son Christian (1761) with his first wife.
+children: franz-scheidel-1768 johann-adam-scheidel-1770 christian-scheidel-1776
+half: christian-scheidel-1761
 ---
 
 # Christoph Scheidel and Anna Maria Fusch
@@ -16,6 +16,7 @@ He was a widower. The witnesses were Nicolaus Grimm, mayor of Katzenbach, and Fr
 
 ## Children
 
+- [Christian Scheidel](../people/schneider/christian-scheidel-1761.md) (by another marriage)
+- [Franz Scheidel](../people/schneider/franz-scheidel-1768.md)
 - [Johann Adam Scheidel](../people/schneider/johann-adam-scheidel-1770.md)
-
-Their other known sons were Franz (1768) and Christian (1776). Christoph also had a son Christian (1761) with his first wife.
+- [Christian Scheidel](../people/schneider/christian-scheidel-1776.md)

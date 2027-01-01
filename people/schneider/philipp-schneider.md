@@ -2,6 +2,7 @@
 name: Philipp Schneider
 line: schneider
 standing: Documented
+sex: m
 sibling_of: johann-ludwig-schneider-1827
 ---
 

@@ -2,7 +2,8 @@
 name: Maria Sabina Beringer
 line: seberig
 standing: Documented
-born: 30 May 1784
+born: 30 May 1784, Mönchberg
+sex: f
 sibling_of: margaretha-beringer-1792
 ---
 

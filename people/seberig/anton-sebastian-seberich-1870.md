@@ -2,8 +2,9 @@
 name: Anton Sebastian Seberich
 line: seberig
 standing: Documented
-born: 21 September 1870
+born: 21 September 1870, Miltenberg
 died: 26 August 1871
+sex: m
 sibling_of: elizabeth-seberig-1858
 ---
 

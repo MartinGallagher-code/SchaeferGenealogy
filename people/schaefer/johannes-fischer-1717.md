@@ -16,7 +16,7 @@ sex: m
 
 Johannes Fischer was baptised at Diebach on 9 September 1717, a son of Johann Georg Fischer and Barbara. His godfather was a Johannes Fischer too. The clerk spells the village Dippach {DIE-0967.1}. He became a blacksmith and was the first of these Fischers in Untererthal, less than four kilometres from his home.
 
-On 9 February 1745 he married Anna Schäfer there. The entry calls him a son of a Fischer of Dippach and names no kinship between the two {UNT-5086.19}. Their son Johannes, baptised in 1748, became a blacksmith as well {UNT-5086.51 UNT-5086.23}.
+On 9 February 1745 he married Anna Schäfer there. The entry calls him a son of a Fischer of Dippach and names no kinship between the two {UNT-5086.19}. Their son Johannes, baptised in 1748, became a blacksmith as well {UNT-5086.51 UNT-5086.23}. Another son was baptised in 1756 {UNT-5086.144}.
 
 He died on 7 April 1764. The register calls him a blacksmith and gives his age as 48 {UNT-5086.98}.
 

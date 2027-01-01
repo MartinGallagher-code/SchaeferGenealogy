@@ -2,7 +2,8 @@
 name: Josepha Schäfer
 line: schaefer
 standing: Documented
-born: 22 March 1816
+born: 22 March 1816, Untererthal
+sex: f
 sibling_of: georg-franz-schaefer-1821
 ---
 

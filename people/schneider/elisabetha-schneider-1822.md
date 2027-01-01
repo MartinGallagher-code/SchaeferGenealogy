@@ -2,7 +2,8 @@
 name: Elisabetha Schneider
 line: schneider
 standing: Documented
-born: 12 December 1822
+born: 12 December 1822, Würzweiler
+sex: f
 sibling_of: johann-ludwig-schneider-1827
 ---
 

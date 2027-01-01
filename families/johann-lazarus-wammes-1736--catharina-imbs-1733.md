@@ -4,8 +4,7 @@ wife: catharina-imbs-1733
 married: 1762
 place: Bayerfeld
 standing: Probable
-children: martin-wammes-1762
-also: Their other known children were Anna Eva (1764), Johann Peter (1765-1769), Maria Margaretha (1767-1769), Johann Nicolaus (1768-1772), Maria Margaretha (1770), Maria Magdalena (1771, lived nine days), Andreas (died 1774), Jacobina (died 1793) and Petrus (died 1795).
+children: martin-wammes-1762 anna-eva-wammes-1764 johann-peter-wammes-1765 maria-margaretha-wammes-1767 johann-nicolaus-wammes-1768 maria-margaretha-wammes-1770 maria-magdalena-wammes-1771 andreas-wammes-1774 jacobina-wammes-1793 petrus-wammes-1795
 ---
 
 # Johann Lazarus Wammes and Catharina Imbs
@@ -17,5 +16,12 @@ The marriage is the first entry of 1762 and has no day. It names the parents of 
 ## Children
 
 - [Martin Wammes](../people/schneider/martin-wammes-1762.md)
-
-Their other known children were Anna Eva (1764), Johann Peter (1765-1769), Maria Margaretha (1767-1769), Johann Nicolaus (1768-1772), Maria Margaretha (1770), Maria Magdalena (1771, lived nine days), Andreas (died 1774), Jacobina (died 1793) and Petrus (died 1795).
+- [Anna Eva Wammes](../people/schneider/anna-eva-wammes-1764.md)
+- [Johann Peter Wammes](../people/schneider/johann-peter-wammes-1765.md)
+- [Maria Margaretha Wammes](../people/schneider/maria-margaretha-wammes-1767.md)
+- [Johann Nicolaus Wammes](../people/schneider/johann-nicolaus-wammes-1768.md)
+- [Maria Margaretha Wammes](../people/schneider/maria-margaretha-wammes-1770.md)
+- [Maria Magdalena Wammes](../people/schneider/maria-magdalena-wammes-1771.md)
+- [Andreas Wammes](../people/schneider/andreas-wammes-1774.md)
+- [Jacobina Wammes](../people/schneider/jacobina-wammes-1793.md)
+- [Petrus Wammes](../people/schneider/petrus-wammes-1795.md)

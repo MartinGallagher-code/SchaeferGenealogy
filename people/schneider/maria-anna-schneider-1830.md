@@ -2,7 +2,8 @@
 name: Maria Anna Schneider
 line: schneider
 standing: Documented
-born: 14 August 1830
+born: 14 August 1830, Würzweiler
+sex: f
 sibling_of: johann-ludwig-schneider-1827
 ---
 

@@ -2,8 +2,7 @@
 husband: vincent-imbs-1724
 wife: margaretha-2
 standing: Probable
-children: johann-nicolaus-imbs-1731
-also: Another son, Johann Adam, was baptised in 1698.
+children: johann-adam-imbs-1698 johann-nicolaus-imbs-1731
 ---
 
 # Vincent Imbs and Margaretha, wife of Vincent Imbs
@@ -12,6 +11,5 @@ They are named together in 1698, when a son was baptised at Alsenz {ALSP-57744.1
 
 ## Children
 
+- [Johann Adam Imbs](../people/schneider/johann-adam-imbs-1698.md)
 - [Johann Nicolaus Imbs](../people/schneider/johann-nicolaus-imbs-1731.md)
-
-Another son, Johann Adam, was baptised in 1698.

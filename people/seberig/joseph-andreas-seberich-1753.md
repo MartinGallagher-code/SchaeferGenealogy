@@ -2,9 +2,11 @@
 name: Joseph Andreas Seberich
 line: seberig
 standing: Documented
-born: 12 May 1753
+born: 12 May 1753, Miltenberg
+sex: m
 sibling_of: franz-anton-seberich-the-younger-1772
 half: yes
+father: franz-anton-seberich-the-elder-1716
 ---
 
 # Joseph Andreas Seberich

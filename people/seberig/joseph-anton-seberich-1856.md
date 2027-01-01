@@ -2,8 +2,9 @@
 name: Joseph Anton Seberich
 line: seberig
 standing: Documented
-born: 23 July 1856
+born: 23 July 1856, Miltenberg
 died: 16 August 1936
+sex: m
 sibling_of: elizabeth-seberig-1858
 ---
 

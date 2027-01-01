@@ -1,8 +1,7 @@
 ---
 husband: david-odermann-1648
 standing: Probable
-children: anna-christina-odermann-1671
-also: Another daughter, Maria Elisabeth, married Georg Weber of Steckweiler in 1699.
+children: anna-christina-odermann-1671 maria-elisabeth-odermann-1699
 ---
 
 # David Odermann
@@ -12,5 +11,4 @@ His wife is not named in the records found. Two daughters married at Dielkirchen
 ## Children
 
 - [Anna Christina Odermann](../people/schneider/anna-christina-odermann-1671.md)
-
-Another daughter, Maria Elisabeth, married Georg Weber of Steckweiler in 1699.
+- [Maria Elisabeth Odermann](../people/schneider/maria-elisabeth-odermann-1699.md)
