@@ -8,6 +8,7 @@ died: 20 January 1934, Columbus, Ohio
 father: martin-joseph-seberich-1823
 mother: maria-theresia-weis-1834
 sex: f
+portrait: elizabeth-seberig
 ---
 
 # Elizabeth Seberig

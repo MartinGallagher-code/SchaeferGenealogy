@@ -86,3 +86,10 @@ Each picture, who made it and under which licence, and where it comes from.
 | `lohr-1847.jpg` | Fritz Bamberger, in Ludwig Braunfels, Die Mainufer | public domain | <https://commons.wikimedia.org/wiki/File:Lohr_Stahlstich_1847.jpg> |
 | `wallduern.jpg` | Martin Hahn | CC0 | <https://commons.wikimedia.org/wiki/File:Landappbw_730164_1817_Ortsbild_Walld%C3%BCrn.jpg> |
 | `elizabeth-seberig.jpg` | Family photograph | family photograph |  |
+| `wedding-1928.jpg` | Family photograph | family photograph |  |
+| `frank-and-frances-1969.jpg` | Family photograph | family photograph |  |
+| `frank-schaefer.jpg` | Family photograph | family photograph |  |
+| `frank-schaefer-older.jpg` | Family photograph | family photograph |  |
+| `frank-lillian-and-anna.jpg` | Family photograph | family photograph |  |
+| `frances-basbagill.jpg` | Family photograph | family photograph |  |
+| `frances-1969.jpg` | Family photograph | family photograph |  |

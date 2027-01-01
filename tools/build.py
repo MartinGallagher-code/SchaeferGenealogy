@@ -242,6 +242,9 @@ def story_pages():
         if line in LINES:
             p = lib.by_number[line, 1]
             head = f'<header class="lintel {line}"><div class="casement"><img src="pictures/{PORTRAIT[cid]}.jpg" alt="{esc(title, True)}"></div><div><h1>{esc(title)}</h1><p class="years">{esc(life(p))}</p>{sign(lib.place(BORN_AT[cid]), "p").replace(chr(32) + "id=" + chr(34) + lib.place(BORN_AT[cid])["id"] + chr(34), "")}</div></header>'
+        elif cid == "8-frank-and-frances":
+            pane = lambda f, n: f'<div class="casement"><img src="pictures/{f}.jpg" alt="{n}"></div>'
+            head = f'<header class="lintel plain"><h1>{esc(title)}</h1><div class="two">{pane("frank-schaefer", "Frank Schaefer as a young man")}{pane("frances-basbagill", "Frances Basbagill on her wedding day")}</div></header>'
         elif cid == "7-columbus":
             head = f'<header class="lintel plain">{sign(lib.place("Columbus"), "h1")}</header>'
         else:
@@ -320,7 +323,8 @@ def person_pages():
         tx.names = {}
         ns = numbers(p)
         of = lib.people.get(p.get("sibling_of"))
-        head = f'<header class="card {p["line"]}">' + (f'<span class="plate" title="Number {ns[0]} in the family of {esc(LINES[p["line"]])}">{ns[0]}</span>' if ns else "") + f"<div><h1>{esc(p['name'])}</h1><p>{esc(life(p))}</p></div></header>"
+        face = f'<img class="face" src="pictures/{p["portrait"]}.jpg" alt="{esc(p["name"], True)}">' if p.get("portrait") else ""
+        head = f'<header class="card {p["line"]}">{face}' + (f'<span class="plate" title="Number {ns[0]} in the family of {esc(LINES[p["line"]])}">{ns[0]}</span>' if ns else "") + f"<div><h1>{esc(p['name'])}</h1><p>{esc(life(p))}</p></div></header>"
         facts = fact("Born", with_place(p.get("born"))) + fact("Died", with_place(p.get("died")))
         for f, other in p["marriages"]:
             words = with_place(", ".join(x for x in (f.get("married"), f.get("place")) if x))
@@ -419,7 +423,7 @@ def record_pages():
 
 def picture_page():
     main = '<header class="lintel plain"><h1>Pictures</h1></header><p class="text lone">All the pictures on this site, with their makers and licences. Pictures under a Creative Commons licence may be used again on the terms of that licence.</p><div class="gallery">'
-    captions = {}
+    captions = {"frank-schaefer": "Frank Schaefer as a young man.", "frances-basbagill": "Frances Basbagill on her wedding day, 1928.", "frances-1969": "Frances at Christmas 1969."}
     for d in lib.story.values():
         for m in re.finditer(r"(?m)^@(?:photo|pair):(.*)$", d["body"]):
             for x in m[1].split("||"):

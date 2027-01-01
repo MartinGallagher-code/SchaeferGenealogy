@@ -7,6 +7,7 @@ died: 5 November 1987, Columbus, Ohio
 father: adam-schaefer-1865
 mother: elisabeth-schneider-1862
 sex: m
+portrait: frank-schaefer
 ---
 
 # Frank Schaefer

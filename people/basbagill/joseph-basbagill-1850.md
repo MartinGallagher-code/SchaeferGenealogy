@@ -8,6 +8,7 @@ died: 4 February 1922, Columbus, Ohio
 father: joseph-basbagil-1821
 mother: marie-anne-schneider-1825
 sex: m
+portrait: joseph-basbagill
 ---
 
 # Joseph Basbagill

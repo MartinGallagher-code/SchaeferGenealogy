@@ -8,6 +8,7 @@ died: 21 December 1915, Columbus, Ohio
 father: georg-franz-schaefer-1821
 mother: katharina-fischer-1822
 sex: m
+portrait: adam-schaefer
 ---
 
 # Adam Schaefer

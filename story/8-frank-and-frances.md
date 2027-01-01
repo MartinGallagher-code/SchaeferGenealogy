@@ -6,6 +6,8 @@
 
 Frank grew up at 757 Germania Street. He was 22 when his father died {OH-DEATHS.5}. Frances grew up in rented houses, and in 1920, at 18, she was working in a shoe factory with her sister Harriet [Documented] {US-CENSUS.9}. She was still a shoe worker when she married. Frank was a meat dealer, as his father had been [Documented] {OH-MARRIAGES.5}.
 
+@photo:wedding-1928|Frank and Frances on their wedding day, 11 July 1928. Who the couple behind them were is not written on the photograph.
+
 ### The house on Stewart Avenue
 
 They were married by a priest on 11 July 1928. Frank was 35 and Frances 26 [Documented] {OH-MARRIAGES.5}. They lived in the house that Adam had signed over to Elisabeth in 1915. By 1930 Frank's brother and sisters had signed their shares of it over to him [Documented] {OH-DEEDS.2}. Frances's mother, Elizabeth Seberig, spent her last years with them and died in 1934 [Documented] {OH-DEATHS.7}.
@@ -28,6 +30,12 @@ Frances | 1940–2026
 Beatrice Ann | 1943–2021
 
 An obituary of 2012 names seven of them together {NEWSPAPERS.2}.
+
+### In later years
+
+@photo:frank-and-frances-1969|Frances and Frank at Christmas 1969, her last.
+
+@pair:frank-schaefer-older|Frank in his later years.||frank-lillian-and-anna|Frank with two of his sisters, Lillian and Anna.
 
 ### The same ground
 

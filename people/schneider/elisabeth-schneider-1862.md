@@ -8,6 +8,7 @@ died: 14 December 1919, Columbus, Ohio
 father: johann-ludwig-schneider-1827
 mother: maria-anna-wammes-1836
 sex: f
+portrait: elisabeth-schneider
 ---
 
 # Elisabeth Schneider

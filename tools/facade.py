@@ -111,14 +111,16 @@ def house(lib, lines, portraits, chapters, child, married, chapter_link):
     door += line([(dx + 74, dy - 14), (dx + 74, H)], "#173820", 3) + "".join(rect(dx + 14 + k * 66, dy + 118, 54, 46, "none", ' stroke="#173820" stroke-width="3"') for k in range(2)) + f'<circle cx="{dx + 84}" cy="{dy + 108}" r="4.5" fill="#f3c64a"/>'
     door += f'<rect x="{dx + 8}" y="{dy + 34}" width="132" height="58" rx="5" fill="#1b3f94" stroke="#fff" stroke-width="2.5"/>' + text(dx + 74, dy + 59, child["name"], 16, "middle", "#fff", "din") + text(dx + 74, dy + 80, child["life"], 14, "middle", "#fff", "din")
     body += f'<a href="{chapter_link}" class="door"><title>{esc(child["name"])}: the chapter</title>{door}</a>'
-    for x in (50, W - 130):
-        body += rect(x, ground + 74, 80, 78, "#fff", ' stroke="#1d1b19" stroke-width="1.5"') + rect(x + 5, ground + 79, 70, 68, "#4b6070") + line([(x + 40, ground + 76), (x + 40, ground + 150)], "#fff", 5) + line([(x + 4, ground + 112), (x + 76, ground + 112)], "#fff", 5) + rect(x - 8, ground + 152, 96, 10, "#b98468", ' stroke="#1d1b19" stroke-width="1"')
+    for x, picture in zip((36, W - 140), child["pictures"]):
+        pane = rect(x, ground + 56, 104, 118, "#fff", ' stroke="#1d1b19" stroke-width="1.5"')
+        pane += f'<svg x="{x + 6}" y="{ground + 62}" width="92" height="106" viewBox="0 0 92 106"><image href="pictures/{picture}.jpg" width="92" height="106" preserveAspectRatio="xMidYMin slice"/></svg>'
+        body += f'<a href="{chapter_link}"><title>{esc(child["name"])}</title>{pane}</a>' + rect(x - 8, ground + 174, 120, 11, "#b98468", ' stroke="#1d1b19" stroke-width="1"')
     return f'<svg class="house" viewBox="-8 14 {W + 16} {H - 14}" role="img" aria-label="{esc(child["name"])}, with parents, grandparents and older ancestors, drawn as a house">{body}</svg>'
 
 
 def street(lib, root=""):
-    frank = dict(name="Frank Schaefer", life="1893 – 1987", inscription="Frank Schaefer · Columbus 1893")
-    frances = dict(name="Frances Basbagill", life="1901 – 1970", inscription="Frances Basbagill · Columbus 1901")
+    frank = dict(name="Frank Schaefer", life="1893 – 1987", inscription="Frank Schaefer · Columbus 1893", pictures=("frank-schaefer", "frank-schaefer-older"))
+    frances = dict(name="Frances Basbagill", life="1901 – 1970", inscription="Frances Basbagill · Columbus 1901", pictures=("frances-basbagill", "frances-1969"))
     a = house(lib, ("schaefer", "schneider"), ("adam-schaefer", "elisabeth-schneider"), ("adam-schaefer.html", "elisabeth-schneider.html"), frank, "Adam & Elisabeth · married 1888", "frank-and-frances.html")
     b = house(lib, ("basbagill", "seberig"), ("joseph-basbagill", "elizabeth-seberig"), ("joseph-basbagill.html", "elizabeth-seberig.html"), frances, "Joseph & Elizabeth · married 1883", "frank-and-frances.html")
     return f'<div class="street"><div>{a}</div><div>{b}</div></div>'

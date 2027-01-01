@@ -7,6 +7,7 @@ died: 30 August 1970, Columbus, Ohio
 father: joseph-basbagill-1850
 mother: elizabeth-seberig-1858
 sex: f
+portrait: frances-basbagill
 ---
 
 # Frances Basbagill
