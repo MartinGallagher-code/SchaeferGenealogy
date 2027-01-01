@@ -2,7 +2,7 @@
 
 Frank Schaefer and Frances Basbagill were married in Columbus, Ohio, on 11 July 1928. This repository holds the history of the families of their four parents, and everything the history is built from.
 
-**Read it here: <https://martingallagher-code.github.io/SchaeferGenealogy/>**
+**Read it here: <https://schaefergenealogy.com/>**
 
 | | Born | Where | Ancestors found |
 |---|---|---|---|
