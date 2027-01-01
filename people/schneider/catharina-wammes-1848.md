@@ -2,7 +2,8 @@
 name: Catharina Wammes
 line: schneider
 standing: Documented
-born: 16 May 1848
+born: 16 May 1848, Katzenbach
+sex: f
 sibling_of: maria-anna-wammes-1836
 ---
 

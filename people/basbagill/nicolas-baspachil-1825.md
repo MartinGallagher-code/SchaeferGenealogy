@@ -2,7 +2,8 @@
 name: Nicolas Baspachil
 line: basbagill
 standing: Documented
-born: 27 April 1825
+born: 27 April 1825, Vescheim
+sex: m
 sibling_of: joseph-basbagil-1821
 ---
 

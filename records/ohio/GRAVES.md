@@ -3,7 +3,7 @@ code: GRAVES
 title: Graves and burials
 region: ohio
 kept_by: Find a Grave, and a parish record of interments.
-entries: 11
+entries: 13
 ---
 
 # Graves and burials
@@ -93,3 +93,17 @@ Gravestone of the Hedgepath couple, Grandview Cemetery, Chillicothe, Ohio; photo
 > 'HEDGEPATH / WILLIAM A. 1870-1933 / MARY E. 1885-19'. Her year of death was never cut.
 
 <https://www.findagrave.com/memorial/127395713>
+
+## GRAVES.12
+
+Find a Grave, index entries for St. Joseph Cemetery, Lockbourne, Ohio, among them memorials 237767979 (Joseph), 35890348 (Robert) and 256611664 (Donald). Read 15 Sep 2026.
+
+> Joseph F. Schaefer, 23 June 1929 - 28 August 2008. Francis William Schaefer, 31 October 1930 - 29 January 1931, son of Frank Louis and Frances Catherine Schaefer. Richard A. Schaefer, 7 January 1933 - 10 June 1999, of the same parents; the state has 11 June for his death. Robert J. Schaefer, 20 February 1934 - 13 May 1935. Donald E. Schaefer, who died on 12 July 2023.
+
+<https://www.findagrave.com/memorial/237767979>
+
+## GRAVES.13
+
+Social Security applications and death index: Fred C. Schaefer. Ancestry (index entries). Read 15 Sep 2026.
+
+> Son of Frank L. Schaefer and Frances C. Basbagill. His application of July 1951 has 6 March 1935 as his birthday, the death index 6 March 1936.

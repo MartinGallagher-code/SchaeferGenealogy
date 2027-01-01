@@ -2,8 +2,9 @@
 name: Klara Barbara Seberich
 line: seberig
 standing: Documented
-born: 25 February 1860
+born: 25 February 1860, Miltenberg
 died: 16 December 1928
+sex: f
 sibling_of: elizabeth-seberig-1858
 ---
 

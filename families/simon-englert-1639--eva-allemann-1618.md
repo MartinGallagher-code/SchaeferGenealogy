@@ -4,8 +4,7 @@ wife: eva-allemann-1618
 married: 30 August 1639
 place: Miltenberg
 standing: Probable
-children: eva-englert-1651
-also: Another daughter, Anna Maria, was baptised in October 1650.
+children: anna-maria-englert-1650 eva-englert-1651
 ---
 
 # Simon Englert and Eva Allemann
@@ -16,4 +15,5 @@ He came from Walldürn. She was 21 and of Miltenberg {MIL-3199.6}. Two daughters
 
 ## Children
 
+- [Anna Maria Englert](../people/seberig/anna-maria-englert-1650.md)
 - [Eva Englert](../people/seberig/eva-englert-1651.md)

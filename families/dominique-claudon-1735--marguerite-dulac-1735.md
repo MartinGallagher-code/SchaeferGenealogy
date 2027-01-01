@@ -4,8 +4,7 @@ wife: marguerite-dulac-1735
 married: 26 April 1762
 place: Mittelbronn
 standing: Probable
-children: maurice-claudon-1765
-also: Other children were Joanna (1762), Daniel (1769-1774), Marianne (1771) and Catherine (1775).
+children: joanna-claudon-1762 maurice-claudon-1765 daniel-claudon-1769 marianne-claudon-1771 catherine-claudon-1775
 ---
 
 # Dominique Claudon and Marguerite Dulac
@@ -16,6 +15,8 @@ They were second cousins and needed the bishop's leave, which he gave on 2 April
 
 ## Children
 
+- [Joanna Claudon](../people/basbagill/joanna-claudon-1762.md)
 - [Maurice Claudon](../people/basbagill/maurice-claudon-1765.md)
-
-Other children were Joanna (1762), Daniel (1769-1774), Marianne (1771) and Catherine (1775).
+- [Daniel Claudon](../people/basbagill/daniel-claudon-1769.md)
+- [Marianne Claudon](../people/basbagill/marianne-claudon-1771.md)
+- [Catherine Claudon](../people/basbagill/catherine-claudon-1775.md)

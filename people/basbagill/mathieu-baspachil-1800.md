@@ -2,9 +2,11 @@
 name: Mathieu Baspachil
 line: basbagill
 standing: Documented
-born: 19 February 1800
+born: 19 February 1800, Vescheim
+sex: m
 sibling_of: joseph-basbagil-1821
 half: yes
+father: joseph-baspachil-1769
 ---
 
 # Mathieu Baspachil

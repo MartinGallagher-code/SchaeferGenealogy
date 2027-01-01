@@ -3,7 +3,7 @@ code: OH-MARRIAGES
 title: Marriage records of Franklin County
 region: ohio
 kept_by: Probate Court, Franklin County, Ohio. On FamilySearch and Ancestry.
-entries: 11
+entries: 12
 ---
 
 # Marriage records of Franklin County
@@ -91,5 +91,13 @@ Franklin County, Ohio, Probate Court, marriage record, p. 500, no. 32803, 4 Febr
 Franklin County, Ohio, Probate Court, marriage record, pp. 52-53, no. 63110, 21 June 1922. Ancestry, collection 61378, image 4017609_00421. Read 11 Sep 2026.
 
 > William Elden Nairn, 22, carpenter, born at New Lexington, Ohio, son of John Nairn and Annie Craney; and Harriet Basbagill, 22 on 27 December 1921, shoe worker, of 423 E. Jackson Street, daughter of Joseph Basbagill and Elizabeth Seberig. Both signed.
+
+<https://www.ancestry.com/search/collections/61378/>
+
+## OH-MARRIAGES.12
+
+Ohio, county marriage records, Franklin County: 28 February 1952, film 002251845, and 18 July 1953, film 002251936. Ancestry, collection 61378 (index entries). Read 15 Sep 2026.
+
+> Richard Schaefer, 19, and Mary Ann Lott; his parents are Frank L. Schaefer and Frances Basbagill. Joseph Francis Schaefer, 23, and Patricia Ann Draudt; his parents are Frank L. Schaefer and Frances Basbagill (spelled 'Francds Bisbagill').
 
 <https://www.ancestry.com/search/collections/61378/>

@@ -4,8 +4,7 @@ wife: maria-catharina-hauck-1654
 married: 17 March 1676
 place: Miltenberg
 standing: Probable
-children: maria-catharina-helferich-1691
-also: An elder daughter, Maria Elisabetha, was baptised in April 1677.
+children: maria-elisabetha-helferich-1677 maria-catharina-helferich-1691
 ---
 
 # Wendelin Helferich and Maria Catharina Hauck
@@ -16,4 +15,5 @@ He was 25 and she was 22, the daughter of a town councillor. Among the witnesses
 
 ## Children
 
+- [Maria Elisabetha Helferich](../people/seberig/maria-elisabetha-helferich-1677.md)
 - [Maria Catharina Helferich](../people/seberig/maria-catharina-helferich-1691.md)

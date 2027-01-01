@@ -2,7 +2,8 @@
 name: Franz Ignaz Beringer
 line: seberig
 standing: Documented
-born: 1796
+born: 1796, Mönchberg
+sex: m
 sibling_of: margaretha-beringer-1792
 ---
 

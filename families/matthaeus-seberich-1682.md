@@ -1,8 +1,8 @@
 ---
 husband: matthaeus-seberich-1682
 standing: Documented
-children: franz-anton-seberich-the-elder-1716
-also: His other known children were Johann Anton (1712), Anna Catharina (1713), Maria Barbara (1719), Matthias (1722–1723), Anna Maria (about 1724) and Georg Joseph (about 1727). A young child died in 1728.
+children: johann-anton-seberich-1712 anna-catharina-seberich-1713 franz-anton-seberich-the-elder-1716 maria-barbara-seberich-1719 matthias-seberich-1722 anna-maria-seberich-1724 georg-joseph-seberich-1727
+also: A young child whose name cannot be read died in September 1728. It may have been one of the last two.
 ---
 
 # Matthaeus Seberich
@@ -11,4 +11,12 @@ A Matthaeus Seberich, probably this man, married Maria Eva Baumann at Eichenbüh
 
 ## Children
 
+- [Johann Anton Seberich](../people/seberig/johann-anton-seberich-1712.md)
+- [Anna Catharina Seberich](../people/seberig/anna-catharina-seberich-1713.md)
 - [Franz Anton Seberich the elder](../people/seberig/franz-anton-seberich-the-elder-1716.md)
+- [Maria Barbara Seberich](../people/seberig/maria-barbara-seberich-1719.md)
+- [Matthias Seberich](../people/seberig/matthias-seberich-1722.md)
+- [Anna Maria Seberich](../people/seberig/anna-maria-seberich-1724.md)
+- [Georg Joseph Seberich](../people/seberig/georg-joseph-seberich-1727.md)
+
+A young child whose name cannot be read died in September 1728. It may have been one of the last two.

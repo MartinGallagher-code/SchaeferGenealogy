@@ -4,8 +4,7 @@ wife: anna-margaretha-weiland-1737
 married: 14 November 1761
 place: Katzenbach
 standing: Probable
-children: anna-maria-schuster-1780
-also: Their other children were Johann Nicolaus (1763), Maria Philippina (1765), Johannes (1768), Maria (1770), Maria Eva (1773) and Anna Elisabetha (1776).
+children: johann-nicolaus-schuster-1763 maria-philippina-schuster-1765 johannes-schuster-1768 maria-schuster-1770 maria-eva-schuster-1773 anna-elisabetha-schuster-1776 anna-maria-schuster-1780
 ---
 
 # Johannes Schuster and Anna Margaretha Weiland
@@ -16,6 +15,10 @@ The entry names both fathers. Hers was dead, a citizen of a place that is probab
 
 ## Children
 
+- [Johann Nicolaus Schuster](../people/schneider/johann-nicolaus-schuster-1763.md)
+- [Maria Philippina Schuster](../people/schneider/maria-philippina-schuster-1765.md)
+- [Johannes Schuster](../people/schneider/johannes-schuster-1768.md)
+- [Maria Schuster](../people/schneider/maria-schuster-1770.md)
+- [Maria Eva Schuster](../people/schneider/maria-eva-schuster-1773.md)
+- [Anna Elisabetha Schuster](../people/schneider/anna-elisabetha-schuster-1776.md)
 - [Anna Maria Schuster](../people/schneider/anna-maria-schuster-1780.md)
-
-Their other children were Johann Nicolaus (1763), Maria Philippina (1765), Johannes (1768), Maria (1770), Maria Eva (1773) and Anna Elisabetha (1776).

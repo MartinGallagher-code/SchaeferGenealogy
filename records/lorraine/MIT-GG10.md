@@ -5,7 +5,7 @@ region: lorraine
 volume: 9 NUM/472ED/GG10
 holds: parish register of Mittelbronn, burials 1739-1776
 kept_by: Archives départementales de la Moselle, Saint-Julien-lès-Metz. On archives57.com, free.
-entries: 4
+entries: 5
 ---
 
 # Mittelbronn, 9 NUM/472ED/GG10
@@ -41,3 +41,11 @@ Burials 1765-1776, view 63-92; with burials 1777 to December 1789 in 9 NUM/472ED
 > A search: no Maurice Claudon was buried, and no widow of Dominique Claudon. A few leaves of 1776 and 1777 are bound out of order.
 
 <https://www.archives57.com/ark:/23948/1358083.1826240/dao/0/63>
+
+## MIT-GG10.5
+
+Burials, 26 August 1776, view 92. Read 15 Dec 2026.
+
+> Joannes, 15 months old, natural son of Catharina Schneider, daughter of Mathias Schneider.
+
+<https://www.archives57.com/ark:/23948/1358083.1826240/dao/0/92>

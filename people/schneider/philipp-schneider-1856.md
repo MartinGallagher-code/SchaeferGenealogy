@@ -2,7 +2,8 @@
 name: Philipp Schneider
 line: schneider
 standing: Documented
-born: 29 December 1856
+born: 29 December 1856, Katzenbach
+sex: m
 sibling_of: elisabeth-schneider-1862
 ---
 

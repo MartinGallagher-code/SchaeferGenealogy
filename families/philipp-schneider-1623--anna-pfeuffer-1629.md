@@ -4,8 +4,7 @@ wife: anna-pfeuffer-1629
 married: 13 June 1651
 place: Untererthal
 standing: Probable
-children: michael-schneider-1661
-also: A daughter, probably Anna, was baptised in October 1663 and married Hans Herchenhahn in 1687.
+children: michael-schneider-1661 anna-schneider-1663
 ---
 
 # Philipp Schneider and Anna Pfeuffer
@@ -17,5 +16,4 @@ His father was dead. The best men were Hans Pfeuffer, a son of Philipp Pfeuffer,
 ## Children
 
 - [Michael Schneider](../people/schaefer/michael-schneider-1661.md)
-
-A daughter, probably Anna, was baptised in October 1663 and married Hans Herchenhahn in 1687.
+- [Anna Schneider](../people/schaefer/anna-schneider-1663.md)

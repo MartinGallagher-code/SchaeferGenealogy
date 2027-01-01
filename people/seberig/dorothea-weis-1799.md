@@ -2,8 +2,9 @@
 name: Dorothea Weis
 line: seberig
 standing: Documented
-born: 30 October 1799
+born: 30 October 1799, Mönchberg
 died: 20 November 1800
+sex: f
 sibling_of: valentin-weis-1789
 ---
 

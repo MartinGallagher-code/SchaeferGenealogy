@@ -82,6 +82,10 @@ class Library:
             for side, other in (("husband", "wife"), ("wife", "husband")):
                 if f.get(side) in self.people:
                     self.people[f[side]]["marriages"].append((f, self.people.get(f.get(other))))
+            for child in f.get("children", "").split():
+                for key, side in (("father", "husband"), ("mother", "wife")):
+                    if child in self.people and f.get(side):
+                        self.people[child].setdefault(key, f[side])
         self.credits = {}
         for row in open(os.path.join(ROOT, "pictures/README.md"), encoding="utf-8"):
             cells = [c.strip() for c in row.strip().strip("|").split(" | ")]
@@ -90,6 +94,25 @@ class Library:
 
     def parents(self, person):
         return [self.people.get(person.get(k)) for k in ("father", "mother")]
+
+    def siblings(self, person):
+        """Brothers and sisters, and then those who share only one parent, each in order of birth."""
+        mine, whole, half = {person.get("father"), person.get("mother")} - {None}, [], []
+        for f in self.families.values():
+            children, others = f.get("children", "").split(), f.get("half", "").split()
+            if person["id"] in children:
+                whole += children
+                half += others
+            elif person["id"] in others:
+                half += children
+        for p in self.people.values():
+            if p["id"] not in whole and mine & {p.get("father"), p.get("mother")}:
+                same = len(mine) == 2 and mine == {p.get("father"), p.get("mother")}
+                (whole if same or person.get("half") and p.get("half") and person.get("sibling_of") == p.get("sibling_of") else half).append(p["id"])
+        age = lambda p: year(p.get("born")) or 9999
+        pick = lambda ids: sorted((self.people[i] for i in dict.fromkeys(ids) if i in self.people and i != person["id"]), key=age)
+        whole = pick(whole)
+        return whole, [p for p in pick(half) if p not in whole]
 
     def place(self, name):
         name = re.sub(r"^(probably|near) ", "", name or "").replace("Columbus, Ohio", "Columbus")

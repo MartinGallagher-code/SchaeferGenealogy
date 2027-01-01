@@ -2,7 +2,8 @@
 name: Franz Joseph Späth
 line: seberig
 standing: Documented
-born: 18 February 1786
+born: 18 February 1786, Miltenberg
+sex: m
 sibling_of: maria-juliana-spaeth-1794
 ---
 

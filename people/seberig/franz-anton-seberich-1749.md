@@ -2,9 +2,11 @@
 name: Franz Anton Seberich (the first)
 line: seberig
 standing: Documented
-born: 14 April 1749
+born: 14 April 1749, Miltenberg
+sex: m
 sibling_of: franz-anton-seberich-the-younger-1772
 half: yes
+father: franz-anton-seberich-the-elder-1716
 ---
 
 # Franz Anton Seberich (the first)

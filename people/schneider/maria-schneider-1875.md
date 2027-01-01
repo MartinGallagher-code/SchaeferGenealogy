@@ -2,7 +2,8 @@
 name: Maria Schneider
 line: schneider
 standing: Documented
-born: 14 August 1875
+born: 14 August 1875, Katzenbach
+sex: f
 sibling_of: elisabeth-schneider-1862
 ---
 

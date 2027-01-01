@@ -4,7 +4,8 @@ wife: dorothea-vorel-1698
 married: 28 July 1726
 place: Česká Třebová
 standing: Probable
-children: engelbert-pospischil-1726
+children: engelbert-pospischil-1726 wenzel-pospischil-1772
+half: joannes-pospischil-1766 theresia-pospischil-1771
 ---
 
 # Franz Pospischil the younger and Dorothea Vorel
@@ -16,3 +17,6 @@ The groom was 21 and the bride 27. His father had been buried three months befor
 ## Children
 
 - [Engelbert Pospischil](../people/basbagill/engelbert-pospischil-1726.md)
+- [Wenzel Pospischil](../people/basbagill/wenzel-pospischil-1772.md)
+- [Joannes Pospischil](../people/basbagill/joannes-pospischil-1766.md) (by another marriage)
+- [Theresia Pospischil](../people/basbagill/theresia-pospischil-1771.md) (by another marriage)

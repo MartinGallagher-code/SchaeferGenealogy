@@ -4,8 +4,7 @@ wife: rosine-schaire-1770
 married: 19 January 1794
 place: Vescheim
 standing: Documented
-children: antoine-schneider-1798
-also: Other children were Ellisabeth (1794), the twins Christine and Barbe (1796), Nicolas (about 1801) and Marie Anne (1805).
+children: elisabeth-schneider-1794 barbe-schneider-1796 christine-schneider-1796 antoine-schneider-1798 nicolas-schneider-1801 marie-anne-schneider-1805
 ---
 
 # Antoine Schneider and Rosine Schaire (Scherrer)
@@ -16,6 +15,9 @@ They were married by the new civil law, on 30 Nivôse of the year II. The groom 
 
 ## Children
 
+- [Elisabeth Schneider](../people/basbagill/elisabeth-schneider-1794.md)
+- [Barbe Schneider](../people/basbagill/barbe-schneider-1796.md)
+- [Christine Schneider](../people/basbagill/christine-schneider-1796.md)
 - [Antoine Schneider](../people/basbagill/antoine-schneider-1798.md)
-
-Other children were Ellisabeth (1794), the twins Christine and Barbe (1796), Nicolas (about 1801) and Marie Anne (1805).
+- [Nicolas Schneider](../people/basbagill/nicolas-schneider-1801.md)
+- [Marie Anne Schneider](../people/basbagill/marie-anne-schneider-1805.md)

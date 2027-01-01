@@ -2,7 +2,8 @@
 name: Friedrich Carl Fischer
 line: schaefer
 standing: Documented
-born: 2 September 1820
+born: 2 September 1820, Untererthal
+sex: m
 sibling_of: katharina-fischer-1822
 ---
 

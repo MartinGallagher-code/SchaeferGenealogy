@@ -5,7 +5,7 @@ region: lorraine
 volume: 9 NUM/472ED/GG2
 holds: parish register of Mittelbronn, baptisms 1708-1739
 kept_by: Archives départementales de la Moselle, Saint-Julien-lès-Metz. On archives57.com, free.
-entries: 5
+entries: 8
 ---
 
 # Mittelbronn, 9 NUM/472ED/GG2
@@ -49,3 +49,27 @@ Baptisms, June 1708 to December 1727, view 2-40. Read 15 Dec 2026.
 > A search: no second Jean Lhuillier with children, and no baptism of a Marie Lhuillier. Few baptisms are entered for 1712 and early 1713.
 
 <https://www.archives57.com/ark:/23948/1357090.1826232/dao/0/2>
+
+## MIT-GG2.6
+
+Baptisms, 4 February 1717, 2 January 1719 and 11 December 1724, view 13, 16 and 31. Read 15 Dec 2026.
+
+> In 1717 the godmother is Maria Lhuillier, unmarried, daughter of the late Nicolas; she signed 'marie lhuilier'. In 1719 Joannes, son of Jean Triboulet and Maria Lhuillier, was baptised, and Jean Lhuillier was his godfather. In 1724 the couple had another Joannes, born on 10 December; the godparents were Jean and Marguerite Lhuillier.
+
+<https://www.archives57.com/ark:/23948/1357090.1826232/dao/0/13>
+
+## MIT-GG2.7
+
+Baptisms, 2 August 1716, 19 October 1717 and 8 February 1724, view 12, 14 and 30. Read 15 Dec 2026.
+
+> Anna Catharina Klein, wife of Johann Jacob Schabel, citizen of Hültenhausen, is godmother to Jean Lhuillier's daughter in 1716 and to a child of Daniel Petit and Maria Eva Nollet in 1717. That father signs 'daniel klein'. In 1724 Catharina Schabel, single, daughter of Jacob Schabel and Catharina Klein, is godmother to another daughter of Jean Lhuillier.
+
+<https://www.archives57.com/ark:/23948/1357090.1826232/dao/0/12>
+
+## MIT-GG2.8
+
+Baptisms, 7 October 1714, view 9. Read 15 Dec 2026.
+
+> Maria Anna, daughter of the late André Petit and Esther Clär. Godfather Joannes Lhuillier.
+
+<https://www.archives57.com/ark:/23948/1357090.1826232/dao/0/9>

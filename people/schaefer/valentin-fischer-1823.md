@@ -2,7 +2,8 @@
 name: Valentin Fischer
 line: schaefer
 standing: Documented
-born: 13 June 1823
+born: 13 June 1823, Untererthal
+sex: m
 sibling_of: katharina-fischer-1822
 ---
 

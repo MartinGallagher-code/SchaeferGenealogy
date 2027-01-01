@@ -4,8 +4,7 @@ wife: katharina-fischer-1822
 married: 10 July 1849
 place: Untererthal
 standing: Documented
-children: adam-schaefer-1865
-also: Their other children were Maria Anna (born 1850), Georg Franz (1851), Michael (1853), Johann (1855), Katharina (1857), Alexander (1859, died at five weeks), Michael Joseph, called Joseph (1861–1939), and Maria Margaretha (1863).
+children: maria-anna-schaefer-1850 georg-franz-schaefer-1851 michael-schaefer-1853 johann-schaefer-1855 katharina-schaefer-1857 alexander-schaefer-1859 michael-joseph-schaefer-1861 maria-margaretha-schaefer-1863 adam-schaefer-1865
 ---
 
 # Georg Franz Schäfer and Katharina Fischer
@@ -16,6 +15,12 @@ They were first cousins and had leave from the Church. He was 28 and she was 27,
 
 ## Children
 
+- [Maria Anna Schäfer](../people/schaefer/maria-anna-schaefer-1850.md)
+- [Georg Franz Schäfer](../people/schaefer/georg-franz-schaefer-1851.md)
+- [Michael Schäfer](../people/schaefer/michael-schaefer-1853.md)
+- [Johann Schäfer](../people/schaefer/johann-schaefer-1855.md)
+- [Katharina Schäfer](../people/schaefer/katharina-schaefer-1857.md)
+- [Alexander Schäfer](../people/schaefer/alexander-schaefer-1859.md)
+- [Michael Joseph Schäfer](../people/schaefer/michael-joseph-schaefer-1861.md)
+- [Maria Margaretha Schäfer](../people/schaefer/maria-margaretha-schaefer-1863.md)
 - [Adam Schaefer](../people/schaefer/adam-schaefer-1865.md)
-
-Their other children were Maria Anna (born 1850), Georg Franz (1851), Michael (1853), Johann (1855), Katharina (1857), Alexander (1859, died at five weeks), Michael Joseph, called Joseph (1861–1939), and Maria Margaretha (1863).

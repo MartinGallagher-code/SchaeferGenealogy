@@ -4,8 +4,8 @@ wife: anna-margaretha-langenbein-1731
 married: 30 October 1731
 place: Obermoschel
 standing: Probable
-children: catharina-imbs-1733
-also: Their other children were Johann Jacob (1736), Johannes (1738, lived ten days), Susanna Margaretha (1739), Maria Margaretha (1741) and Johanna Agnes (1744). Nicolaus also had a son Joseph with his first wife.
+children: catharina-imbs-1733 johann-jacob-imbs-1736 johannes-imbs-1738 susanna-margaretha-imbs-1739 maria-margaretha-imbs-1741 johanna-agnes-imbs-1744
+half: joseph-imbs-1758
 ---
 
 # Johann Nicolaus Imbs and Anna Margaretha Langenbein
@@ -16,6 +16,10 @@ He was a widower. His first wife, Catharina Biechen, had been buried six months 
 
 ## Children
 
+- [Joseph Imbs](../people/schneider/joseph-imbs-1758.md) (by another marriage)
 - [Catharina Imbs](../people/schneider/catharina-imbs-1733.md)
-
-Their other children were Johann Jacob (1736), Johannes (1738, lived ten days), Susanna Margaretha (1739), Maria Margaretha (1741) and Johanna Agnes (1744). Nicolaus also had a son Joseph with his first wife.
+- [Johann Jacob Imbs](../people/schneider/johann-jacob-imbs-1736.md)
+- [Johannes Imbs](../people/schneider/johannes-imbs-1738.md)
+- [Susanna Margaretha Imbs](../people/schneider/susanna-margaretha-imbs-1739.md)
+- [Maria Margaretha Imbs](../people/schneider/maria-margaretha-imbs-1741.md)
+- [Johanna Agnes Imbs](../people/schneider/johanna-agnes-imbs-1744.md)

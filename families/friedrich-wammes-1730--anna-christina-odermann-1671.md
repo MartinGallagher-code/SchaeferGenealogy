@@ -4,8 +4,8 @@ wife: anna-christina-odermann-1671
 married: 28 February 1699
 place: Dielkirchen
 standing: Probable
-children: johann-wammes-1709
-also: Their other known children were Anna Apollonia (1701), Johann Henrich (1708), Johann Peter (1711) and Anna Margaretha (1713).
+children: anna-apollonia-wammes-1701 johann-henrich-wammes-1708 johann-wammes-1709 johann-peter-wammes-1711 anna-margaretha-wammes-1713
+also: A son whose name is not in the register died in December 1708, aged two.
 ---
 
 # Friedrich Wammes and Anna Christina Odermann
@@ -16,6 +16,10 @@ The wedding was in the Lutheran church, the bride's. The groom was a Catholic {D
 
 ## Children
 
+- [Anna Apollonia Wammes](../people/schneider/anna-apollonia-wammes-1701.md)
+- [Johann Henrich Wammes](../people/schneider/johann-henrich-wammes-1708.md)
 - [Johann Wammes](../people/schneider/johann-wammes-1709.md)
+- [Johann Peter Wammes](../people/schneider/johann-peter-wammes-1711.md)
+- [Anna Margaretha Wammes](../people/schneider/anna-margaretha-wammes-1713.md)
 
-Their other known children were Anna Apollonia (1701), Johann Henrich (1708), Johann Peter (1711) and Anna Margaretha (1713).
+A son whose name is not in the register died in December 1708, aged two.

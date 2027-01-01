@@ -4,8 +4,7 @@ wife: marguerite-siegert-1767
 married: 2 June 1794
 place: Sankt Wendel
 standing: Documented
-children: catherine-clodon-1800
-also: Other children were probably Margaretha (1796) and Nicolaus (1798).
+children: margaretha-clodon-1796 nicolaus-clodon-1798 catherine-clodon-1800
 ---
 
 # Maurice Claudon and Marguerite Siegert (Sirker)
@@ -16,6 +15,6 @@ This marriage is known from an index only. It names the parents of both. It call
 
 ## Children
 
+- [Margaretha Clodon](../people/basbagill/margaretha-clodon-1796.md)
+- [Nicolaus Clodon](../people/basbagill/nicolaus-clodon-1798.md)
 - [Catherine Clodon](../people/basbagill/catherine-clodon-1800.md)
-
-Other children were probably Margaretha (1796) and Nicolaus (1798).

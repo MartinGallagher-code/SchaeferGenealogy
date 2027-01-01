@@ -3,7 +3,7 @@ code: NEWSPAPERS
 title: Newspapers
 region: general
 kept_by: Columbus papers; Bayerische Staatsbibliothek, digiPress.
-entries: 6
+entries: 10
 ---
 
 # Newspapers
@@ -18,7 +18,7 @@ Columbus Dispatch, 22 June 1913, p. 26.
 
 Obituary of Mary Elizabeth Schaefer Randall, Columbus, 25 November 2012, in newspapers.
 
-> It names her brothers and sisters Joseph, Richard, Donald, Beatrice, Frances and Shirley.
+> Born 8 December 1931, died 31 October 2012 at Battle Creek, Michigan. It names her brothers and sisters Joseph, Richard, Donald, Beatrice, Frances and Shirley.
 
 ## NEWSPAPERS.3
 
@@ -47,3 +47,31 @@ The Catholic Times, Columbus, 14 July 1961, p. 8, 'Requiescant'. Library of Cong
 Death notice of Mary Hedgepath, Springfield, Ohio, 30 December 1974. A clipping on Ancestry. Read 23 Nov 2026.
 
 > Mary Hedgepath, 89, died on Friday at the Burt Nursing Home. Burial on Tuesday at Calvary Cemetery. No husband or parents are named.
+
+## NEWSPAPERS.7
+
+Obituary of Beatrice Ann Schaefer, The Columbus Dispatch, 27 June 2021. Read 26 Nov 2026.
+
+> Born 30 January 1943 at Columbus, daughter of Frank and Frances (Basbagill) Schaefer; died on 23 June 2021, aged 78. Corpus Christi school; Bishop Hartley High School, in its first graduating class, 1961. A telephone operator with Ohio Bell, then with Bell South in Miami; retired from Ohio Bell in 1994. She belonged to walking clubs and the Red Cross.
+
+<https://www.dispatch.com/obituaries/b0053358>
+
+## NEWSPAPERS.8
+
+Obituary of Frances (Schaefer) Tallarico, Maeder-Quint-Tiberi Funeral Home, Columbus, November 2026. Read 26 Nov 2026.
+
+> Born 14 September 1940 at Columbus, daughter of Frank and Frances (Basbagill) Schaefer; died on 17 November 2026, aged 86. St. Mary's High School, class of 1958. Her husbands, Charles Woodruff and Ralph Tallarico, had died before her. Brothers and sisters: Mary, Beatrice, Joseph, Richard, Fred, Donald, the infants Frank and Robert, and Shirley. Buried at St. Joseph Cemetery, Lockbourne.
+
+<https://www.maederquinttiberi.com/obituaries/frances-tallarico>
+
+## NEWSPAPERS.9
+
+Obituary index and funeral notice of Donald E. Schaefer, The Columbus Dispatch, July 2023; Ohio voter registration and public records index. Ancestry (index entries). Read 15 Sep 2026.
+
+> Donald E. Schaefer, born 6 April 1939, died 12 July 2023, aged 84. Parents Frank and Frances. Brothers and sisters Fred, Shirley, Frances, Beatrice, Joseph, Mary and Richard.
+
+## NEWSPAPERS.10
+
+Funeral record of Joseph Francis Schaefer, Columbus, 2008. Ancestry, 'U.S., Cemetery and Funeral Home Collection' (index entry). Read 15 Sep 2026.
+
+> Parents Frank and Frances Schaefer. Brothers and sisters: Mary Elizabeth Randall, Shirley, Francie, Bea, Donald, Frankie, Bobbie, Fred and Dick.

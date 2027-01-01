@@ -2,7 +2,9 @@
 name: Christian Schneider
 line: schneider
 standing: Documented
-born: 7 November 1870
+born: 7 November 1870, Katzenbach
+died: 18 November 1870, Katzenbach
+sex: m
 sibling_of: elisabeth-schneider-1862
 ---
 

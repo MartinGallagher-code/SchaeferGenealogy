@@ -2,7 +2,8 @@
 name: Johannes Wammes
 line: schneider
 standing: Documented
-born: 4 April 1850
+born: 4 April 1850, Katzenbach
+sex: m
 sibling_of: maria-anna-wammes-1836
 ---
 

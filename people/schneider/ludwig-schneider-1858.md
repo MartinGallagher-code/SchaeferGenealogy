@@ -2,7 +2,8 @@
 name: Ludwig Schneider
 line: schneider
 standing: Documented
-born: 29 April 1858
+born: 29 April 1858, Katzenbach
+sex: m
 sibling_of: elisabeth-schneider-1862
 ---
 

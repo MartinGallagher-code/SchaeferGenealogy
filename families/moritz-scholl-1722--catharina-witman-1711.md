@@ -4,8 +4,8 @@ wife: catharina-witman-1711
 married: 24 January 1662
 place: Untererthal
 standing: Probable
-children: elisabeth-scholl-1676
-also: Their other children were a daughter (1664), Johannes (1668), a daughter (1672) and Catharina, who married Philipp Klebrich in 1695.
+children: johannes-scholl-1668 catharina-scholl elisabeth-scholl-1676
+also: Two daughters, baptised on 29 October 1664 and 9 February 1672, are entered without a name. One of them may be Catharina.
 ---
 
 # Moritz Scholl and Catharina Witman
@@ -16,6 +16,8 @@ He was a single man and she a daughter of Enders Witman, both of the village {UN
 
 ## Children
 
+- [Johannes Scholl](../people/schaefer/johannes-scholl-1668.md)
+- [Catharina Scholl](../people/schaefer/catharina-scholl.md)
 - [Elisabeth Scholl](../people/schaefer/elisabeth-scholl-1676.md)
 
-Their other children were a daughter (1664), Johannes (1668), a daughter (1672) and Catharina, who married Philipp Klebrich in 1695.
+Two daughters, baptised on 29 October 1664 and 9 February 1672, are entered without a name. One of them may be Catharina.

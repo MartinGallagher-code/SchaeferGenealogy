@@ -4,7 +4,7 @@ title: Vescheim
 region: lorraine
 volume: ten-year tables
 kept_by: Archives départementales de la Moselle; index on Ancestry.
-entries: 4
+entries: 5
 ---
 
 # Vescheim, ten-year tables
@@ -38,5 +38,13 @@ Table of death certificates of the German years, about 1880-1892. Ancestry, coll
 Index of births, marriages and deaths 1793-1922. Ancestry, collection 62869 (index only; the acts were not read). Read 15, 18 and 24 Sep 2026.
 
 > Children of Antoine Schneider and Rosine Schaire: Ellisabeth, 18 March 1794; the twins Christine and Barbe, 6 June 1796; Marie Anne, 9 January 1805. Children of Joseph Baspachil and Barbe Löffler: Christine, 7 June 1804; Josephe, 18 December 1805. Anne Marie Baspaschill, born 20 April 1819. Marriage of Marie Basbagil and Pierre Andrés, 29 June 1847. Death of Claude Gerse, 20 December 1799. At Arzviller, death of Elizabeth Bosbeschille, aged 17, on 8 December, without a year.
+
+<https://www.ancestry.com/search/collections/62869/>
+
+## VES-TD.5
+
+Index of births, marriages and deaths 1793-1922. Ancestry, collection 62869 (index only). Read 14 and 15 Sep 2026.
+
+> Children of Antoine Schneider and Catherine Clodon: Nicolas, 25 February 1827; Catherine, 18 May 1830; André, 29 June 1837. Antoine Basbagil, born 6 November 1851, died 27 June 1852. Louis Basbachil, died 18 September 1822, aged 14.
 
 <https://www.ancestry.com/search/collections/62869/>

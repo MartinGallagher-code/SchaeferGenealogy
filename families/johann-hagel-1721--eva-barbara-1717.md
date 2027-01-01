@@ -4,8 +4,7 @@ wife: eva-barbara-1717
 married: 15 February 1746
 place: Mönchberg
 standing: Documented
-children: maria-anna-hagel-1753
-also: Another daughter, Maria Lucia, was baptised in 1749. A Lucia, probably the same, married Joseph Zoeller in 1778.
+children: maria-lucia-hagel-1749 maria-anna-hagel-1753 maria-anna-hagel-1755
 ---
 
 # Johann Hagel and Eva Barbara (probably Scholl)
@@ -16,4 +15,6 @@ It was a double wedding. Her brother Johann Adam Scholl married on the same day.
 
 ## Children
 
+- [Maria Lucia Hagel](../people/seberig/maria-lucia-hagel-1749.md)
 - [Maria Anna Hagel](../people/seberig/maria-anna-hagel-1753.md)
+- [Maria Anna Hagel (the other)](../people/seberig/maria-anna-hagel-1755.md)

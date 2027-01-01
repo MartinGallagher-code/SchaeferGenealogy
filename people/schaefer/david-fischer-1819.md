@@ -2,8 +2,9 @@
 name: David Fischer
 line: schaefer
 standing: Documented
-born: 17 May 1819
-died: 7 November 1819
+born: 17 May 1819, Untererthal
+died: 7 November 1819, Untererthal
+sex: m
 sibling_of: katharina-fischer-1822
 ---
 

@@ -4,8 +4,7 @@ wife: anna-zink-1643
 married: 14 February 1662
 place: Untererthal
 standing: Probable
-children: peter-nuebling-1675
-also: A first child, Johannes, died in September 1663 at five weeks.
+children: johannes-nuebling-1663 peter-nuebling-1675
 ---
 
 # Johannes Nübling and Anna Zink
@@ -16,6 +15,5 @@ Both were of the village {UNT-5085.39}. She was 18.
 
 ## Children
 
+- [Johannes Nübling](../people/schaefer/johannes-nuebling-1663.md)
 - [Peter Nübling](../people/schaefer/peter-nuebling-1675.md)
-
-A first child, Johannes, died in September 1663 at five weeks.

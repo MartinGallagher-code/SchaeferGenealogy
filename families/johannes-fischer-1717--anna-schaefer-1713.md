@@ -5,6 +5,7 @@ married: 9 February 1745
 place: Untererthal
 standing: Probable
 children: johannes-fischer-1748
+also: Another son was baptised in 1756. His name was not noted.
 ---
 
 # Johannes Fischer and Anna Schäfer
@@ -16,3 +17,5 @@ He came from Diebach. No kinship is recorded. Johannes Schäfer and Martin Müll
 ## Children
 
 - [Johannes Fischer](../people/schaefer/johannes-fischer-1748.md)
+
+Another son was baptised in 1756. His name was not noted.

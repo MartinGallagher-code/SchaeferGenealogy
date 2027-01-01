@@ -3,7 +3,7 @@ code: DIRECTORIES
 title: City directories of Columbus
 region: ohio
 kept_by: Columbus Metropolitan Library, Internet Archive and Ancestry.
-entries: 12
+entries: 13
 ---
 
 # City directories of Columbus
@@ -101,5 +101,13 @@ City directories of Ashland, Ohio, 1919, and of Columbus, 1928 and 1930, entries
 Columbus city directories for 1925, p. 765, and 1942, image 290 of 612. Ancestry, collection 2469, records 306577448 and 275085335. Read 23 Nov 2026.
 
 > 1925: Wm. A. Hedgepath (wife Mary E.), labourer, 76 Hosack. 1942: Mary E., widow of Wm. A., 76 Hosack.
+
+<https://www.ancestry.com/search/collections/2469/>
+
+## DIRECTORIES.13
+
+Columbus city directory for 1953. Ancestry, collection 2469 (index entry). Read 15 Sep 2026.
+
+> Joseph F. Schaefer, city firefighter, 208 E. Welch Avenue.
 
 <https://www.ancestry.com/search/collections/2469/>

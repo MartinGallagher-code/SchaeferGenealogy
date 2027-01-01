@@ -4,8 +4,8 @@ wife: gertrudis-stapf-1686
 married: 26 February 1715
 place: Mönchberg
 standing: Probable
-children: johann-weis-1717
-also: They had a daughter Margaretha, baptised in 1720, and a Maria Margaretha who died in January 1731.
+children: johann-weis-1717 margaretha-weis-1720
+also: A Maria Margaretha, who died in January 1731, was either this Margaretha or another daughter.
 ---
 
 # Johann Adam Weis and Gertrudis Stapf
@@ -17,3 +17,6 @@ He came from Wintersbach, and she was 29 and of Mönchberg {MOE-3266.9 MOE-3266.
 ## Children
 
 - [Johann Weis](../people/seberig/johann-weis-1717.md)
+- [Margaretha Weis](../people/seberig/margaretha-weis-1720.md)
+
+A Maria Margaretha, who died in January 1731, was either this Margaretha or another daughter.

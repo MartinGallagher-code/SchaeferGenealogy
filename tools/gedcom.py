@@ -17,7 +17,7 @@ def date(text):
 def event(tag, text):
     if not text:
         return []
-    m = re.match(r"(.*?)(?:, |^)((?:probably )?[A-ZČ][^,\d]*(?:, Ohio)?)$", text)
+    m = re.match(r"(.*?\d{4}|^)(?:, |^)((?:probably )?[A-ZČ][^\d]*)$", text)
     when, where = (m[1], m[2]) if m else (text, "")
     out = [f"1 {tag}"]
     if date(when):
@@ -30,7 +30,18 @@ def event(tag, text):
 def write(lib, path):
     people = [p for p in lib.people.values() if p["standing"] != "Open"]
     who = {p["id"]: f"@I{i}@" for i, p in enumerate(people, 1)}
-    families = [f for f in lib.families.values() if any(f.get(s) in who for s in ("husband", "wife"))]
+    families = [f for f in lib.families.values() if any(f.get(s) in who for s in ("husband", "wife")) or any(c in who for c in f.get("children", "").split())]
+    # Half-brothers and half-sisters hang on a family that has only the parent they share.
+    for p in people:
+        shared = [p[s] for s in ("father", "mother") if p.get(s) in who]
+        if p.get("half") and shared:
+            one = next((f for f in families if f["id"] == "other " + shared[0]), None)
+            if not one:
+                side = "husband" if p.get("father") == shared[0] else "wife"
+                one = {"id": "other " + shared[0], side: shared[0], "children": ""}
+                families.append(one)
+                lib.people[shared[0]]["marriages"].append((one, None))
+            one["children"] += " " + p["id"]
     fam = {f["id"]: f"@F{i}@" for i, f in enumerate(families, 1)}
     child_of = {c: f["id"] for f in families for c in f.get("children", "").split()}
     out = ["0 HEAD", "1 SOUR SchaeferGenealogy", "1 GEDC", "2 VERS 5.5.1", "2 FORM LINEAGE-LINKED", "1 CHAR UTF-8", "1 SUBM @S1@", "0 @S1@ SUBM", "1 NAME SchaeferGenealogy"]

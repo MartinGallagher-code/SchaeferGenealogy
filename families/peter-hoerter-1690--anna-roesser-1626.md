@@ -4,8 +4,8 @@ wife: anna-roesser-1626
 married: 11 January 1650
 place: Untererthal
 standing: Probable
-children: dorothea-hoerter-1653
-also: Their other children were a daughter (1651), Anna Catharina (1655), Margaretha and Vitus (1666).
+children: dorothea-hoerter-1653 anna-catharina-hoerter-1655 margaretha-hoerter vitus-hoerter-1666
+also: Another daughter was baptised on 5 February 1651. Her name is not in the register, and her godmother was a Margareta.
 ---
 
 # Peter Hörter and Anna Rösser
@@ -17,5 +17,8 @@ Her father was dead. The best men were Moritz Pfaff and Hans Eylingsfeldt {UNT-5
 ## Children
 
 - [Dorothea Hörter](../people/schaefer/dorothea-hoerter-1653.md)
+- [Anna Catharina Hörter](../people/schaefer/anna-catharina-hoerter-1655.md)
+- [Margaretha Hörter](../people/schaefer/margaretha-hoerter.md)
+- [Vitus Hörter](../people/schaefer/vitus-hoerter-1666.md)
 
-Their other children were a daughter (1651), Anna Catharina (1655), Margaretha and Vitus (1666).
+Another daughter was baptised on 5 February 1651. Her name is not in the register, and her godmother was a Margareta.

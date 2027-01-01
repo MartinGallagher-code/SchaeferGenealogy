@@ -2,7 +2,8 @@
 name: Franz Carl Fischer
 line: schaefer
 standing: Documented
-born: 21 March 1818
+born: 21 March 1818, Untererthal
+sex: m
 sibling_of: katharina-fischer-1822
 ---
 

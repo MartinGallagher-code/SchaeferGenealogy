@@ -4,8 +4,7 @@ wife: catherine-springer-1740
 married: 3 November 1740
 place: Vescheim
 standing: Probable
-children: christine-billmann-1744
-also: Other sons were Christian and Ludwig, who married in 1775.
+children: christine-billmann-1744 christian-billmann-1771 ludwig-billmann-1775
 ---
 
 # Jean Georges Billmann and Catherine Springer
@@ -17,5 +16,5 @@ The groom's father was dead, and his brothers Christian and Melchior were the wi
 ## Children
 
 - [Christine Billmann](../people/basbagill/christine-billmann-1744.md)
-
-Other sons were Christian and Ludwig, who married in 1775.
+- [Christian Billmann](../people/basbagill/christian-billmann-1771.md)
+- [Ludwig Billmann](../people/basbagill/ludwig-billmann-1775.md)

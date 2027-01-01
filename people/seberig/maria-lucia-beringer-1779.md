@@ -2,7 +2,8 @@
 name: Maria Lucia Beringer
 line: seberig
 standing: Documented
-born: 22 April 1779
+born: 22 April 1779, Mönchberg
+sex: f
 sibling_of: margaretha-beringer-1792
 ---
 

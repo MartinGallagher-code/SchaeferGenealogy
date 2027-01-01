@@ -2,7 +2,8 @@
 name: Joseph Weis
 line: seberig
 standing: Documented
-born: 31 May 1824
+born: 31 May 1824, Mönchberg
+sex: m
 sibling_of: maria-theresia-weis-1834
 ---
 

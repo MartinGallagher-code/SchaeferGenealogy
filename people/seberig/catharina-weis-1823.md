@@ -3,6 +3,7 @@ name: Catharina Weis
 line: seberig
 standing: Documented
 died: January 1823
+sex: f
 sibling_of: maria-theresia-weis-1834
 ---
 

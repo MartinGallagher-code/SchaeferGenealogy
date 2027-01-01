@@ -2,8 +2,7 @@
 husband: jacob-schellenberger-1606
 wife: margaretha-ott-1608
 standing: Probable
-children: anna-maria-schellenberger-1643
-also: They had at least three sons who have no page: Hans Michel, who married in 1652, Hans Jacob, who married in 1656, and Franz, who married in 1669.
+children: anna-maria-schellenberger-1643 hans-michel-schellenberger-1652 hans-jacob-schellenberger-1656 franz-schellenberger-1669
 ---
 
 # Jacob Schellenberger and Margaretha Ott
@@ -13,3 +12,6 @@ The marriage has not been found. A note at Lohr am Main says that they moved fro
 ## Children
 
 - [Anna Maria Schellenberger](../people/seberig/anna-maria-schellenberger-1643.md)
+- [Hans Michel Schellenberger](../people/seberig/hans-michel-schellenberger-1652.md)
+- [Hans Jacob Schellenberger](../people/seberig/hans-jacob-schellenberger-1656.md)
+- [Franz Schellenberger](../people/seberig/franz-schellenberger-1669.md)

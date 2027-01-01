@@ -42,6 +42,13 @@ def documents():
             say(f"{p['id']}: died before birth")
         if not died and (year(p.get("born")) or 0) > 1910:
             say(f"{p['id']}: may be living, and has a page")
+        if not numbers(p) and "{" not in p["body"]:
+            say(f"{p['id']}: no record is cited")
+        of = lib.people.get(p.get("sibling_of"))
+        if p.get("sibling_of") and not of:
+            say(f"{p['id']}: {p['sibling_of']} has no page")
+        elif of and of not in sum(lib.siblings(p), []):
+            say(f"{p['id']}: is in no family with {of['id']}")
     for f in lib.families.values():
         for who in [f.get("husband"), f.get("wife"), *f.get("children", "").split(), *f.get("half", "").split()]:
             if who and who not in lib.people:

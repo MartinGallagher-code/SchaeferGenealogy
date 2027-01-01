@@ -2,7 +2,8 @@
 name: Maria Anna Elisabetha Seberich
 line: seberig
 standing: Documented
-born: 23 October 1826
+born: 23 October 1826, Miltenberg
+sex: f
 sibling_of: martin-joseph-seberich-1823
 ---
 

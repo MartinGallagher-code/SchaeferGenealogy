@@ -2,7 +2,8 @@
 name: Clara Barbara Späth
 line: seberig
 standing: Documented
-born: 28 June 1791
+born: 28 June 1791, Miltenberg
+sex: f
 sibling_of: maria-juliana-spaeth-1794
 ---
 

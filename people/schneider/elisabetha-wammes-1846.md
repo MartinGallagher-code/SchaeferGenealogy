@@ -2,7 +2,8 @@
 name: Elisabetha Wammes
 line: schneider
 standing: Documented
-born: 30 January 1846
+born: 30 January 1846, Katzenbach
+sex: f
 sibling_of: maria-anna-wammes-1836
 ---
 

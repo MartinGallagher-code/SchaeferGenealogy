@@ -4,8 +4,8 @@ wife: dorothea-hoerter-1653
 married: 16 June 1676
 place: Untererthal
 standing: Probable
-children: peter-scholl-1690 anna-scholl-1724
-also: Their other children were Margaretha (1679), Anna Maria (1680), Catharina (1683) and Michael (1685). A daughter of 1677 is entered without a name and may be Anna.
+children: anna-scholl-1724 margaretha-scholl-1679 anna-maria-scholl-1680 catharina-scholl-1683 michael-scholl-1685 peter-scholl-1690
+also: A daughter baptised on 6 September 1677 is entered without a name and may be Anna.
 ---
 
 # Peter Scholl and Dorothea Hörter
@@ -16,7 +16,11 @@ Her father was a witness. He had been the groom's godfather {UNT-5086.1 UNT-5085
 
 ## Children
 
-- [Peter Scholl](../people/schaefer/peter-scholl-1690.md)
 - [Anna Scholl](../people/schaefer/anna-scholl-1724.md)
+- [Margaretha Scholl](../people/schaefer/margaretha-scholl-1679.md)
+- [Anna Maria Scholl](../people/schaefer/anna-maria-scholl-1680.md)
+- [Catharina Scholl](../people/schaefer/catharina-scholl-1683.md)
+- [Michael Scholl](../people/schaefer/michael-scholl-1685.md)
+- [Peter Scholl](../people/schaefer/peter-scholl-1690.md)
 
-Their other children were Margaretha (1679), Anna Maria (1680), Catharina (1683) and Michael (1685). A daughter of 1677 is entered without a name and may be Anna.
+A daughter baptised on 6 September 1677 is entered without a name and may be Anna.

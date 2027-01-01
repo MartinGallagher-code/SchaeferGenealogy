@@ -18,7 +18,7 @@ Researched and compiled by **Martin Gallagher**, who also keeps these family tre
 | Folder | What it holds |
 |---|---|
 | [`story/`](story) | The history in eight chapters |
-| [`people/`](people) | One document for each person, in a folder for each of the four families |
+| [`people/`](people) | One document for each person, ancestors and their brothers and sisters, in a folder for each of the four families |
 | [`families/`](families) | One document for each couple, with their children |
 | [`places/`](places) | One document for each village and town |
 | [`records/`](records) | The church books, censuses, ship's lists and papers, by region. Each entry has its page or image number, a summary in English and a link |
@@ -33,6 +33,7 @@ Each document starts with a few lines of facts between two `---`. Below them is 
 - `{MIL-3216.3}` points to entry 3 in the document `records/lower-franconia/MIL-3216.md`.
 - `[Documented]` means that a record of the time says so. `[Probable]` means that several records fit together, but no single one says so outright. `[Tradition]` means that the family has handed it down. `[Open]` means that it is a lead, or that the records disagree.
 - `number: 6` is a person's place in one of the four families. Number 1 is the one whose family it is, a father has twice his child's number, and a mother has one more.
+- `sibling_of:` names the ancestor whose brother or sister a person is, and `half: yes` marks one who shared only a father or a mother. A family's document lists all the children in `children:` and half-brothers and half-sisters in `half:`. Children known only without a name, or only from a mention, stay in `also:`. Every brother and sister with a page has at least one record, and `check.py` makes sure of it.
 - `@photo:`, `@pair:` and `@chart:` set a picture or a chart into the story.
 
 Pages of church registers are not copied here, because the archives do not allow it. The links lead to the pages themselves. Matricula and the Moselle and Bohemian archives are free. Archion and Ancestry charge.

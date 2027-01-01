@@ -2,8 +2,9 @@
 name: Franz Anton Weis
 line: seberig
 standing: Documented
-born: 9 March 1784
+born: 9 March 1784, Mönchberg
 died: 8 February 1791
+sex: m
 sibling_of: valentin-weis-1789
 ---
 

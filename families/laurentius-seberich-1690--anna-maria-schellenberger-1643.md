@@ -4,8 +4,7 @@ wife: anna-maria-schellenberger-1643
 married: 10 September 1669
 place: Miltenberg
 standing: Probable
-children: matthaeus-seberich-1682
-also: Their other children were probably Michael, Anna, Johann Michael and Ursula, baptised between about 1671 and 1682. A daughter Anna Maria married in 1711.
+children: michael-seberich-1671 anna-seberich johann-michael-seberich ursula-seberich matthaeus-seberich-1682 anna-maria-seberich-1711
 ---
 
 # Laurentius Seberich and Anna Maria Schellenberger
@@ -16,4 +15,9 @@ It was a double wedding. The bride's brother Franz Schellenberger married on the
 
 ## Children
 
+- [Michael Seberich](../people/seberig/michael-seberich-1671.md)
+- [Anna Seberich](../people/seberig/anna-seberich.md)
+- [Johann Michael Seberich](../people/seberig/johann-michael-seberich.md)
+- [Ursula Seberich](../people/seberig/ursula-seberich.md)
 - [Matthaeus Seberich](../people/seberig/matthaeus-seberich-1682.md)
+- [Anna Maria Seberich](../people/seberig/anna-maria-seberich-1711.md)

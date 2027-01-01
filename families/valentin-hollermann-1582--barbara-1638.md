@@ -2,8 +2,7 @@
 husband: valentin-hollermann-1582
 wife: barbara-1638
 standing: Probable
-children: anna-elisabetha-hollermann-1631
-also: Their other known daughters were Walpurgis (1624) and Anna Maria (1629).
+children: walpurgis-hollermann-1624 anna-maria-hollermann-1629 anna-elisabetha-hollermann-1631
 ---
 
 # Valentin Hollermann and Barbara
@@ -12,4 +11,6 @@ The marriage is not in the books of Miltenberg. Three daughters are known {MIL-3
 
 ## Children
 
+- [Walpurgis Hollermann](../people/seberig/walpurgis-hollermann-1624.md)
+- [Anna Maria Hollermann](../people/seberig/anna-maria-hollermann-1629.md)
 - [Anna Elisabetha Hollermann](../people/seberig/anna-elisabetha-hollermann-1631.md)

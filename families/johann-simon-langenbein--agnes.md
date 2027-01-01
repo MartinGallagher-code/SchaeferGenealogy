@@ -2,8 +2,7 @@
 husband: johann-simon-langenbein
 wife: agnes
 standing: Probable
-children: anna-margaretha-langenbein-1731
-also: They probably also had a son, Johann Henrich (1711).
+children: johann-henrich-langenbein-1711 anna-margaretha-langenbein-1731
 ---
 
 # Johann Simon Langenbein and Agnes, wife of Johann Simon Langenbein
@@ -12,6 +11,5 @@ They lived at Alsenz {OBEC-329939.4}. In 1711 they were probably at Bayerfeld, w
 
 ## Children
 
+- [Johann Henrich Langenbein](../people/schneider/johann-henrich-langenbein-1711.md)
 - [Anna Margaretha Langenbein](../people/schneider/anna-margaretha-langenbein-1731.md)
-
-They probably also had a son, Johann Henrich (1711).

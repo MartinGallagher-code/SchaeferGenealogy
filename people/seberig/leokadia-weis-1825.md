@@ -2,7 +2,8 @@
 name: Leokadia Weis
 line: seberig
 standing: Documented
-born: 25 December 1825
+born: 25 December 1825, Mönchberg
+sex: f
 sibling_of: maria-theresia-weis-1834
 ---
 

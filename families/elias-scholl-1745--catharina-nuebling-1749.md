@@ -4,8 +4,7 @@ wife: catharina-nuebling-1749
 married: 19 February 1776
 place: Untererthal
 standing: Documented
-children: catharina-scholl-1797
-also: Two more children were Anna Catharina (1788–1793) and Laurentius, who married Catharina Fischer in 1817.
+children: anna-catharina-scholl-1788 laurentius-scholl catharina-scholl-1797
 ---
 
 # Elias Scholl and Catharina Nübling
@@ -16,6 +15,6 @@ They were related in the second and third degree and had leave from the papal nu
 
 ## Children
 
+- [Anna Catharina Scholl](../people/schaefer/anna-catharina-scholl-1788.md)
+- [Laurentius Scholl](../people/schaefer/laurentius-scholl.md)
 - [Catharina Scholl](../people/schaefer/catharina-scholl-1797.md)
-
-Two more children were Anna Catharina (1788–1793) and Laurentius, who married Catharina Fischer in 1817.

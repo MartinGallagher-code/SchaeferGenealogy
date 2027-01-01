@@ -4,8 +4,7 @@ wife: margaretha-1716
 married: 30 January 1747
 place: Mönchberg
 standing: Documented
-children: justina-schmitt-1755
-also: They had two sons, Georg Bernhard, baptised in 1749, and Zacharias, baptised in 1751.
+children: georg-bernhard-schmitt-1749 zacharias-schmitt-1751 justina-schmitt-1755
 ---
 
 # Martin Schmitt and Margaretha (probably Hoffmann)
@@ -16,4 +15,6 @@ He was 23. Her father was a juror at Röllbach. The witnesses were Johann Hoffma
 
 ## Children
 
+- [Georg Bernhard Schmitt](../people/seberig/georg-bernhard-schmitt-1749.md)
+- [Zacharias Schmitt](../people/seberig/zacharias-schmitt-1751.md)
 - [Justina Schmitt](../people/seberig/justina-schmitt-1755.md)

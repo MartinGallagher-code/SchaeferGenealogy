@@ -4,8 +4,8 @@ wife: anna-friderich-1679
 married: 17 January 1701
 place: Untererthal
 standing: Probable
-children: catharina-schneider-1709
-also: Two more children were Margaretha (1709) and Michael, who married Anna Maria Nübling in 1733, on the same day as his sister Catharina.
+children: margaretha-schneider-1709 catharina-schneider-1709 michael-schneider-the-younger maria-schneider
+half: catharina-schneider-1690
 ---
 
 # Michael Schneider and Anna Friderich
@@ -16,6 +16,8 @@ It was his third marriage. She came from Seehof and was 21. The witnesses were J
 
 ## Children
 
+- [Catharina Schneider](../people/schaefer/catharina-schneider-1690.md) (by another marriage)
+- [Margaretha Schneider](../people/schaefer/margaretha-schneider-1709.md)
 - [Catharina Schneider](../people/schaefer/catharina-schneider-1709.md)
-
-Two more children were Margaretha (1709) and Michael, who married Anna Maria Nübling in 1733, on the same day as his sister Catharina.
+- [Michael Schneider the younger](../people/schaefer/michael-schneider-the-younger.md)
+- [Maria Schneider](../people/schaefer/maria-schneider.md)

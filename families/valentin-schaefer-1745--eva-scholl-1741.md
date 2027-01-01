@@ -4,8 +4,7 @@ wife: eva-scholl-1741
 married: 8 July 1766
 place: Untererthal
 standing: Probable
-children: johann-schaefer-1771
-also: Their other children were Anna Sidonia (1768), Daniel (1774–1844) and Valentin, who married in 1799.
+children: anna-sidonia-schaefer-1768 johann-schaefer-1771 daniel-schaefer-1774 valentin-schaefer-the-younger
 ---
 
 # Valentin Schäfer and Eva Scholl
@@ -16,6 +15,7 @@ He was 21. She was 25 and had been a widow for seven months. They were related b
 
 ## Children
 
+- [Anna Sidonia Schäfer](../people/schaefer/anna-sidonia-schaefer-1768.md)
 - [Johann Schäfer](../people/schaefer/johann-schaefer-1771.md)
-
-Their other children were Anna Sidonia (1768), Daniel (1774–1844) and Valentin, who married in 1799.
+- [Daniel Schäfer](../people/schaefer/daniel-schaefer-1774.md)
+- [Valentin Schäfer the younger](../people/schaefer/valentin-schaefer-the-younger.md)

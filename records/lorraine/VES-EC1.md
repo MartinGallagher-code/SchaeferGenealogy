@@ -5,7 +5,7 @@ region: lorraine
 volume: 9 NUM/712EC1
 holds: civil registers of Vescheim 1793-1832
 kept_by: Archives départementales de la Moselle, Saint-Julien-lès-Metz. On archives57.com, free.
-entries: 18
+entries: 19
 ---
 
 # Vescheim, 9 NUM/712EC1
@@ -153,3 +153,11 @@ Deaths, December 1829 to December 1832, year tables, view 448, 462, 479 and 492.
 > A search without result: 21 deaths in four years, and no Schneider among them.
 
 <https://www.archives57.com/ark:/23948/1451033.1829238/dao/0/448>
+
+## VES-EC1.19
+
+Births 1831, no. 10, view 467. Read 18 Sep 2026.
+
+> Christophe, born 10 September 1831 at four in the morning, son of Antoine Hinsberger, 34, farmer, and his wife Barbe Baspachil, 30.
+
+<https://www.archives57.com/ark:/23948/1451033.1829238/dao/0/467>

@@ -2,7 +2,8 @@
 name: Christine Schneider
 line: basbagill
 standing: Documented
-born: 5 December 1831
+born: 5 December 1831, Vescheim
+sex: f
 sibling_of: marie-anne-schneider-1825
 ---
 
