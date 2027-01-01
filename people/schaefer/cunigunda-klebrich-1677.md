@@ -12,9 +12,11 @@ sex: f
 
 # Cunigunda Klebrich
 
-Named at her marriage as daughter of the late Hans Klebrich {UNT-5086.7}; the baptism of 1677 agrees {UNT-5086.32}. The entry of 1741 also calls her dead {UNT-5086.18}.
+Cunigunda Klebrich was born at Untererthal on 8 April 1677 and baptised the next day, a daughter of Johannes Klebrich and Barbara. Her godmother was the wife of Johannes Pfeuffer {UNT-5086.32}. Her father died when she was five {UNT-5086.62}.
 
-Further records: {UNT-5086.78}.
+She married Philipp Dieterich on 22 April 1698 {UNT-5086.7}. When her son Johannes was baptised in 1699, the godfather was her first cousin Johannes Klebrich {UNT-5086.39}. Her daughter Maria Eva was baptised on 6 July 1712 {UNT-5086.45}.
+
+She died in January 1713, aged 35, when this daughter was six months old {UNT-5086.78}. At Eva's wedding in 1741 both parents are called dead {UNT-5086.18}.
 
 ## Dates
 

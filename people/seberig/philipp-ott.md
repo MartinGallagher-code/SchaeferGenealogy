@@ -8,4 +8,6 @@ sex: m
 
 # Philipp Ott
 
-Named at his daughter's baptism {LOH-3024.2} and in the note beside Jacob Schellenberger's {LOH-3024.1}.
+Of Lohr am Main. His daughter Margaretha was baptised there on 11 November 1608 {LOH-3024.2}. The mother is not named. Someone wrote later, beside Jacob Schellenberger's baptism, that Jacob had moved to Miltenberg with a daughter of Philipp Ott {LOH-3024.1}.
+
+Three other men named Ott had children at Lohr in the same years, Jost, Michael and Conrad. How they were related is not known. His marriage has not been found.

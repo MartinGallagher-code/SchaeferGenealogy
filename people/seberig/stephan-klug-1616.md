@@ -12,4 +12,6 @@ sex: m
 
 # Stephan Klug
 
-Town councillor and treasurer. His marriage names his father {MIL-3199.7}, his baptism both parents {MIL-3197.7}. His death {MIL-3199.19}.
+Baptised at Miltenberg on 10 October 1616, the son of Michael Klug and Eva. His godfather was called Stephan {MIL-3197.7}. On 6 August 1641, aged 24, he married a young woman named Eva {MIL-3199.7}. Their son Jacob was baptised in July 1649 {MIL-3197.11}.
+
+He sat on the town council and was the treasurer of the town. He died on 8 June 1675, aged 58 {MIL-3199.19}. His widow lived until 1679 {MIL-3199.21}.

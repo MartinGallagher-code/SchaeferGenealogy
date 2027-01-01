@@ -11,6 +11,8 @@ children: johannes-fischer-1717
 
 Married 26 October 1716 at Diebach.
 
+The witnesses were Daniel Fischer and Johannes Zeitz. No parents are named {DIE-0967.2}.
+
 ## Children
 
 - [Johannes Fischer](../people/schaefer/johannes-fischer-1717.md)

@@ -9,9 +9,9 @@ sex: m
 
 # Frantz Zeitz
 
-Both men called Johannes Zeitz who married in 1690 were sons of the late Frantz Zeitz of Diebach {DIE-0965.2} {DIE-0965.3}, so he is the grandfather of Barbara whichever of them was her father. The index of baptisms has two unnamed sons of his, 27 August 1659 and 11 February 1664.
+Frantz Zeitz lived at Diebach and was buried there on 19 August 1669 {DIE-0965.4}. The index of baptisms has two sons of his, one of 27 August 1659 and one of 11 February 1664, neither of them with a name.
 
-Further records: {DIE-0965.4}.
+In 1690 two men called Hans and Johannes Zeitz married at Diebach. Each is called a son of the late Frantz Zeitz of that village, and one of the entries adds that the father had been a respected man, *ehrenhaft* {DIE-0965.2 DIE-0965.3}. Barbara Zeitz was a daughter of one of them, so Frantz was her grandfather in either case [Probable].
 
 ## Dates
 

@@ -12,9 +12,11 @@ sex: f
 
 # Eva Scholl
 
-Probable mother of Johann Schäfer; for the argument see Johann. She first married Valentin Schneider on 4 February 1765 {UNT-5086.21}. He died that December aged 29 {UNT-5086.99}, and she married Valentin Schäfer as 'the widow Eva Schneider' {UNT-5086.22}. She was dead by 4 February 1799, when her son Valentin married {UNT-5086.26}. A widow Eva Schäfer who died on 4 December 1796 aged 54 (register 05086, image 143) is probably her. No other Eva was born to a Johannes Scholl in the baptisms of 1739 to July 1748.
+Eva Scholl was baptised Maria Eva at Untererthal on 6 May 1741. Her godmother was Eva Dieterich. Two men called Johannes Scholl had children at the time, and the priest noted that this father "is called Caspar's son" {UNT-5086.48}. The other couple had no Eva in the baptisms up to July 1748.
 
-Further records: {UNT-5086.48}.
+She married twice within a year and a half. On 4 February 1765 she married Valentin Schneider. They were related in the fourth degree, and her mother had already died {UNT-5086.21}. Her husband died that December, aged 29 {UNT-5086.99}. On 8 July 1766, as "the widow Eva Schneider", she married Valentin Schäfer, who was almost four years younger {UNT-5086.22}. They had at least four children, and she was 29 when the later mayor Johann was baptised {UNT-5086.119 UNT-5086.54 UNT-5086.120 UNT-5086.26}.
+
+She was dead by 4 February 1799, when her son Valentin married {UNT-5086.26}. She is probably the widow Eva Schäffer who died on 4 December 1796, aged 54 [Probable] {UNT-5086.133}.
 
 ## Dates
 

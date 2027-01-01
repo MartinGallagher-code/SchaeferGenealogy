@@ -12,9 +12,11 @@ sex: f
 
 # Anna Schäfer
 
-Named at her marriage as daughter of Martin Schäfer and Barbara {UNT-5086.19}, and as Anna Schäfer in the family book {UNT-5095.1}. Her birth year comes only from the age of 70 at her burial. The baptisms of September 1712 to February 1714 (folios 38 and 39) are not among the online images, which may be why hers was not found.
+Anna Schäfer was born in about 1713, a daughter of Martin Schäfer and Barbara. Both of her parents were born Schäfer, and their fathers were both called Johannes {UNT-5086.19 UNT-5086.11}. The year comes from her age at death. Her baptism was not found. The pages from September 1712 to February 1714 are missing from the images of the register, and she may have been on them.
 
-Further records: {UNT-5086.103}.
+She was about 14 when her mother died a week after the birth of twins {UNT-5086.86}, and about 20 when her father died {UNT-5086.89}.
+
+On 9 February 1745 she married the blacksmith Johannes Fischer of Diebach {UNT-5086.19}. The family book of the parish names her as the mother of the younger blacksmith {UNT-5095.1}. Her husband died in 1764, and she lived as a widow for almost nineteen years. She died on 24 February 1783, aged 70 [Probable] {UNT-5086.103}.
 
 ## Dates
 

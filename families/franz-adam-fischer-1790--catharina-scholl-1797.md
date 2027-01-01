@@ -11,6 +11,8 @@ children: franz-carl-fischer-1818 david-fischer-1819 friedrich-carl-fischer-1820
 
 Married 2 June 1817 at Untererthal.
 
+They were related twice in the third degree and once in the third and fourth, and needed leave. The witnesses were Georg Scholl, the mayor, and Michael Fischer {UNT-5086.29}. The groom's sister had married the bride's brother five weeks before {UNT-5086.126}.
+
 ## Children
 
 - [Franz Carl Fischer](../people/schaefer/franz-carl-fischer-1818.md)

@@ -11,6 +11,8 @@ children: maria-anna-wammes-1836 elisabetha-wammes-1846 catharina-wammes-1848 jo
 
 Married 23 May 1842 at Katzenbach.
 
+He was 27 and she was 26, and their first child was nearly six. The witnesses were Johann Reeb, shoemaker in Rockenhausen, and Conrad Eichenlaub, farmer in Katzenbach {ROCC-326728.1 ROCC-326724.6}. Their daughter became a Wammes by the marriage.
+
 ## Children
 
 - [Maria Anna Wammes](../people/schneider/maria-anna-wammes-1836.md)

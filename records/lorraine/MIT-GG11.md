@@ -14,7 +14,7 @@ entries: 2
 
 Burials, 16 February 1779, view 4. Read 2026.
 
-> Dominicus Glaudon, aged about 45, citizen and labourer, husband of Marguerite Dulas.
+> Dominicus Glaudon, aged about 45, citizen and labourer, husband of Marguerite Dulas, buried the next day. Witnesses Michel Lhuillier and Mathias Schneider, who both signed.
 
 <https://www.archives57.com/ark:/23948/1358084.1826241/dao/0/4>
 

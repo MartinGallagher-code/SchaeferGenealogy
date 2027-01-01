@@ -11,6 +11,8 @@ children: johannes-fischer-1748
 
 Married 9 February 1745 at Untererthal.
 
+He came from Diebach. No kinship is recorded. Johannes Schäfer and Martin Müller were among the witnesses {UNT-5086.19}.
+
 ## Children
 
 - [Johannes Fischer](../people/schaefer/johannes-fischer-1748.md)

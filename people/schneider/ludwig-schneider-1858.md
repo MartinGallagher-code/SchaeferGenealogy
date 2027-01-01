@@ -8,4 +8,4 @@ sibling_of: elisabeth-schneider-1862
 
 # Ludwig Schneider
 
-Born 29 April 1858 {ROCC-326725.5}.
+He was born at Katzenbach on 29 April 1858 and baptised on 8 May. His godfather was Philipp Roesel, a citizen of the village {ROCC-326725.8}. Nothing more is known of him.

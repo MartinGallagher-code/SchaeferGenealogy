@@ -12,9 +12,11 @@ sex: f
 
 # Anna Schipper
 
-Named at her marriage as daughter of Thomas Schipper {UNT-5086.2}. The baptism of 1661 does not name the child, but the godmother was an Anna {UNT-5085.21}. The burial names her as wife of Philipp Klebrich the younger.
+Anna Schipper was baptised at Untererthal on 21 June 1661, a daughter of Thomas Schipper. The entry does not name the child, but the godmother was Anna, the wife of Caspar Dieterich the younger [Probable] {UNT-5085.21}. Her mother died when she was twelve, and five months later her father married again {UNT-5085.64 UNT-5085.41}.
 
-Further records: {UNT-5086.67}.
+On 22 January 1686 she married Philipp Klebrich {UNT-5086.2}. Her son Johannes was baptised on 12 January 1687 {UNT-5086.34}.
+
+"Anna, wife of Philipp Klebrich junior" died on 12 March 1691 {UNT-5086.67}. She was 29.
 
 ## Dates
 

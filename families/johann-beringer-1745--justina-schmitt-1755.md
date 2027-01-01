@@ -11,6 +11,8 @@ children: maria-lucia-beringer-1779 joseph-anton-beringer-1781 maria-sabina-beri
 
 Married 14 June 1778 at Erlenbach am Main.
 
+He came from Schippach. She was 22 and the widow of Adam Gress of Mönchberg. Both fathers stood as witnesses {ERL-1213.2}. They settled at Mönchberg, where seven children were baptised {MOE-3268.5 MOE-3268.4}.
+
 ## Children
 
 - [Maria Lucia Beringer](../people/seberig/maria-lucia-beringer-1779.md)

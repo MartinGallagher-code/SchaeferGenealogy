@@ -5,12 +5,17 @@ married: 28 February 1699
 place: Dielkirchen
 standing: Probable
 children: johann-wammes-1709
+also: Their other known children were Anna Apollonia (1701), Johann Henrich (1708), Johann Peter (1711) and Anna Margaretha (1713).
 ---
 
 # Friedrich Wammes and Anna Christina Odermann
 
 Married 28 February 1699 at Dielkirchen.
 
+The wedding was in the Lutheran church, the bride's. The groom was a Catholic {DIEP-58821.2 BAYC-326774.2}. Four of the children known were baptised by the Lutheran pastor and the last one by the Catholic priest {DIEP-58821.5 DIEP-58821.6 DIEP-58821.1 DIEP-58821.7 BAYC-326774.1}. A son of two was buried in December 1708 {DIEP-58821.8}.
+
 ## Children
 
 - [Johann Wammes](../people/schneider/johann-wammes-1709.md)
+
+Their other known children were Anna Apollonia (1701), Johann Henrich (1708), Johann Peter (1711) and Anna Margaretha (1713).

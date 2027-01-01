@@ -11,7 +11,11 @@ sex: f
 
 # Anna Seber
 
-Named at her marriage as daughter of the late Philipp Seber {UNT-5085.38}. The baptism of 1636 does not name the child, but the godmother was an Anna {UNT-5085.10}. Philipp was called a child 'of the first marriage' of his father in 1698 {UNT-5086.7}, so she died before her husband. An Anna, wife of a Caspar Dieterich, was buried on 27 April 1675 (register 05085, image 150), but there were two Caspars.
+Anna Seber was baptised at Hammelburg on 6 April 1636, a daughter of Philipp Seber. The people of Untererthal had taken refuge in the town. The entry does not name the child. The godmother was Anna, the wife of Heinrich Rothemel [Probable] {UNT-5085.10}. Her father died when she was three {UNT-5085.56}.
+
+In January 1657, still single, she was a godmother herself {UNT-5085.80}. She married Caspar Dieterich on 9 September 1659, aged 23 {UNT-5085.38}. Her son Philipp was baptised in 1670 {UNT-5085.24}.
+
+She died before her husband, who married again {UNT-5086.7}. An Anna, wife of a Caspar Dieterich, was buried on 27 April 1675, but there were two men of that name [Open] {UNT-5085.96}.
 
 ## Dates
 

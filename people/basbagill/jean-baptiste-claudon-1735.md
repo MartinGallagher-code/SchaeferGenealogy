@@ -11,4 +11,8 @@ sex: m
 
 # Jean Baptiste Claudon
 
-Named as Dominique's late father in 1735 and 1762 {MIT-GG2.1 MIT-GG7.1}. His marriage names his parents {MIT-GG6.1}. His father was at his burial {MIT-GG9.5}.
+He married Marie Lhuillier at Mittelbronn on 13 January 1728. Both fathers were there and signed, and so did he {MIT-GG6.1}. In January 1734 he signed at his mother's burial {MIT-GG9.4}. A year later, on 13 January 1735, he died himself, on his seventh wedding day. His father and his father-in-law were at the burial {MIT-GG9.5}.
+
+He left a small son, Jean Baptiste, who died in August 1745, aged about eleven {MIT-GG10.2}. His wife was expecting another child. Dominique was born in May {MIT-GG2.1}.
+
+His marriage names his parents {MIT-GG6.1}. His own baptism was not found. The baptisms of Mittelbronn from those years have gaps. His age at death was not written down {MIT-GG9.5}.

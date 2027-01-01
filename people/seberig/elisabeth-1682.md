@@ -9,4 +9,4 @@ sex: f
 
 # Elisabeth
 
-Named at her son's baptism {MIL-3197.12}. Her death {MIL-3199.22}.
+The wife of Leonhard Helferich. Her son Wendelin was baptised at Miltenberg in September 1650 {MIL-3197.12}. She died on 26 June 1682, three years before her husband {MIL-3199.22 MIL-3199.24}. Her maiden name is not known, and the marriage is not in the books of the town.

@@ -9,9 +9,9 @@ sex: m
 
 # Cyriacus Friderich
 
-Father of Caspar Friderich by Caspar's marriage {THU-4951.2}. His wife Ottilia is named from 1669 on and died as his widow in March 1702. Caspar married in 1673, so she need not have been Caspar's mother.
+Cyriacus Friderich lived at Seehof in the parish of Thulba. His son Caspar married there on 10 January 1673 {THU-4951.2}. He died on 4 April 1694, a married man. His widow Ottilia died in March 1702 {THU-4951.3}.
 
-Further records: {THU-4951.3}.
+Ottilia is named as his wife from 1669 on, when the register begins. Caspar was nearly grown by then, so she was not necessarily his mother [Open].
 
 ## Dates
 

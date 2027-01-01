@@ -8,4 +8,4 @@ sibling_of: elisabeth-schneider-1862
 
 # Catharina Schneider
 
-Born 25 June 1874, died 3 July {ROCC-326726.1}.
+She was born at Katzenbach on 25 June 1874 and baptised on the 28th. Catharina Simon was her godmother {ROCC-326726.1}. She died on 3 July, eight days old {ROCC-326730.8}. A sister born in 1879 was given the same name.

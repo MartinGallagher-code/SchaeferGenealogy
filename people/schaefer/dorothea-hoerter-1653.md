@@ -12,9 +12,11 @@ sex: f
 
 # Dorothea Hörter
 
-Named at her marriage as daughter of Peter Hörter {UNT-5086.1}. The baptism of 1653 does not name the child, but the godmother was a Dorothea {UNT-5085.16}.
+Dorothea Hörter was baptised at Untererthal on 10 February 1653, a daughter of Peter Hörter and Anna. The child's name is not in the entry. The godmother was Dorothea, the young wife of Moritz Pfaff [Probable] {UNT-5085.16}.
 
-Further records: {UNT-5086.71}.
+On 16 June 1676, aged 23, she married Peter Scholl. Her father was a witness {UNT-5086.1}. He had also been the godfather of her husband, 27 years before {UNT-5085.14}. Six children are known, born between 1677 and 1690 {UNT-5086.113}.
+
+Dorothea, wife of Peter Scholl, died on 21 March 1702, aged 49 {UNT-5086.71}.
 
 ## Dates
 

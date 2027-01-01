@@ -12,9 +12,13 @@ sex: m
 
 # Peter Nübling
 
-The marriage names his parents {UNT-5086.16} and the baptism of December 1705 agrees {UNT-5086.41}. The burial at 80 or 81 fits within a year. The family book names him and his wife as the parents of Anna Maria Fischer {UNT-5095.1}. He was a brother of Johannes Nübling the elder; the marriages of 1776 and 1817 between their descendants needed dispensations.
+Peter Nübling was baptised at Untererthal in December 1705, a son of Peter Nübling and Anna. The day is hidden in the fold of the page. His godfather was Peter, a son of Peter Scholl and so probably his mother's brother {UNT-5086.41 UNT-5086.37}.
 
-Further records: {UNT-5086.104}.
+On 24 November 1733 he married Catharina Schneider. It was a double wedding: his sister Anna Maria married the bride's brother Michael on the same day. Both couples were related in the fourth degree and had leave from the papal nuncio at Cologne {UNT-5086.16}.
+
+He was a juror of the village court when his daughter Anna Maria married in 1773, and he was a witness at that wedding {UNT-5086.23}. He and his brother Johannes were the grandfathers of a couple who married in 1817, Franz Adam Fischer and Catharina Scholl, who needed leave for that reason among others {UNT-5086.29 UNT-5095.1 UNT-5095.2}.
+
+His wife died in December 1763 {UNT-5086.97}. He died a widower on 6 November 1785. His age is written as 80 or 81. He was a month short of 80 {UNT-5086.104}.
 
 ## Dates
 

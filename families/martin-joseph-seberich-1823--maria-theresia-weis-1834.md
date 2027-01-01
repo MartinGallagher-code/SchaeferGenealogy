@@ -11,6 +11,8 @@ children: joseph-anton-seberich-1856 elizabeth-seberig-1858 klara-barbara-seberi
 
 Married 28 October 1855 at Miltenberg.
 
+He was a boatman of house 43, and 31 years old. She was a locksmith's daughter from Mönchberg, and 21. Both were single, and they needed no dispensation. A witness was Emil Weis, a locksmith of Mönchberg, probably her brother {MIL-3217.1}. The parish counted their children from one to six. They lived at house 142 in 1856 and at house 149 from 1858 {MIL-3216.1 MIL-3216.2 MIL-3216.6}.
+
 ## Children
 
 - [Joseph Anton Seberich](../people/seberig/joseph-anton-seberich-1856.md)

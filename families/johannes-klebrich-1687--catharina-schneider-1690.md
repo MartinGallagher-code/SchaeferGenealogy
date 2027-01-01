@@ -11,6 +11,8 @@ children: margaretha-klebrich-1714 catharina-klebrich-1716
 
 Married 21 February 1713 at Untererthal.
 
+The witnesses were Johannes Eylingsfeldt and Johannes Herlein the elder {UNT-5086.12}.
+
 ## Children
 
 - [Margaretha Klebrich](../people/schaefer/margaretha-klebrich-1714.md)

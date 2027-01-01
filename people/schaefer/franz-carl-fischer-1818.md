@@ -8,4 +8,6 @@ sibling_of: katharina-fischer-1822
 
 # Franz Carl Fischer
 
-Eldest brother of Catharina Fischer (born 1822), who married Georg Franz Schäfer in 1849. Nothing later was found. Birth: 21 Mar 1818 {UNT-5086.59}; Baptism: 21 Mar 1818 {UNT-5086.59}.
+Franz Carl Fischer was born at Untererthal on 21 March 1818, nine months after his parents' wedding, the first of their eleven children. His godfather was Johann Joseph Fischer of the same village {UNT-5086.59 UNT-5086.29}. Katharina Fischer was his sister.
+
+Nothing later was found.

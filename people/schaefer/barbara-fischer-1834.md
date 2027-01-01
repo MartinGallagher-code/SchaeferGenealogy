@@ -8,4 +8,10 @@ sibling_of: katharina-fischer-1822
 
 # Barbara Fischer
 
-Youngest sister of Catharina Fischer (born 1822), who married Georg Franz Schäfer in 1849. The father Franz Adam Fischer farmed away from Untererthal from about 1825 to at least 1834: at Hammelburg, as farmer of the town's hospital, and then as tenant of Schloss Saaleck. She married Johann Herrlein the younger, not the Johann Herrlein who was the husband of her sister Anna Maria. No death was found; the deaths of Untererthal were not searched for her. Birth: 30 Nov 1834, Schloss Saaleck {HAM-2065.6}; Baptism: 1 Dec 1834, Hammelburg {HAM-2065.6}; Residence: 25 Jan 1859 {UNT-5089.10}; Marriage to Johann Herrlein the younger: 25 Jan 1859 {UNT-5089.10}; Entry in the family book by houses: after 1867 {UNT-5096.5}.
+Barbara Fischer was born at Saaleck Castle, above Hammelburg, at half past six in the evening on 30 November 1834 and was baptised the next day. She was the youngest of the eleven children of Franz Adam Fischer, tenant of the castle farm, and Catharina Scholl. Her godmother was Barbara Scholl of Untererthal {HAM-2065.6}.
+
+On 25 January 1859 she married Johann Herrlein of house 32, a farmer, whose parents were both dead. The witnesses were Andreas Niebling and G. Niebling {UNT-5089.10}. He is called the younger. His namesake, the husband of her sister Anna Maria, lived in house 20 {UNT-5096.4}.
+
+The family book by houses lists seven children in house 32: Johann Friedrich (1857, before the marriage), Johann Donat (1859), Joseph (1860), Barbara (1861), Katharina (1864), Michael Longinus (1866) and Johann Theodor, who was born in 1867 and died in 1868 {UNT-5096.5}.
+
+Her death was not looked for in the registers of Untererthal, and no other record of it is known.

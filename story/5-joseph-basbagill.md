@@ -80,7 +80,7 @@ Two sons of this couple carried the name Joseph, and either could be the man of 
 
 ### The older Pospischils and the Vorels
 
-Engelbert's own baptism has not been found, though the books of the town and of eleven parishes nearby were searched. His marriage names his father only as Franz Pospischil {CT-1969.1}. There were two, father and son. **Franz the elder** died in 1726. **Franz the younger** was a weaver too, lived at house 175 and died in 1787 at a great age. The younger is the better candidate, because the priest wrote "the late" before the name of a dead father and did not write it here [Probable] {CT-1945.4 CT-1973.2}.
+Engelbert's own baptism has not been found, though the books of the town and of seventeen parishes nearby were searched. His marriage names his father only as Franz Pospischil {CT-1969.1}. There were two, father and son. **Franz the elder** died in 1726. **Franz the younger** was a weaver too, lived at house 175 and died in 1787 at a great age. The younger is the better candidate, because the priest wrote "the late" before the name of a dead father and did not write it here [Probable] {CT-1945.4 CT-1973.2}.
 
 If so, Engelbert's mother was **Dorothea Vorel**, who married Franz in July 1726 and was buried in May 1730 [Probable] {CT-1945.2 CT-1945.5}. Her family can be followed furthest of all. Her grandparents were **Adam Vorel** and **Dorota**. Their wedding, on 24 March 1640, in the middle of the Thirty Years' War, is the first entry in the town's marriage book [Probable] {CT-1968.1 CT-1944.1}.
 

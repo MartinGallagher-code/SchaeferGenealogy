@@ -8,4 +8,4 @@ sibling_of: valentin-weis-1789
 
 # Carl Joseph Weis
 
-Baptised in February 1787 {MOE-3268.1}.
+Baptised at Mönchberg in February 1787, the third child of Franz Weis and Maria Anna Hagel {MOE-3268.1}. Nothing later is known.

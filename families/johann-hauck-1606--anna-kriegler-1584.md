@@ -11,6 +11,8 @@ children: nicolaus-hauck-1611
 
 Married 28 August 1606 at Miltenberg.
 
+He was the son of a tavern-keeper, and her father was dead {MIL-3199.2}. That the couple of 1606 are the parents of Nicolaus is probable {MIL-3197.6}.
+
 ## Children
 
 - [Nicolaus Hauck](../people/seberig/nicolaus-hauck-1611.md)

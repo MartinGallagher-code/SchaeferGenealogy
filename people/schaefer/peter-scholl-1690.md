@@ -12,9 +12,13 @@ sex: m
 
 # Peter Scholl
 
-A widower when he married Eva Dieterich {UNT-5086.18}. His first wife, Christina Rothhemel, was buried seven months before {UNT-5086.93}. That marriage names his parents, Peter Scholl and Dorothea {UNT-5086.13}, and the baptism of 1690 agrees {UNT-5086.37}. The burial gives his age as 70; by the baptism he was 76. Other children with Eva: Johannes Caspar 16 July 1744 (died February 1745), Maria Barbara 21 Nov 1747, Johannes Matthäus 14 Oct 1749, Anna Christina 30 Apr 1751 (register 05086, images 76-79).
+Peter Scholl was baptised at Untererthal in September 1690, probably on the 17th, a son of Peter Scholl and Dorothea. His godfather was Peter, a son of Johannes Schäfer {UNT-5086.37}. He was 11 when his mother died {UNT-5086.71}.
 
-Further records: {UNT-5086.100}.
+He married twice. On 31 January 1718 he married Christina Rothhemel, a daughter of the hunter Matthaeus Rothhemel {UNT-5086.13}. She died on 22 April 1741 {UNT-5086.93}. Seven months later, on 20 November 1741, he married Eva Dieterich. He was 51 and she was 29 {UNT-5086.18}.
+
+With Eva he had at least five children: Johannes Caspar (1744, who died in February 1745), Elias (1745), Maria Barbara (1747), Johannes Matthäus (1749) and Anna Christina (1751) {UNT-5086.118 UNT-5086.50}. He was 60 when the last was born.
+
+He died on 6 June 1767. The register says that he was 70, but by his baptism he was 76 [Probable] {UNT-5086.100}.
 
 ## Dates
 

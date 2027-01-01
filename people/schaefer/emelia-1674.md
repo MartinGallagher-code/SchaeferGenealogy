@@ -9,7 +9,11 @@ sex: f
 
 # Emelia (name not known)
 
-She is entered as mother of Hans Niebling at her death {UNT-5085.68}. A second copy of the entry (register 05086, image 117, fol. 1) has the forename written over, ending in '-ala' or '-ela'. Not explained: the mason Hans Niebling had married an Elisabeth Herlin in 1628 {UNT-5085.28}. Emelia may be a third wife whose marriage is not entered, or one of the clerks has the name wrong.
+"Hans Nibling's mother Emelia died", the priest wrote on 7 February 1674 {UNT-5085.68}. She is known only from this entry and from a second copy of it. In the copy the forename is written over and ends in "-ala" or "-ela" {UNT-5086.127}.
+
+Her husband was probably the mason Hans Nübling, who had died in 1637 {UNT-5085.54}. But the mason married an Elisabeth Herlin in 1628, after the death of his wife Helena {UNT-5085.28 UNT-5085.44}. Either Emelia was a third wife whose marriage is not entered, or one of the clerks has the name wrong [Open].
+
+An Amelia Scholl lived in the village at the time, but she married Hans Pfeuffer in 1628 and is another woman {UNT-5085.27}.
 
 ## Dates
 

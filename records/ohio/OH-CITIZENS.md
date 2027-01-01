@@ -3,7 +3,7 @@ code: OH-CITIZENS
 title: Naturalisations and a passport
 region: ohio
 kept_by: Probate Court, Franklin County, Ohio, and National Archives (US).
-entries: 3
+entries: 4
 ---
 
 # Naturalisations and a passport
@@ -31,3 +31,9 @@ United States passport application no. 9844, Joseph Schaefer, Columbus, sworn 6 
 > Born at Kirchheim near Würzburg, Bavaria, 16 February 1861; sailed on the Belgenland from Antwerp about 19 March 1881; a butcher in Columbus. It gives his naturalisation as 2 April 1899, a slip for 1886.
 
 <https://www.ancestry.com/discoveryui-content/view/1206104:1174>
+
+## OH-CITIZENS.4
+
+Probate Court of Franklin County, Ohio, general index to certificates of naturalisation, 1859-1906, pp. 15-16 and 281. FamilySearch, FHL film 285187, images 12 and 145 of 213. Read 4 Nov 2026.
+
+> No Basbagill, Baschiel, Baspachil or Pospischil among the entries of 1859 to 1875. The county's other court, the Court of Common Pleas, also made citizens, and its papers have not been searched.

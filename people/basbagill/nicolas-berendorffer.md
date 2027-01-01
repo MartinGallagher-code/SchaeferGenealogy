@@ -8,4 +8,4 @@ sex: m
 
 # Nicolas Berendorffer
 
-Day-labourer of Brouviller. He put his mark to his daughter's betrothal on 30 April 1741 {BRO-E1.1}.
+A day-labourer of Brouviller. On 30 April 1741 he was in the church when his daughter Magdalene was betrothed to Antoine Schneider of Vescheim, and made his mark under the entry {BRO-E1.1}. Nothing else is known of him.

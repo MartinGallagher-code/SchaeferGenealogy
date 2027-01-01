@@ -11,9 +11,11 @@ sex: m
 
 # Simon Klebrich
 
-Son of Jörg Kleberich, born after his father's death. The baptism of 1620 does not name the child, but the godfather was a Simon, and the first known son of Simon was born in 1644. His sons Johannes {UNT-5085.42} and Philipp {UNT-5086.2} are both ancestors.
+Simon Klebrich was baptised at Untererthal on 29 March 1620. His father, Jörg Kleberich, had died before he was born. The entry does not name the child. The godfather was Simon Pfaff [Probable] {UNT-5085.3}.
 
-Further records: {UNT-5085.3 UNT-5086.63}.
+His first known son was baptised at Hammelburg in August 1644, when the village had fled there {UNT-5085.12}. Two more sons followed in 1647 and 1652 {UNT-5085.77 UNT-5085.78}. In February 1656 he acted for a groom at a wedding. Johannes married in 1674 and Philipp in 1686, and both are ancestors {UNT-5085.42 UNT-5086.2}.
+
+He died on 14 December 1686. Magdalena Klebrich died five days later. She had been named as his wife in 1660 {UNT-5086.63}. Whether she was also the mother of his sons is not shown, and his marriage was not found [Open].
 
 ## Dates
 

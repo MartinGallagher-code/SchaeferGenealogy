@@ -8,4 +8,4 @@ sibling_of: elisabeth-schneider-1862
 
 # Franz Schneider
 
-Born 9 November 1865 {ROCC-326725.5}.
+He was born at Katzenbach on 9 November 1865 and baptised on the 26th. His godfather was Franz Hassler, a single man of Schmittweiler {ROCC-326725.11}. Nothing more is known of him.

@@ -11,6 +11,8 @@ children: johann-andreas-spaeth-1783 franz-joseph-spaeth-1786 joseph-anton-spaet
 
 Married May 1782 at Miltenberg.
 
+He was 24, a boatman's son. She came from Weilbach. The entry calls her Margaretha, and a later hand put 'Anna Maria, née Zorn' in the margin. The witnesses were Martin Zeller and Jacob Doni, citizens of the town {MIL-3208.2}. Their five children were baptised between April 1783 and May 1794 {MIL-3206.1 MIL-3206.2}.
+
 ## Children
 
 - [Johann Andreas Späth](../people/seberig/johann-andreas-spaeth-1783.md)

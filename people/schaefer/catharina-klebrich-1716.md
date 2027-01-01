@@ -12,9 +12,11 @@ sex: f
 
 # Catharina Klebrich
 
-The marriage names her parents {UNT-5086.20} and the baptism of 1716 agrees {UNT-5086.47}. The burial of 5 June 1759 names only 'Catharina Nübling', but her husband married again the next April {UNT-5095.2}, and she is called dead in 1776 {UNT-5086.24}.
+Catharina Klebrich was baptised at Untererthal on 11 April 1716, a daughter of Johannes Klebrich and Catharina. Her godmother was Catharina, the wife of Daniel Besdörffer {UNT-5086.47}.
 
-Further records: {UNT-5086.95}.
+She married Johannes Nübling the elder on 2 March 1745, when she was 28 {UNT-5086.20}. She had five children, and her daughter Anna Catharina was baptised in 1749 {UNT-5095.2 UNT-5086.52}.
+
+A Catharina Nübling died on 5 June 1759 {UNT-5086.95}. The entry gives no age and no husband, but Johannes married again the following April {UNT-5095.2}, and at her daughter's wedding in 1776 she is "the late Catharina" {UNT-5086.24}. So the burial is probably hers [Probable]. She was 43.
 
 ## Dates
 

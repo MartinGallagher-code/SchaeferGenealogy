@@ -7,6 +7,8 @@ children: catharina-herbart-1622
 
 # Caspar Herbart and Dorothea (name not known)
 
+The marriage was not found. Dorothea died in 1628, and Caspar married Elisabetta Schipper in 1630 {UNT-5085.45 UNT-5085.29}.
+
 ## Children
 
 - [Catharina Herbart](../people/schaefer/catharina-herbart-1622.md)

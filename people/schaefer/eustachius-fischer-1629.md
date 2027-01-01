@@ -9,9 +9,11 @@ sex: m
 
 # Eustachius Fischer
 
-Father of Catharina Zink by her marriage {UNT-5085.26}. A daughter Barbara 'of the late Eustachius Fischer of Untererthal' married at Hammelburg in November 1634 (Hammelburg St. Johannes 02049, image 20).
+Eustachius Fischer lived at Untererthal when its oldest register begins, and his is the oldest Fischer family known there. He died on 18 March 1629 {UNT-5085.46}.
 
-Further records: {UNT-5085.46}.
+Three daughters are known from their marriages: Catharina married Hans Zink in 1626 {UNT-5085.26}, Margaretha married Caspar Kröling in 1633 {UNT-5085.87}, and Barbara married Hans Uhl at Hammelburg in 1634. That last entry calls him "the late Eustachius Fischer of Untererthal" {HAM-2049.1}.
+
+The index of marriages at Hammelburg from 1546 to 1620 has no Fischer of Untererthal.
 
 ## Dates
 

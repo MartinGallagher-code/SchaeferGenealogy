@@ -3,7 +3,7 @@ code: NEWSPAPERS
 title: Newspapers
 region: general
 kept_by: Columbus papers; Bayerische Staatsbibliothek, digiPress.
-entries: 4
+entries: 6
 ---
 
 # Newspapers
@@ -12,7 +12,7 @@ entries: 4
 
 Columbus Dispatch, 22 June 1913, p. 26.
 
-> A surprise party at 757 Germania Street for the birthday of Mrs. Adam Schaefer. Among the guests were Mr. and Mrs. J. Schneider jr. and Mrs. J. Schneider sr.
+> 'A party of friends gave a surprise at the home of Mr. and Mrs. Adam Schaefer, 757 Germania street, in honor of the latter's birthday anniversary.' Present were Mr. and Mrs. J. Schneider jr., Mr. and Mrs. Kilbourne, Mr. and Mrs. Miller, Mrs. J. Schneider sr., Mrs. M. Wipple, Mrs. J. Schaefer, Miss Olga, Miss Hedwig and Miss Emma Schaefer, Miss Anna Offenburger, Miss Casilda and Miss Anna Schaefer, Mr. P. Gordon, Mr. Robert Schaefer, Mr. P. Sachs, Mr. Arthur Schaefer and Mr. Frank Schaefer.
 
 ## NEWSPAPERS.2
 
@@ -35,3 +35,15 @@ Würzburger Stadt- und Landbote, Nr. 281, 25 November 1858, p. 1591. Bayerische 
 > Notice of a timber auction, signed 'Georg Franz Schäfer, Pächter des Hofgutes Sellenberg'.
 
 <https://digipress.digitale-sammlungen.de/view/bsb10503707_00715>
+
+## NEWSPAPERS.5
+
+The Catholic Times, Columbus, 14 July 1961, p. 8, 'Requiescant'. Library of Congress, Chronicling America. Read 17 Sep 2026.
+
+> 'Shaefer, James A., 69. July 7, Corpus Christi, St. Joseph Cemetery.' The age, the day and the cemetery are those of John A. Schaefer, and the state's index has no James A. Schaefer who died in Ohio that year.
+
+## NEWSPAPERS.6
+
+Death notice of Mary Hedgepath, Springfield, Ohio, 30 December 1974. A clipping on Ancestry. Read 23 Nov 2026.
+
+> Mary Hedgepath, 89, died on Friday at the Burt Nursing Home. Burial on Tuesday at Calvary Cemetery. No husband or parents are named.

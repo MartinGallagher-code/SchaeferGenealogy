@@ -8,4 +8,4 @@ sibling_of: elisabeth-schneider-1862
 
 # Johannes Schneider
 
-Born 5 April 1864 {ROCC-326725.5}.
+He was born at Katzenbach on 5 April 1864 and baptised on the 17th. His mother's brother Johannes Wammes, then 14, was his godfather {ROCC-326725.10 ROCC-326725.3}. Nothing more is known of him.

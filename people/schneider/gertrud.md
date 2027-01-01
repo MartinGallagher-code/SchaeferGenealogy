@@ -8,4 +8,6 @@ sex: f
 
 # Gertrud
 
-Melchior's wife, mother of Urban (married 1775) and of Elisabetha, baptised in November 1762 {ROCC-326721.10 ROCC-326721.1}. Her maiden name is not recorded.
+She was the wife of Melchior Schneider. Her maiden name is not recorded.
+
+She is named twice: in November 1762, when her daughter Elisabetha was baptised and the family was of Winterthal {ROCC-326721.1}, and in December 1775, when her son Urban married at Würzweiler {ROCC-326721.10}. In 1787 Philipp Schneider, who was probably her son, had a daughter baptised Gertrud {ROCC-326722.1}.

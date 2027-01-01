@@ -3,7 +3,7 @@ code: GRAVES
 title: Graves and burials
 region: ohio
 kept_by: Find a Grave, and a parish record of interments.
-entries: 7
+entries: 11
 ---
 
 # Graves and burials
@@ -12,7 +12,7 @@ entries: 7
 
 Find a Grave, Saint Joseph Cemetery, Lockbourne, Ohio (cemetery 43149) and Mount Calvary Cemetery, Columbus (42241). Read 17 Sep 2026.
 
-> Saint Joseph: Joseph M. Basbagill, April 1850 - 4 February 1922, and Elizabeth M. Seberig Basbagill, died 20 January 1934. Mount Calvary: Frank Basbagill, 2 February 1869 - 10 October 1925. Joseph M. Basbagill, April 1850 - 4 February 1922, and Elizabeth M. Seberig Basbagill, died 20 January 1934. Also Clara Seberig Miller, 25 February 1860 - 16 December 1928.
+> Saint Joseph: Joseph M. Basbagill, April 1850 - 4 February 1922, and Elizabeth M. Seberig Basbagill, died 20 January 1934. Also Clara Seberig Miller, 25 February 1860 - 16 December 1928. Mount Calvary: Frank Basbagill, 2 February 1869 - 10 October 1925.
 
 <https://www.findagrave.com/cemetery/43149/saint-joseph-cemetery>
 
@@ -52,7 +52,7 @@ Find a Grave, memorial 81651161 (Emma Schaefer), list of children.
 
 Gravestone of Elizabeth Schaefer, St. Joseph Cemetery, Lockbourne, Ohio; photograph on Find a Grave, memorial 62320222. Read 7 Dec 2026.
 
-> Born June 18, 1862.
+> 'MOTHER / ELIZABETH SCHAEFER / JUNE 18, 1862 / DEC. 14, 1919'. The page gives the burial as 17 December 1919, in the space beside Adam.
 
 <https://www.findagrave.com/memorial/62320222>
 
@@ -61,3 +61,35 @@ Gravestone of Elizabeth Schaefer, St. Joseph Cemetery, Lockbourne, Ohio; photogr
 Record of interments of a Catholic parish in Columbus, Ohio, p. 3, November 1891. Photographs of the book on Ancestry. Read 24 Sep 2026.
 
 > Mathias Keller of 'Mildenberg, Unterfranken', died 1 November 1891, aged 72, buried at Mount Calvary.
+
+## GRAVES.8
+
+Gravestone of Adam Schaefer, St. Joseph Cemetery, Lockbourne, Ohio; photograph on Find a Grave, memorial 62320150. Read 7 Dec 2026.
+
+> 'FATHER / ADAM SCHAEFER / DEC. 24, 1865 / DEC. 21, 1915 / REST IN PEACE'. The page gives the burial as 24 December 1915, in the space beside Elizabeth.
+
+<https://www.findagrave.com/memorial/62320150>
+
+## GRAVES.9
+
+Gravestone of Lillian E. Miller, St. Joseph Cemetery, Lockbourne, Ohio; photograph on Find a Grave, memorial 116079484. Read 7 Dec 2026.
+
+> 'LILLIAN E. MILLER / MAR. 7, 1889 / NOV. 1, 1982'.
+
+<https://www.findagrave.com/memorial/116079484>
+
+## GRAVES.10
+
+Find a Grave, index entries for St. Joseph Cemetery, Lockbourne, Ohio, memorials 227451819 and 239736320. Read 15 Sep 2026.
+
+> John A. Schaefer, 26 November 1891 - 7 July 1961. Anna M. Schaaf, 1895-1984.
+
+<https://www.findagrave.com/memorial/227451819>
+
+## GRAVES.11
+
+Gravestone of the Hedgepath couple, Grandview Cemetery, Chillicothe, Ohio; photograph on Find a Grave, memorial 127395713. Read 23 Nov 2026.
+
+> 'HEDGEPATH / WILLIAM A. 1870-1933 / MARY E. 1885-19'. Her year of death was never cut.
+
+<https://www.findagrave.com/memorial/127395713>

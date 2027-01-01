@@ -14,6 +14,6 @@ entries: 1
 
 Betrothal of 30 April and marriage of 2 May 1741, view 97. Read 1 Jan 2027.
 
-> Antoine Schneider, widower of Barbe Bilmann, of Vescheim, and Magdalene Berendorffer, daughter of Nicolas Berendorffer and Marie Ganzer, labourers of Brouviller. Her father made his mark.
+> Antoine Schneider, day-labourer, widower of Barbe Bilmann, of Vescheim, and Magdalene Berendorffer, daughter of Nicolas Berendorffer and Marie Ganzer, labourers of Brouviller. The betrothal was blessed in the church of Brouviller. The couple and her father made their marks. The mayor of Brouviller, Jacques Jung, was a witness at the wedding.
 
 <https://www.archives57.com/ark:/23948/1147228.1820904/dao/0/97>

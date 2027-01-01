@@ -11,4 +11,6 @@ sex: m
 
 # Lorenz Allemann
 
-Named at his daughter's baptism {MIL-3197.8}. He was born on Saint Lawrence's day and named after the saint {MIL-3197.3}. A marriage of 1606, probably his first, calls him the son of the late Johann {MIL-3199.1}.
+Baptised at Miltenberg on 10 August 1582, 'on the feast of Saint Lawrence', and named after the saint. His godfather was a town councillor {MIL-3197.3}.
+
+On 30 January 1606, aged 23, a Lorenz Allemann, son of the late Johann, married Margaretha {MIL-3199.1}. He is the only one of the name in the indexes, so this was probably his first marriage. By August 1618 his wife was Barbara, the mother of Eva {MIL-3197.8}. That marriage is not in the books of Miltenberg. He is named once more at Eva's marriage in 1639 {MIL-3199.6}.

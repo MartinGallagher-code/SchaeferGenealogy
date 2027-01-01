@@ -11,9 +11,11 @@ sex: f
 
 # Anna Rösser
 
-Named at her marriage as daughter of the late Claus Rösser {UNT-5085.34}. The baptism of 1626 does not name the child, but the godmother was an Anna {UNT-5085.7}. In June 1643 'Anna, daughter of Claus Rösser' was godmother to Anna Zink {UNT-5085.11}, who is an ancestor on another line.
+Anna Rösser was baptised at Untererthal on 24 May 1626, a daughter of Claus Rösser. The entry does not name the child. The godmother was Anna, the wife of Bastian Schipper [Probable] {UNT-5085.7}. Bastian Schipper died of hunger at Easter 1637 {UNT-5085.53}.
 
-Further records: {UNT-5086.72}.
+In June 1643 "Anna, daughter of Claus Rösser" was godmother to Anna Zink, who is an ancestor on another line {UNT-5085.11}. Her father died in October 1647 {UNT-5085.58}. She married Peter Hörter on 11 January 1650, aged 23 {UNT-5085.34}. Her children were born between 1651 and 1666 {UNT-5085.79 UNT-5085.16}.
+
+She died a widow on 29 August 1700, aged 74 {UNT-5086.72}.
 
 ## Dates
 

@@ -12,6 +12,10 @@ half: charlotte-schneider-1818
 
 Married 11 June 1821 at Rockenhausen.
 
+He was a widower of 27 and she was 18. The witnesses were Franz Anton Noe, schoolmaster in Katzenbach, Johann Billhard, labourer in Würzweiler, and Johann Schuster, labourer in Rockenhausen. Bride and groom signed the book {ROCC-326727.3}.
+
+His first wife was Philippina Scheidel of Katzenbach. They married on 30 May 1814 {ROCC-326727.2}, and she died in February 1820 [Probable] {ROCC-326729.4}.
+
 ## Children
 
 - [Charlotte Schneider](../people/schneider/charlotte-schneider-1818.md) (by another marriage)

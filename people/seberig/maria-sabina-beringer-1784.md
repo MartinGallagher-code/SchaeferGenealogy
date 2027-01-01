@@ -8,4 +8,4 @@ sibling_of: margaretha-beringer-1792
 
 # Maria Sabina Beringer
 
-Baptised 30 May 1784 {MOE-3268.5}.
+Baptised at Mönchberg on 30 May 1784, a daughter of Johann Berninger and Justina Schmitt. Her godmother was Sabina, the wife of Georg Berninger of Erlenbach, and she was named after her {MOE-3268.5}. Nothing later is known.

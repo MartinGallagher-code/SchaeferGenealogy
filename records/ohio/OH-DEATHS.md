@@ -3,7 +3,7 @@ code: OH-DEATHS
 title: Ohio death certificates and index
 region: ohio
 kept_by: State of Ohio. On FamilySearch and Ancestry.
-entries: 7
+entries: 15
 ---
 
 # Ohio death certificates and index
@@ -42,7 +42,7 @@ State of Ohio, certificate of death no. 53698, Joseph M. Schaefer, Columbus, 14 
 
 State of Ohio, certificate of death no. 66020, Adam Schaefer, Columbus, 21 December 1915. FamilySearch, 'Ohio, Deaths, 1908-1953'. Read 12 Dec 2026.
 
-> Meat cutter, married, born 24 December 1865 in Bavaria; father Frank Schaefer, mother Katherine Fisher, both born in Germany; cause cirrhosis of the liver; buried at St. Joseph Cemetery, 24 December 1915. The informant was his son John A. Schaefer.
+> Meat cutter, married, born 24 December 1865 in Bavaria, aged 49 years 11 months 27 days; father Frank Schaefer, mother Katherine Fisher, both born in Germany; cause cirrhosis of the liver; buried at St. Joseph Cemetery, 24 December 1915. The informant was his son John A. Schaefer.
 
 <https://www.familysearch.org/ark:/61903/1:1:X8FV-NYV>
 
@@ -50,7 +50,7 @@ State of Ohio, certificate of death no. 66020, Adam Schaefer, Columbus, 21 Decem
 
 State of Ohio, certificate of death no. 68633, Elizabeth Schaefer, Columbus, 14 December 1919. FamilySearch, 'Ohio, Deaths, 1908-1953', image 1810 of 3,324. Read 12 Dec 2026.
 
-> Widow of Adam Schaefer, 757 Stewart Avenue; born 18 June 1862 in Bavaria; father Louis Schneider, mother 'Marion' Wammes; died of kidney and heart disease; buried at St. Joseph's Cemetery on 17 December. The informant was her son Arthur.
+> Widow of Adam Schaefer, 757 Stewart Avenue; housework; born 18 June 1862 in Bavaria; father Louis Schneider, mother 'Marion' Wammes (the surname is hard to read), both born in Bavaria; died of acute nephritis and heart disease; buried at St. Joseph's Cemetery on 17 December. The informant was her son Arthur.
 
 <https://www.familysearch.org/ark:/61903/1:1:X82G-58L>
 
@@ -61,3 +61,67 @@ State of Ohio, certificate of death, file no. 2435, 1934. FamilySearch, 'Ohio, D
 > Elizabeth 'Barbagil', widow, born 27 April 1858 at 'Miltonberg, Germany', of 757 Stewart Avenue, died at St. Anthony's Hospital on 20 January 1934 of heart disease. Father '(Unknown) Seberig', mother unknown. Informant Martin Basbagill. Buried at St. Joseph's on 23 January.
 
 <https://www.familysearch.org/ark:/61903/1:1:X6QG-4G9>
+
+## OH-DEATHS.8
+
+City of Columbus, death register 1875-1889, no. 43, and Franklin County, Ohio, Probate Court, record of deaths, no. 2433, both August 1887. FamilySearch, 'Ohio, County Death Records, 1840-2001', image 224 of 303 and image 409 of 456. Read 4 Nov 2026.
+
+> City: 'Janton Baschel', born 6 July 1887, of 217 Mohawk, died 14 August, parents 'James & Eliz.'. Probate Court: 'Anton Basbarschell', 15 August, 741 S. Mohawk. The causes also differ, congestion of the brain in one and lung fever in the other.
+
+<https://www.familysearch.org/ark:/61903/1:1:QVN3-3X9T>
+
+## OH-DEATHS.9
+
+Franklin County, Ohio, Probate Court, record of deaths, pp. 176-177, no. 50. FamilySearch, 'Ohio, County Death Records, 1840-2001', images 316 and 317 of 781. Read 4 Nov 2026.
+
+> Jacob Baskaschill, seven days old, son of Joseph and Lizzie, both German; rear of 729 S. Front Street; buried at Calvary on 4 September 1892.
+
+<https://www.familysearch.org/ark:/61903/1:1:F6Z4-JD4>
+
+## OH-DEATHS.10
+
+Franklin County, Ohio, Probate Court, record of deaths, pp. 374-375, no. 16. FamilySearch, 'Ohio, County Death Records, 1840-2001', images 518 and 519 of 781. Read 4 Nov 2026.
+
+> Clara Basbagill, six months old, died 5 August 1895 of cholera infantum, daughter of Joseph and Lizzie, both born in Germany; 800 Grand; buried at Mount Calvary on 7 August.
+
+<https://www.familysearch.org/ark:/61903/1:1:F6ZZ-SPX>
+
+## OH-DEATHS.11
+
+State of Ohio, death records for 1961, 1982 and 1984, certificates no. 48248, 078797 and 089089. Ancestry, 'Ohio, U.S., Death Records', collection 5763 (index entries). Read 15 Sep 2026.
+
+> John A. Schaefer, 69, married, died 7 July 1961 at Park Medical, Columbus. Lillian E. Miller, 93, widow, died 1 November 1982 at home in Columbus. Anna M. Schaaf, 89, widow, died 21 December 1984 in Fairfield County.
+
+<https://www.ancestry.com/search/collections/5763/>
+
+## OH-DEATHS.12
+
+State of Ohio, death index for 1943, Franklin County. Ancestry, 'Ohio, U.S., Death Records', collection 5763 (index entry). Read 15 Sep 2026.
+
+> Casilda Muth, died 2 May 1943 at Columbus. The index gives no age, cause or parents. The certificate has not been seen.
+
+<https://www.ancestry.com/search/collections/5763/>
+
+## OH-DEATHS.13
+
+State of Ohio, certificate of death, William A. Hedgepath, Columbus, 1 May 1933. FamilySearch, 'Ohio, Deaths, 1908-1953', image 604 of 3,297. Read 4 Nov 2026.
+
+> Husband of Mary Elizabeth Hedgepath, 76 Hosack Street; labourer for the City of Columbus; born 17 February 1872 at Chillicothe; buried there on 4 May. The informant was his wife.
+
+<https://www.familysearch.org/ark:/61903/1:1:X6QH-CLX>
+
+## OH-DEATHS.14
+
+State of Ohio, certificate of death, file no. 30132, Mary B. Seberig, Columbus, 3 May 1931. FamilySearch, 'Ohio, Deaths, 1908-1953'. Read 16 Sep 2026.
+
+> Wife of Joseph Seberig, 691 E. Siebert Street; born 26 May 1855 in 'Alsace, Germany'; father 'Basbagill', with no first name; died of heart disease; buried at St. Joseph on 6 May.
+
+<https://www.familysearch.org/ark:/61903/1:1:XD13-J7Q>
+
+## OH-DEATHS.15
+
+State of Ohio, death record for 1985, certificate no. 004468, and the national index of Find a Grave. Ancestry, collections 5763 and 60525 (index entries). Read 13 Sep 2026.
+
+> Harriet Nairn, widow, 85, of Worthington, died 11 January 1985 at Newark, Licking County. Buried at New Lexington, Perry County.
+
+<https://www.ancestry.com/search/collections/5763/>

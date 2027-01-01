@@ -8,4 +8,4 @@ sibling_of: johann-ludwig-schneider-1827
 
 # Maria Anna Schneider
 
-Born 14 August 1830 {ROCC-326724.5}.
+She was born at Würzweiler on 14 August 1830 and baptised the next day. Her godmother was Maria Anna Scheidel {ROCC-326724.5}. Nothing more is known of her.

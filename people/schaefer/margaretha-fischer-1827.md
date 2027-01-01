@@ -8,4 +8,6 @@ sibling_of: katharina-fischer-1822
 
 # Margaretha Fischer
 
-Sister of Catharina Fischer (born 1822), who married Georg Franz Schäfer in 1849. The father Franz Adam Fischer farmed away from Untererthal from about 1825 to at least 1834: at Hammelburg, as farmer of the town's hospital, and then as tenant of Schloss Saaleck. Nothing later was found. Birth: 30 Jul 1827, Hammelburg {HAM-2065.2}; Baptism: 31 Jul 1827, Hammelburg {HAM-2065.2}.
+Margaretha Fischer was born at Hammelburg at midday on 30 July 1827 and was baptised in the church the next day. She was the seventh child of Franz Adam Fischer, who farmed there at the time, and Catharina Scholl. Her godmother Margaretha Niebling came from Untererthal, her parents' village {HAM-2065.2}. Katharina Fischer was her sister.
+
+Nothing later was found.

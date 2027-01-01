@@ -14,6 +14,6 @@ entries: 1
 
 August 1768 to March 1776, views 2-30. Read 1 Jan 2027.
 
-> Children of Dominique Claudon and Marguerite Dulac: Daniel, 6 February 1769 (view 3); Marianne, 4 December 1771 (view 14); Catherine, 20 August 1775 (view 28). No son named Jean.
+> Children of Dominique Claudon, day-labourer, and Marguerite Dulac: Daniel, 6 February 1769 (view 3), godfather Daniel Heitz; Marianne, 4 December 1771 (view 14), godfather Mathias Schneider, godmother Marianne Dulac of Dannelbourg; Catherine, 20 August 1775 (view 28). No son named Jean.
 
 <https://www.archives57.com/ark:/23948/1357092.1826234/dao/0/3>

@@ -11,6 +11,8 @@ children: anna-pfeuffer-1629
 
 Married 21 February 1628 at Untererthal.
 
+The best men were Lorentz Kunkel of Brückenau and Hans Kleberich of Untererthal {UNT-5085.27}.
+
 ## Children
 
 - [Anna Pfeuffer](../people/schaefer/anna-pfeuffer-1629.md)

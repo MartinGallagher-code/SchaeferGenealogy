@@ -8,4 +8,6 @@ sibling_of: katharina-fischer-1822
 
 # Friedrich Carl Fischer
 
-Brother of Catharina Fischer (born 1822), who married Georg Franz Schäfer in 1849. Nothing later was found. Birth: 2 Sep 1820 {UNT-5088.2}; Baptism: 2 Sep 1820 {UNT-5088.2}.
+Friedrich Carl Fischer was born at Untererthal on 2 September 1820, the third child of Franz Adam Fischer and Catharina Scholl. He had his name from his godfather Friedrich Vogel, who was the forester at the time {UNT-5088.2}. Katharina Fischer was his sister.
+
+Nothing later was found.

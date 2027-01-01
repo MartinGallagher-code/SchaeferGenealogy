@@ -14,7 +14,7 @@ problems = []
 def documents():
     lib = Library()
     say = problems.append
-    for d in [*lib.story.values(), *lib.people.values(), *lib.places.values()]:
+    for d in [*lib.story.values(), *lib.people.values(), *lib.families.values(), *lib.places.values()]:
         for group in re.findall(r"\{([\w. -]+)\}", d["body"]):
             for code in group.split():
                 if code not in lib.records:

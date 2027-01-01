@@ -10,7 +10,11 @@ sex: f
 
 # Catharina Fischer
 
-Bride of 1626, daughter of Eustachius Fischer {UNT-5085.26}. The wife of Hans Zink was called Catharina on 17 February 1644 and at her burial in 1670 {UNT-5085.63}. Two sisters: Barbara, who married Hans Uhl at Hammelburg on 13 or 15 November 1634, and Margaretha, who married Caspar Kröling here on 1 February 1633 (register 05085, image 81, p. 149).
+Catharina Fischer was a daughter of Eustachius Fischer of Untererthal. On 3 February 1626 she married Hans Zink {UNT-5085.26}. Her family was in the village before the Fischers from Diebach, who came in 1745 and are ancestors on other lines. No link between the two is known.
+
+She had two sisters. Margaretha married Caspar Kröling in February 1633 {UNT-5085.87}. Barbara married Hans Uhl at Hammelburg in November 1634 {HAM-2049.1}.
+
+A daughter of Hans Zink, probably Anna, was baptised in 1643 {UNT-5085.11}. Catharina died on 12 March 1670 {UNT-5085.63}.
 
 ## Dates
 

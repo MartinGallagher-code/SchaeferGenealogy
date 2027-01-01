@@ -11,9 +11,13 @@ sex: m
 
 # Moritz Scholl
 
-Called son of Hans Scholl as a godfather in 1660 {UNT-5085.19}. Hans Scholl's wife was Eva in 1646 and 1655. He was a witness at both of Michael Schneider's marriages of 1687 and 1694. Children: a daughter 29 Oct 1664, Johannes 1 Aug 1668, a daughter 9 Feb 1672 (register 05085, images 54-60), and Elisabeth 1676. No baptism was found for him.
+Moritz Scholl is first named as a godfather in October 1660: "Moritz, Hans Scholl's son" {UNT-5085.19}. His baptism was not found.
 
-Further records: {UNT-5086.83 UNT-5085.40}.
+On 24 January 1662 he married Catharina Witman of Untererthal {UNT-5085.40}. Three children are in the older book: a daughter in 1664, Johannes in 1668 and another daughter in 1672 {UNT-5085.83}. Elisabeth was baptised in May 1676 {UNT-5086.31}, and there was a daughter Catharina, who was single in 1690 and a bride in 1695 {UNT-5086.36 UNT-5086.4}.
+
+He was a witness at two of the marriages of Michael Schneider, in 1687 and 1694 {UNT-5086.3 UNT-5086.5}. He was still alive when Elisabeth married in 1706 {UNT-5086.10}. His wife died in February 1711 after 49 years of marriage {UNT-5086.74}. He died on 1 September 1722, sixty years after his wedding {UNT-5086.83}.
+
+Caspar Scholl, who is also an ancestor, was his brother [Probable] {UNT-5085.22 UNT-5086.22}.
 
 ## Dates
 

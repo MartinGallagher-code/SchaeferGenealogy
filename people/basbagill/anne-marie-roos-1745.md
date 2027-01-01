@@ -10,4 +10,4 @@ sex: f
 
 # Anne Marie Roos
 
-Of Hangviller. Named as the groom's mother in 1770 {VES-5E489.2}. Her own marriage names her parents, both dead {VES-ED1E1.4}.
+She came from Hangviller. Her mother had died in May 1742 and her father in February 1743 {VES-ED1E1.6}. On 22 June 1745 she married the widower Jean Pierre Montweiler at Vescheim. The act names both her parents {VES-ED1E1.4}. Later the couple lived at Hangviller. In 1770 she is named as the mother of the groom at the wedding of her son Pierre {VES-5E489.2}.

@@ -9,9 +9,9 @@ sex: f
 
 # Maria (name not known)
 
-Wife of the castle tenant Johannes Schäfer. Named as mother of Martin at his marriage {UNT-5086.11}. Her maiden name is not known.
+Maria was the wife of Johannes Schäfer, the tenant farmer of the castle at Untererthal. Four of her children were baptised there between 1682 and 1688 {UNT-5086.112}. Martin and Daniel were older and were probably born before the family came. She is named as Martin's mother at his marriage in January 1711 {UNT-5086.11}.
 
-Further records: {UNT-5086.81}.
+She died on 15 June 1717, two years before her husband {UNT-5086.81 UNT-5086.82}. Her maiden name and her home are not known.
 
 ## Dates
 

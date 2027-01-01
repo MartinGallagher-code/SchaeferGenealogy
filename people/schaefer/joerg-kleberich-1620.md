@@ -9,7 +9,9 @@ sex: m
 
 # Jörg Kleberich
 
-Father of Simon, who was born after his death {UNT-5085.3}. His wife was Anna in January 1619 {UNT-5085.2}.
+Jörg Kleberich lived at Untererthal. His wife Anna was a godmother in January 1619 {UNT-5085.2}. He died before 29 March 1620, when a son of "the late Jörg Kleberich" was baptised. The child was probably Simon [Probable] {UNT-5085.3}.
+
+The family was older in the village than the registers. In 1569 Ursula, a daughter of Adam Kleberich of Untererthal, is in the index of marriages at Hammelburg {HAM-2046.1}. How Adam and Jörg were related is not known [Open].
 
 ## Dates
 

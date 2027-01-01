@@ -12,9 +12,11 @@ sex: f
 
 # Barbara Schäfer
 
-The marriage names her parents, Johannes Schäffer and Dorothea {UNT-5086.11}, and the baptism of 1687 agrees. Its godmother came from Machtilshausen, which was her mother's home village {UNT-5085.43}. She died a week after the birth of twins, who were buried two days before her.
+Barbara Schäfer was baptised at Untererthal on 26 October 1687, a daughter of Johannes Schäfer and Dorothea. Her godmother Barbara came from Machtilshausen, which was her mother's village {UNT-5086.35 UNT-5085.43}.
 
-Further records: {UNT-5086.35 UNT-5086.86}.
+She married Martin Schäfer on 27 January 1711, when she was 23 {UNT-5086.11}. Her husband was a son of the castle farmer, who had the same name as her father but came of another family, as far as is known. She had at least seven children {UNT-5086.116}.
+
+She died on 6 July 1727, aged 39, a week after the birth of twin girls. The twins had been buried two days before {UNT-5086.86}.
 
 ## Dates
 

@@ -9,4 +9,4 @@ sex: m
 
 # Michel Schaire
 
-Named as the bride's late father, a day-labourer, in 1794 {VES-EC1.2}.
+A day-labourer, dead when his daughter Rosine married in January 1794. The act says that he had lived in the commune of "Bieller", a reading that is not certain {VES-EC1.2}. It may mean Buhl, where Rosine was born by her death act {VES-EC2.3}. He also had a son Pierre, who was 35 in 1794 and a labourer at Phalsbourg {VES-EC1.2}.

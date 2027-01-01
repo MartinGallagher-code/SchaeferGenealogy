@@ -11,6 +11,8 @@ children: marie-anne-schneider-1825 nicolas-schneider-1827 christine-schneider-1
 
 Married 27 April 1824 at Mittelbronn.
 
+The groom was 25, a day-labourer. The bride was 23, an ironer who lived at Mittelbronn. Both fathers were dead, and both mothers were there and gave their consent {MIT-EC3.1}. Their nine children were all born at Vescheim {VES-TD.1 VES-EC1.1 VES-EC2.2}.
+
 ## Children
 
 - [Marie-Anne Schneider](../people/basbagill/marie-anne-schneider-1825.md)

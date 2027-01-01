@@ -12,9 +12,11 @@ sex: f
 
 # Catharina Nübling
 
-Her parents are named at her marriage {UNT-5086.24}. Her mother was already dead in 1776, which fits the burial of Catharina Nübling in 1759. Her own burial in 1820 is probable: a widow Catharina Scholl in her seventies; Elias had died in 1812 {UNT-5086.109}.
+Catharina Nübling was baptised Anna Catharina at Untererthal on 13 April 1749. Her godmother was Anna Catharina Schneider {UNT-5086.52}. She was ten when her mother died [Probable] {UNT-5086.95}, and her father soon married again and had five more children {UNT-5095.2}.
 
-Further records: {UNT-5086.52 UNT-5088.6}.
+She married Elias Scholl on 19 February 1776, when she was 26. He was her father's first cousin {UNT-5086.24}. Her youngest known child, Catharina, was born in January 1797, when she was 47 {UNT-5086.57}.
+
+Her husband died in 1812 {UNT-5086.109}. A widow Catharina Scholl "in her seventies" died on 26 January 1820, "her strength exhausted", and was buried the next day {UNT-5088.6}. She is probably this Catharina [Probable], who was then 70.
 
 ## Dates
 

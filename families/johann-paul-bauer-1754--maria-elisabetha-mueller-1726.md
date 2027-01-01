@@ -11,6 +11,8 @@ children: martin-bauer-1755
 
 Married 21 April 1754 at Falkenstein.
 
+Both were single and of Falkenstein. The bride's father was a witness {WINC-315679.1}.
+
 ## Children
 
 - [Martin Bauer](../people/schneider/martin-bauer-1755.md)

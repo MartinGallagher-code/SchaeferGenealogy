@@ -8,4 +8,4 @@ sibling_of: margaretha-beringer-1792
 
 # Franz Ignaz Beringer
 
-Baptised in 1796 {MOE-3268.5}.
+The last of the seven known children of Johann Berninger and Justina Schmitt, baptised at Mönchberg in 1796. He is known only from the index of baptisms {MOE-3268.5}. His mother was about 41.

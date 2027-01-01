@@ -9,4 +9,4 @@ sex: f
 
 # Barbara
 
-Named at two baptisms {MIL-3197.1 MIL-3197.9}. Her husband married again in February 1638 {MIL-3199.5}.
+The first known wife of Valentin Hollermann, town councillor of Miltenberg. Three daughters were baptised, in 1624, 1629 and 1631 {MIL-3197.1 MIL-3197.18 MIL-3197.9}. She was dead by February 1638, when her husband married again {MIL-3199.5}. The marriage is not in the books of the town, and her maiden name is not known.

@@ -3,7 +3,7 @@ code: US-CENSUS
 title: United States census
 region: ohio
 kept_by: National Archives (US). On Ancestry, FamilySearch and elsewhere.
-entries: 11
+entries: 16
 ---
 
 # United States census
@@ -20,7 +20,7 @@ entries: 11
 
 1900 United States census, Columbus, Ward 1, enumeration district 41, sheet 17. National Archives (US), T623, roll 1267; Ancestry, collection 7602, record 39906071.
 
-> Adam Schaffer, butcher, with Elisabeth and four children. He owned the house free of mortgage.
+> Adam Schaffer, butcher, with Lizzie, Lillie 11, 'Otto' 7, born in November 1892, Frank 7, born in April 1893, and Annie 5. He owned the house free of mortgage. The street is written as 757 Deshler Avenue.
 
 <https://www.ancestry.com/discoveryui-content/view/39906071:7602>
 
@@ -28,7 +28,7 @@ entries: 11
 
 1900 United States census, Columbus, Ward 1, enumeration district 41, sheet 17B, line 97. National Archives (US), T623; Ancestry, collection 7602, record 39906072. Read 7 Dec 2026.
 
-> Lizzie, wife of Adam Schaefer, born June 1862, came to the United States in 1884, mother of four children, all living.
+> Lizzie, wife of Adam Schaefer, born June 1862, came to the United States in 1884, mother of four children, all living. 757 Deshler Avenue.
 
 <https://www.ancestry.com/discoveryui-content/view/39906072:7602>
 
@@ -36,7 +36,7 @@ entries: 11
 
 1900 United States census, Columbus, Ward 2, enumeration district 45, sheet 2B, 397 Short Avenue. National Archives (US), T623; Ancestry, collection 7602.
 
-> Joseph, born April 1850, came in 1868, naturalised, day-labourer, could not read or write, spoke English; Elisabeth, mother of eight, three living; Mary, Martin and Hattie. Elisabeth, born April 1858, came in 1881, could read, write and speak English; mother of eight, three living: Mary, Martin and Hattie.
+> 'Basbaschiel'. Joseph, born April 1850, came in 1868, naturalised, day-labourer, could not read or write, spoke English; the house rented. Elisabeth, born April 1858, came in 1881, could read, write and speak English; married 18 years; mother of eight, three living. Mary, born June 1885; Martin, December 1889; Hattie, December 1899.
 
 <https://www.ancestry.com/search/collections/7602/>
 
@@ -52,7 +52,7 @@ entries: 11
 
 1910 United States census, Columbus, Ward 1, enumeration district 40, sheet 6A, lines 24-30, 18 April 1910. National Archives (US), T624, roll 1180; Ancestry, collection 7884, record 21610968. Read 26 Nov 2026.
 
-> Adam Schaefer, butcher in a packing house, working for wages; the house owned with a mortgage; Elisabeth, mother of five children, all living; Lillian 21, Arthur 18, Frank 17, Anna 15, Casilda 7.
+> 757 Germania Street. Adam Schaefer, butcher in a packing house, working for wages, his year of arrival given as 1875; the house owned with a mortgage; Elisabeth, mother of five children, all living; married 22 years. 'Sellie' (Lillian) 21, Arthur 18, Frank 17, Anna 15, Casilda 7.
 
 <https://www.ancestry.com/discoveryui-content/view/21610968:7884>
 
@@ -68,7 +68,7 @@ entries: 11
 
 1910 United States census, Marion Township, Franklin County, Ohio, enumeration district 21, sheet 4B, High Street. National Archives (US), T624, roll 1180; Ancestry, collection 7884. Read 4 Nov 2026.
 
-> Joseph, 60, came in 1865, labourer at a packing company, German-speaking; Elizabeth, mother of ten, four living. Elizabeth M., mother of ten, four living; married 27 years.
+> 'Bashabill'. Joseph, 60, came in 1865, naturalised, labourer at a packing company, the house rented. Elizabeth M., 52, came in 1881, married 27 years, mother of ten, four living. Martin, 20, salesman at a packing company; Hattie, 10; Frances C., 8. Mother tongue German.
 
 <https://www.ancestry.com/search/collections/7884/>
 
@@ -76,7 +76,7 @@ entries: 11
 
 1920 United States census, Columbus, Ward 3, enumeration district 68, sheet 9A, 265 Jaeger Street. National Archives (US), T625; Ancestry, collection 6061.
 
-> Joseph, 68, came in 1868, naturalised in 1872, born in 'Alsace-Lorraine', mother tongue German; Elizabeth; Hattie and Frances. Elizabeth, 62, came in 1880, born at 'Mildeburg', laundress at home on her own account, entered as not speaking English; Hattie and Frances work in a shoe factory.
+> Joseph, 68, came in 1868, naturalised in 1872, no occupation, born in 'Alsace-Lorraine', mother tongue German. Elizabeth, 62, came in 1880, born at 'Mildeburg', laundress at home on her own account. Neither is entered as speaking English. Hattie, 20, and Frances, 18, machine operators in a shoe factory. The house is rented.
 
 <https://www.ancestry.com/search/collections/6061/>
 
@@ -95,3 +95,43 @@ United States census, Woodville, Calumet County, Wisconsin, 1870 (M593, roll 170
 > Charlotte Reiter, born about 1818, died 19 November 1891. The census of 1870 has her born in Baden, that of 1880 in Bavaria.
 
 <https://www.ancestry.com/search/collections/7163/>
+
+## US-CENSUS.12
+
+1940 United States census, Columbus, enumeration district 93-24, sheet 3B, lines 48-52, 601 S. 5th Street, 5 April 1940. Ancestry. Read 11 Sep 2026.
+
+> Martin Basbagill, 50, schooling to the sixth grade, owner of the house, worth 3,000 dollars; Clara, 40; two sons, who had finished high school, and a daughter.
+
+<https://www.ancestry.com/search/collections/2442/>
+
+## US-CENSUS.13
+
+1940 United States census, Columbus, enumeration district 93-187, sheet 10B, lines 53-56, 264 Hague Avenue, 12 April 1940. Ancestry. Read 11 Sep 2026.
+
+> William E. Nairn, 41, and Hattie E., 40, schooling to the eighth grade, with two sons. The house is rented for 20 dollars a month.
+
+<https://www.ancestry.com/search/collections/2442/>
+
+## US-CENSUS.14
+
+United States census, Columbus, the Hedgepath household: 1920, Ward 1, enumeration district 29, sheet 8B; 1930, Ward 1, enumeration district 25-4, sheet 19A; 1940, enumeration district 93-18, sheet 12B, line 74. Ancestry, collections 6061, 6224 and 2442. Read 4 Nov 2026.
+
+> 1920: W. A. Hedgepath and Mary Elizabeth, 34, her father born in France and of French mother tongue, the house owned. 1930: William, labourer for the city, and Mary E., 44. 1940: Mary E., 54, widow, living alone in her own house.
+
+<https://www.ancestry.com/search/collections/6061/>
+
+## US-CENSUS.15
+
+United States census, Columbus, the Miller household: 1920, Ward 3, Stewart Avenue; 1930, 1300 Fourth Street; 1940, S. Fourth Street; 1950. Ancestry (index entries). Read 15 Sep 2026.
+
+> 1920: William Miller, 36, and Lillian, 30, with four children. 1930: Lillian was 23 when she first married. 1950: William E. and Lillian E. Miller, with a son.
+
+<https://www.ancestry.com/search/collections/6061/>
+
+## US-CENSUS.16
+
+United States census, Columbus, the household of John A. Schaefer: 1930, 701 Siebert Street; 1950. Ancestry (index entries). Read 15 and 16 Sep 2026.
+
+> 1930: John A. Schaefer, his wife Anna, their son, and her two children by her first husband, named Riddle. 1950: John Arthur, Anna F. and their son.
+
+<https://www.ancestry.com/search/collections/6224/>

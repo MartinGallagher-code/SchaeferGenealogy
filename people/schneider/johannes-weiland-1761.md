@@ -9,4 +9,4 @@ sex: m
 
 # Johannes Weiland
 
-Named as the bride's late father in the marriage of 1761 {ROCC-326721.7}.
+He was dead when his daughter Anna Margaretha married in November 1761. The entry calls him a citizen of a place that begins with "Bay". A brown stain covers the rest. It was probably Bayerfeld {ROCC-326721.7}.

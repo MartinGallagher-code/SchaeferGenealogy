@@ -9,4 +9,6 @@ sibling_of: katharina-fischer-1822
 
 # Michael Fischer
 
-Brother of Catharina Fischer (born 1822), who married Georg Franz Schäfer in 1849. The father Franz Adam Fischer farmed away from Untererthal from about 1825 to at least 1834: at Hammelburg, as farmer of the town's hospital, and then as tenant of Schloss Saaleck. He died as a small child; the next boy was given his name. Birth: 14 Jun 1830, Hammelburg {HAM-2065.3}; Baptism: 15 Jun 1830, Hammelburg {HAM-2065.3}; Death: 1831 {HAM-2065.3}.
+Michael Fischer was born at Hammelburg, in house 151, at seven in the evening on 14 June 1830 and was baptised the next day. He was the eighth child of Franz Adam Fischer and Catharina Scholl. His father was then *Spitalbauer*, farmer of the town's hospital. The godfather was Michael Fischer, a single man of Untererthal {HAM-2065.3}.
+
+A cross with the year 1831 was added to the entry. He died as a small child, and the next boy was given his name {HAM-2065.3 HAM-2065.4}.

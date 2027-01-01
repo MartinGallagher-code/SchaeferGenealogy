@@ -11,6 +11,8 @@ children: anna-zink-1643
 
 Married 3 February 1626 at Untererthal.
 
+The best men were Fritz Frölich and Philipp Kleberich, both of the village {UNT-5085.26}.
+
 ## Children
 
 - [Anna Zink](../people/schaefer/anna-zink-1643.md)

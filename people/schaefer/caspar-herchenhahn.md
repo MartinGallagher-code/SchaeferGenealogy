@@ -8,4 +8,6 @@ sex: m
 
 # Caspar Herchenhahn
 
-Of Untereschenbach, in the parish of Diebach. Named as father at the marriages of his son Hans on 3 February and his daughter Kunigunda on 4 February 1687. His burial is not in the Diebach index to 1702.
+Caspar Herchenhahn lived at Untereschenbach, which then belonged to the parish of Diebach. Two of his children married a brother and a sister from Untererthal in 1687: Hans married Anna Schneider on 3 February, and Cunigunda married Michael Schneider on the next day {DIE-0965.7 DIE-0965.1}.
+
+The index of the parish has no child of this name before 1691, so the family had come from elsewhere. It has no burial of his up to 1702 either.

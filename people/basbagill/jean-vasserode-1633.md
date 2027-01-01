@@ -10,4 +10,6 @@ sex: m
 
 # Jean Vasserode
 
-Named as the bride's father in 1698, a farmer {MIT-GG1.4}. A Jean Vassereaux of Mittelbronn who died at 80 is probably he {MIT-GG9.2}.
+A farmer of Mittelbronn {MIT-GG1.4}. In June 1681 he and his wife Elisabeth had a daughter baptised {LUT-1.2}. In April 1698 his daughter Marie married Dominique Claudon {MIT-GG1.4}. A Jean Vasserode was mayor of the village in 1697 {MIT-GG1.14}. His wife died in November 1704 {MIT-GG1.9}.
+
+A Jean Vassereaux, citizen, was buried at Mittelbronn on 26 July 1713, aged 80. That is probably he [Probable] {MIT-GG9.2}. Then he was born about 1633.

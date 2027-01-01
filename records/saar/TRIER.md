@@ -20,7 +20,7 @@ FamilySearch, 'Germany, Rhineland, Diocese of Trier, Catholic Church Records, 15
 
 FamilySearch, 'Germany, Rhineland, Diocese of Trier, Catholic Church Records, 1543-1958' (index). Read 1 Jan 2027. The index does not name the parish.
 
-> Children of Joannes Clodon and Margaretha Sirker: Margaretha, born 12 September 1796; Nicolaus, born 12 August 1798; and Catharina, born 26 October 1800, whose mother is there called Magdalena.
+> Children of Joannes Clodon and Margaretha Sirker: Margaretha, born 12 September 1796; Nicolaus, born 12 August 1798 (the index has 1898); and Catharina, born 26 October 1800, whose mother is there called Magdalena.
 
 <https://www.familysearch.org/ark:/61903/1:1:QPSW-G85C>
 

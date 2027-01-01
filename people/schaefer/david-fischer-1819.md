@@ -9,4 +9,6 @@ sibling_of: katharina-fischer-1822
 
 # David Fischer
 
-Brother of Catharina Fischer (born 1822), who married Georg Franz Schäfer in 1849. The baptism calls the mother Catharina born Nübling, which was the name of Catharina Scholl's mother. It was a slip: his burial six months later names her as Catharina born Scholl. Birth: 17 May 1819 {UNT-5086.60}; Baptism: 17 May 1819 {UNT-5086.60}; Death: 7 Nov 1819 {UNT-5088.7}; Burial: 8 Nov 1819 {UNT-5088.7}.
+David Fischer was born at Untererthal on 17 May 1819, the second child of Franz Adam Fischer and Catharina Scholl. His godfather, Jacob Zeiz, came from Hammelburg {UNT-5086.60}. He died on 7 November of the same year, half a year old, and was buried the next morning {UNT-5088.7}.
+
+At his baptism the mother is written as Catharina born Nübling. That was her own mother's name. His burial has it right, Catharina born Scholl {UNT-5088.7}.

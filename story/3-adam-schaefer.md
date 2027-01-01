@@ -139,7 +139,7 @@ So Katharina grew up in Hammelburg and at Saaleck as the daughter of a tenant fa
 
 @photo:zell-1852|Zell am Main in an engraving published in 1852. The river flows past the old convent buildings; Würzburg is a few kilometres upstream.
 
-After October 1853 the family left Untererthal. The next two children, **Johann**, born on 17 October 1855, and **Katharina**, born on 15 December 1857, are entered in the family book as "at Zell" [Documented] {KIR-2642.1}.
+About 1853 the family left Untererthal. The next two children, **Johann**, born on 17 October 1855, and **Katharina**, born on 15 December 1857, are entered in the family book as "at Zell" [Documented] {KIR-2642.1}.
 
 Which Zell is not written. It was probably **Zell am Main**, just below Würzburg [Probable]. It was Catholic, as the family was, it lay in the same district as their next home, and it is on the way there from Hammelburg. The baptisms of Johann and Katharina would settle it, but the Zell registers are not yet online [Open].
 
@@ -173,7 +173,7 @@ Georg Franz and Katharina had nine children. In the baptisms the last three are 
 
 - **Maria Anna**, born at Untererthal, 22 April 1850. Nothing later is known.
 - **Georg Franz**, born at Untererthal, 20 August 1851. Nothing later is known.
-- **Michael**, born 23 October 1853, at Untererthal. Nothing later is known.
+- **Michael**, born 23 October 1853. The family book says at Untererthal, but he is not in the baptisms there [Open]. Nothing later is known.
 - **Johann**, born 17 October 1855, at Zell. He may be the John Schaefer who was a butcher in Columbus [Open].
 - **Katharina**, born 15 December 1857, at Zell. Nothing later is known.
 - **Alexander**, born at Sellenberg, 24 October 1859. He died on 2 December, not six weeks old [Documented] {KIR-2639.2}.
@@ -181,7 +181,7 @@ Georg Franz and Katharina had nine children. In the baptisms the last three are 
 - **Margaretha**, born at Sellenberg, 23 April 1863. Nothing later is known.
 - **Adam**, born at Sellenberg, 24 December 1865. He went to Columbus.
 
-Adam was born at six in the evening on Christmas Eve. He was baptised in the house two days later. His godfather was another Adam, the tenant of a neighbouring estate [Documented] {KIR-2639.4}.
+Adam was born at six in the evening on Christmas Eve. He was baptised in the house two days later. His godfather was another Adam, the tenant of another estate [Documented] {KIR-2639.4}.
 
 The entries of 1859 and 1861 add that the parents "belong to the commune of Untererthal" [Documented] {KIR-2639.2 KIR-2639.3}. After six years and more away, the village was still their legal home.
 

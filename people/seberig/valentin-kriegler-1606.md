@@ -9,4 +9,4 @@ sex: m
 
 # Valentin Kriegler
 
-Citizen. Named at his daughter's baptism {MIL-3197.2}. He was dead by her marriage {MIL-3199.2}.
+A citizen of Miltenberg. With his wife Catharina he had a daughter Anna, baptised on 13 January 1584 {MIL-3197.2}. If she was the Anna who married Johann Hauck on 28 August 1606, he was dead by that day {MIL-3199.2}.

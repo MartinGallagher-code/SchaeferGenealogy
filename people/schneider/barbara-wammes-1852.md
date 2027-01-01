@@ -8,4 +8,4 @@ sibling_of: maria-anna-wammes-1836
 
 # Barbara Wammes
 
-Born 23 March 1852 {ROCC-326725.4}. Godmother of Elisabeth's sister Barbara in 1867 {ROCC-326725.5}.
+She was born at Katzenbach on 23 March 1852 and baptised on the 28th. The wife of the village schoolmaster was her godmother {ROCC-326725.4}. Her father died when she was two {ROCC-326730.5}. In October 1867 she was godmother to her niece Barbara Schneider {ROCC-326725.12}. Nothing more is known of her.

@@ -75,7 +75,7 @@ class Text:
                 ns = sorted((self.number(c), c) for c in bare[1:-1].split())
                 out += '\u2060<sup class="ref">' + "".join(f'<a href="records/{lib.records[c]["book"]}.html#{c}" data-record="{c}">{n}</a>' for n, c in ns) + "</sup>"
             else:
-                out += esc(s).replace("&#x27;", "’")
+                out += re.sub(r"&quot;(.+?)&quot;", "“\\1”", esc(s).replace("&#x27;", "’"))
         return out
 
 
@@ -284,7 +284,13 @@ def people_page():
     for key, who in [(CHILDREN, "Frank and Frances")] + list(LINES.items()):
         mine = [p for p in lib.people.values() if p["line"] == key]
         if key == CHILDREN:
-            main += f'<section class="panel-of-bells"><h2 class="beam" id="{key}"><span>{who}</span></h2>{chips(mine)}</section>'
+            couple = sorted((p for p in mine if not p.get("sibling_of")), key=lambda p: p["sex"], reverse=True)
+            main += f'<section class="panel-of-bells"><h2 class="beam" id="{key}"><span>{who}</span></h2>{chips(couple)}'
+            for q in couple:
+                near = sorted((p for p in mine if p.get("sibling_of") == q["id"]), key=lambda p: year(p.get("born")) or 9999)
+                if near:
+                    main += f"<h3>{esc(q['name'].split()[0])}’s brothers and sisters</h3>{chips(near)}"
+            main += "</section>"
             continue
         first = sorted((p for p in mine if numbers(p)), key=lambda p: numbers(p)[0])
         rest = sorted((p for p in mine if not numbers(p)), key=lambda p: year(p.get("born")) or 9999)
@@ -313,6 +319,12 @@ def with_place(t):
     return esc(t[:m.start(2)]) + f'<a href="places/{p["id"]}.html">{esc(m[2])}</a>' if p else esc(t or "")
 
 
+def wedding(family):
+    """What a family's document says beyond the date, the place and the list of children."""
+    words = family["body"].split("## Children")[0].strip()
+    return "\n\n".join(w for w in words.split("\n\n") if not re.fullmatch(r"Married [^.{]*(?:\. ?[^.{]*)?\.", w)).strip()
+
+
 def person_pages():
     brothers = {}
     for p in lib.people.values():
@@ -334,9 +346,13 @@ def person_pages():
         facts += fact("Family", f'<a href="{next(s for c, s, t in CHAPTERS if CHAPTER_LINE.get(c) == p["line"])}.html">{esc(LINES.get(p["line"], "Frank and Frances"))}{"’s" if p["line"] in LINES else ""}</a>' + (f", number {' and '.join(map(str, ns))}" if len(ns) > 1 else ""))
         facts += fact("Place in the family", mark(p["standing"]) + " " + p["standing"])
         body, _, dates = p["body"].partition("\n## Dates\n")
-        main = head + f'<dl class="facts">{facts}</dl><div class="text"><h2 class="beam"><span>What it rests on</span></h2>{render(body, tx)}'
+        main = head + f'<dl class="facts">{facts}</dl><div class="text"><h2 class="beam"><span>What the records say</span></h2>{render(body, tx)}'
         if dates.strip():
             main += "<h3>Dates and their records</h3>" + render(dates, tx)
+        for f, other in p["marriages"]:
+            words = wedding(f)
+            if words:
+                main += f"<h3>{'The marriage with ' + esc(other['name']) if other else 'The marriage'}</h3>" + render(words, tx)
         if p["id"] in mentioned:
             main += "<h3>In the story</h3><p>" + ", ".join(f'<a href="{s}.html">{esc(next(t for c, x, t in CHAPTERS if x == s))}</a>' for s in mentioned[p["id"]]) + "</p>"
         main += "</div>" + small_tree(of if of and not p.get("half") and False else p)
@@ -402,7 +418,7 @@ def book_line(b):
 def record_pages():
     users = {}
     for p in lib.people.values():
-        for g in re.findall(r"\{([\w. -]+)\}", p["body"]):
+        for g in re.findall(r"\{([\w. -]+)\}", p["body"] + "".join(wedding(f) for f, _ in p["marriages"])):
             for c in g.split():
                 if p not in users.setdefault(c, []):
                     users[c].append(p)

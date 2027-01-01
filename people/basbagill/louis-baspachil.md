@@ -8,4 +8,4 @@ half: yes
 
 # Louis Baspachil
 
-Died at Vescheim on 18 September 1822, aged 14 {VES-TD.1}. By his age he was a son of the second wife, Barbara Löffler.
+He died at Vescheim on 18 September 1822, aged 14 {VES-TD.1}. So he was born about 1808, when his father's second wife, Barbara Löffler, was living. He was probably her son [Probable] {VES-EC1.8 VES-EC1.17}.

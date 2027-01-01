@@ -12,9 +12,13 @@ sex: m
 
 # Peter Nübling
 
-The baptism of December 1675 names him Peter, son of Johannes and Anna {UNT-5086.30}. His godfather was Peter Eylingsfeldt, and a Peter Eylingsfeld was witness at his marriage {UNT-5086.9}. The family book gives his wife as Anna born Scholl {UNT-5095.2}. A namesake, son of Christoph Nübling, married Francisca Potschein in 1706 and is another man.
+Peter Nübling was born at Untererthal on 14 December 1675 and baptised the next day, a son of Johannes Nübling and Anna. His godfather was Peter Eylingsfeldt {UNT-5086.30}. A Peter Eylingsfeld was also a witness when he married Anna Scholl, a daughter of Peter Scholl, on 24 January 1701 {UNT-5086.9}.
 
-Further records: {UNT-5086.88}.
+His son Peter was baptised in 1705, a son Johannes in 1711 and another Johannes in 1716 {UNT-5086.41 UNT-5086.44 UNT-5086.117}. He had a daughter Anna Maria as well, and she and Peter married a brother and a sister named Schneider on the same day in 1733 {UNT-5086.16}. He was an ancestor three times over.
+
+He is called *senior* in the later entries. His wife died in January 1724 {UNT-5086.85}, and he died on 22 April 1735, having received the last sacraments {UNT-5086.88}. The family book of the parish confirms that his wife was born Scholl {UNT-5095.2}.
+
+A namesake, a son of Christoph Nübling, married Francisca Potschein in 1706.
 
 ## Dates
 

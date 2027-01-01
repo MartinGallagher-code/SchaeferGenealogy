@@ -9,4 +9,4 @@ sex: m
 
 # Johann (Hans) Allemann
 
-Named at his son's baptism {MIL-3197.3}. He was dead by the son's marriage of 1606 {MIL-3199.1}.
+He had a son Lorenz baptised at Miltenberg on Saint Lawrence's day, 10 August 1582. The entry calls him Hans {MIL-3197.3}. He was a citizen of the town, and was dead when the son married on 30 January 1606 {MIL-3199.1}. His own marriage is not in the book, which has very few entries before 1606.

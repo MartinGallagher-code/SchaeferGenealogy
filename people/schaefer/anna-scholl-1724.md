@@ -11,9 +11,11 @@ sex: f
 
 # Anna Scholl
 
-Daughter of Peter Scholl by her marriage {UNT-5086.9} and by the family book, which calls her Anna born Scholl {UNT-5095.2}. Her baptism is not identified: a daughter of Peter Scholl and Dorothea of 6 September 1677 has no name in the register (register 05086, image 45), and an Anna Maria was baptised on 4 December 1680.
+Anna Scholl married Peter Nübling at Untererthal on 24 January 1701. She was a daughter of Peter Scholl {UNT-5086.9}. The family book of the parish also gives her maiden name {UNT-5095.2}. Her sons Peter and Johannes, baptised in 1705 and 1711, both had a son of Peter Scholl as godfather {UNT-5086.41 UNT-5086.44}.
 
-Further records: {UNT-5086.85}.
+Her own baptism cannot be identified for certain. Peter Scholl and Dorothea had a daughter on 6 September 1677 whose name the clerk left out, and an Anna Maria on 4 December 1680 {UNT-5086.113}. She may be either of them [Open].
+
+She died suddenly in January 1724. Her entry is dated the 23rd {UNT-5086.85}.
 
 ## Dates
 

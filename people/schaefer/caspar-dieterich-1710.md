@@ -11,9 +11,13 @@ sex: m
 
 # Caspar Dieterich
 
-Son of Enders (Andreas) Dieterich by his marriage {UNT-5085.38}. A slip pasted into the marriage register, written later to prove a kinship, lists Caspar (married 1659), Hans (married 1667) and Dorothea (married 1655) as children of Andreas Dieterich (register 05085, images 94-95). Another Caspar Dieterich married in 1641, so that Philipp belongs to this one is likely, not certain.
+Caspar Dieterich was a son of Enders (Andreas) Dieterich of Untererthal. On 9 September 1659 he married Anna Seber {UNT-5085.38}. His son Philipp was baptised in September 1670 {UNT-5085.24}. Philipp's marriage in 1698 calls him a child of his father's first marriage, so Anna had died and Caspar had married again {UNT-5086.7}.
 
-Further records: {UNT-5086.75}.
+A slip of paper was pasted into the marriage register later to prove a kinship. It lists three children of Andreas Dieterich: Dorothea, who married in 1655, Caspar in 1659 and Hans in 1667 {UNT-5085.89}.
+
+"Caspar Dieterich senior" died in May 1710 {UNT-5086.75}.
+
+Another Caspar Dieterich had married in 1641. Philipp was probably the son of this one and not of that one [Probable], but no record says so outright.
 
 ## Dates
 

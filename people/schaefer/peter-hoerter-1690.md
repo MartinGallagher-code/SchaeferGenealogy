@@ -10,9 +10,11 @@ sex: m
 
 # Peter Hörter
 
-Son of Severus Hörter by his marriage {UNT-5085.34}. In 1649 he was godfather to the child who became his son-in-law {UNT-5085.14}. Children: daughters 1651, 1653 and 31 January 1655 (Anna Catharina), Margaretha, and Vitus 7 December 1666 (register 05085, images 38-55).
+Peter Hörter was a son of Severus Hörter of Untererthal. Before his marriage he was godfather to Michael Scholl's son on 1 June 1649 {UNT-5085.14}. Twenty-seven years later that child became his son-in-law {UNT-5086.1}.
 
-Further records: {UNT-5086.68}.
+On 11 January 1650 he married Anna Rösser. The best men were Moritz Pfaff and Hans Eylingsfeldt {UNT-5085.34}. Five children are known: a daughter (1651), Dorothea (1653), Anna Catharina (1655), Margaretha and Vitus (1666) {UNT-5085.79 UNT-5085.16}. Vitus was a witness in 1701, when Peter's granddaughter Anna Scholl married Peter Nübling {UNT-5086.9}.
+
+He died on 2 January 1690 {UNT-5086.68}. Through his daughter Dorothea he is an ancestor four times over. His baptism was not found.
 
 ## Dates
 

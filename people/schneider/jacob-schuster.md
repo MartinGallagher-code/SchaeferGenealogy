@@ -8,4 +8,4 @@ sex: m
 
 # Jacob Schuster
 
-Named as the bridegroom's father in the marriage of 1761 {ROCC-326721.7}.
+He was an inhabitant of Katzenbach. He is known from the marriage of his son Johannes in November 1761, which does not call him dead {ROCC-326721.7}.

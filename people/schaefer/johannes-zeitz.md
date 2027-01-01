@@ -9,4 +9,8 @@ sex: m
 
 # Johannes Zeitz
 
-Father of the child of 1695 {DIE-0966.1}. Two men called Johannes Zeitz, both sons of the late Frantz Zeitz of Diebach, married within seven weeks in 1690: one Gertraud Keisser {DIE-0965.2}, the other Margaretha, widow Müller, born Linck {DIE-0965.3}. Which of them he was is not known, so no wife is entered. The grandfather Frantz is the same either way.
+Johannes Zeitz of Diebach had a daughter baptised on 27 November 1695, whom the index calls Anna Barbara {DIE-0966.1}. A Johannes Zeitz was a witness when Barbara Zeitz married Johann Georg Fischer in 1716 {DIE-0967.2}.
+
+Two men of this name lived there, and both were sons of the late Frantz Zeitz. They married within seven weeks in 1690. Hans married Gertraud Keisser of Untereschenbach on 18 April {DIE-0965.2}. Johannes married Margaretha, the widow of Stoffel Müller, on 6 June {DIE-0965.3}. She had been born Linck {DIE-0965.6}.
+
+Which of them was Barbara's father is not known [Open], so no wife is named for him here. The grandfather, Frantz, is the same in either case.

@@ -8,4 +8,4 @@ sex: f
 
 # Elisabetha
 
-Named at her son's baptism {MIL-3197.3}.
+The wife of Hans Allemann. She is named at the baptism of her son Lorenz at Miltenberg on 10 August 1582 {MIL-3197.3}. Her maiden name is not known. Few marriages before 1606 survive in the book of the town.

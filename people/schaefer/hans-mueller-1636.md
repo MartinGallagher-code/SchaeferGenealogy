@@ -9,7 +9,9 @@ sex: m
 
 # Hans Müller
 
-Father of Eva Scholl by her marriage, which calls him dead {UNT-5085.32}.
+Hans Müller is known only from the marriage of his daughter Eva to Hans Scholl in January 1636. He was dead by then {UNT-5085.32}. In the preceding years the plague had been in the village twice, but his burial was not found.
+
+A Jörg Müller was godfather to Eva's first known son in 1637 and may have been of the same family {UNT-5085.75}.
 
 ## Dates
 

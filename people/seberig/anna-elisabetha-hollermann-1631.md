@@ -12,4 +12,8 @@ sex: f
 
 # Anna Elisabetha Hollermann
 
-Her marriage names her father {MIL-3199.8}. The baptism of an 'Elsa' is probably hers {MIL-3197.9}, and so is the burial of 1697 {MIL-3199.27}, though the age given there is ten years too high.
+She married Nicolaus Hauck at Miltenberg on 5 February 1652. Her father was Velten Hollermann of the town council {MIL-3199.8}. Her daughters Maria Catharina and Agnes Maria were baptised in 1654 and 1659 {MIL-3197.14 MIL-3197.20}.
+
+She was probably the 'Elsa', short for Elisabeth, who was baptised on 18 September 1631, daughter of Valentin Hollermann, councillor, and Barbara {MIL-3197.9}. Two sisters were baptised before her, Walpurgis in 1624 and Anna Maria in 1629 {MIL-3197.1 MIL-3197.18}. Her mother died when she was six or younger {MIL-3199.5}.
+
+An Anna Elisabetha Hauck was buried on 15 December 1697. No husband is named. Her age looks like 76, and this woman would have been 66 {MIL-3199.27} [Probable].

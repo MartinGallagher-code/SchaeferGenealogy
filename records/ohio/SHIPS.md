@@ -3,7 +3,7 @@ code: SHIPS
 title: Passenger lists, New York
 region: ohio
 kept_by: National Archives (US), microfilm M237. On Ancestry.
-entries: 4
+entries: 5
 ---
 
 # Passenger lists, New York
@@ -39,3 +39,11 @@ Passenger list of the steamship General Werder, Bremen to New York, sworn 18 May
 > Elisabeth Seberick, 23, German, steerage. The list gives no home town.
 
 <https://www.ancestry.com/imageviewer/collections/7488/images/NYM237_436-1117>
+
+## SHIPS.5
+
+Passenger list of the Victoria, New York, 2 December 1853. National Archives (US), microfilm M237, roll 134, image 419; Ancestry, collection 7488. Read 2026.
+
+> Caspar Zepp, 58, farmer, from Germany, travelling alone.
+
+<https://www.ancestry.com/search/collections/7488/>

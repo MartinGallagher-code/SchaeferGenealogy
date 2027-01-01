@@ -44,7 +44,7 @@ Three of the thirteen died small. A first Christian lived eleven days in 1870, a
 
 Elisabeth's mother was born on 21 July 1836 and baptised **Susanna**. Her parents were not married. The priest wrote down the father's name all the same, Johannes Wammes [Documented] {ROCC-326724.6}.
 
-The parents, **Johannes Wammes** and **Philippina Zepp**, married on 23 May 1842, when the girl was nearly six. The priest noted that they had been living together [Documented] {ROCC-326728.1}. He was a Catholic. She had been baptised in the Reformed church {ROCP-59109.1}, and her father was still "not a Catholic" {ROCC-326728.1}. Whether that was the reason for the delay is not written down [Open].
+The parents, **Johannes Wammes** and **Philippina Zepp**, married on 23 May 1842, when the girl was nearly six. The priest first wrote that they had been living together, and then struck the word out [Documented] {ROCC-326728.1}. He was a Catholic. She had been baptised in the Reformed church {ROCP-59109.1}, and her father was still "not a Catholic" {ROCC-326728.1}. Whether that was the reason for the delay is not written down [Open].
 
 In the margin of the child's baptism another hand added the name "Maria Ana Wammes" [Documented] {ROCC-326724.6}, and as Maria Anna or Anna Maria she is known in every later record.
 

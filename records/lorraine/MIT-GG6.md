@@ -14,7 +14,7 @@ entries: 2
 
 Marriages, 13 January 1728, view 18. Read 2026.
 
-> Joannes Baptista Claudon, son of Dominique Claudon and Maria Wasserode; and Maria Lhuiller, daughter of Jean Lhuiller and Margaretha Klein. Both fathers signed.
+> Joannes Baptista Claudon, son of Dominique Claudon and Maria Wasserode; and Maria Lhuiller, daughter of Jean Lhuiller and Margaretha Klein; both couples lived in the parish. The groom and both fathers signed. The bride made a cross.
 
 <https://www.archives57.com/ark:/23948/1357094.1826236/dao/0/18>
 
@@ -22,6 +22,6 @@ Marriages, 13 January 1728, view 18. Read 2026.
 
 Marriages, 29 April 1738, view 26. Read 2026.
 
-> Maria Lhuillier, widow of Jean Baptiste Claudon, and Matthias Schneider.
+> Maria Lhuillier, widow of Jean Baptiste Claudon, and Matthias Schneider, son of David Schneider and Margaretha Wagner. The banns were read at Betborn too. Witnesses Dominique Claudon and Michel Lhuillier.
 
 <https://www.archives57.com/ark:/23948/1357094.1826236/dao/0/26>

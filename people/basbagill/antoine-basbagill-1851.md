@@ -9,4 +9,4 @@ sibling_of: joseph-basbagill-1850
 
 # Antoine Basbagill
 
-Born 6 November 1851, died 27 June 1852 {VES-TD.1}.
+The second child of Joseph Basbagil and Marie-Anne Schneider. He was born at Vescheim on 6 November 1851 and died there on 27 June 1852, less than eight months old {VES-TD.1}. His brother Joseph was two.

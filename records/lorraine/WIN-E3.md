@@ -14,6 +14,6 @@ entries: 1
 
 Burials 1746, no. 437, view 162. Read 30 Sep 2026.
 
-> Conrad Springer, citizen and smith at Berling, died on the 10th, aged 83. The month is not written and follows from the order of the entries.
+> Conrad Springer, citizen and smith at Berling, died on the 10th, aged 83, and was buried on the 11th. The month is not written and follows from the order of the entries.
 
 <https://www.archives57.com/archives/fonds/FRAD057_605804>

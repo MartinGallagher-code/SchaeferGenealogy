@@ -12,9 +12,13 @@ sex: f
 
 # Dorothea Pfrang
 
-Named at her marriage as daughter of Michael Pfrang of Machtilshausen {UNT-5085.43}. The parish book of Langendorf, to which Machtilshausen belonged, has one Michael Pfrang with a daughter of the right age, whose godmother was a Dorothea {LAN-2902.1}. A weakness: the marriage entry does not say that her father was dead, though he had been buried in 1672 {LAN-2904.1}.
+Dorothea Pfrang was baptised on 10 July 1653 in the parish of Langendorf, to which her village Machtilshausen belonged. She was a daughter of Michael Pfrang. The entry does not give her name, but the godmother was Dorothea, the wife of Johannes Ditz, and a later index of the book calls the child Dorothea and her mother Margaretha {LAN-2902.1 LAN-2902.2}. She was the eldest of seven children in that index.
 
-Further records: {UNT-5086.80}.
+On 31 May 1677, aged 23, she married Johannes Schäfer of Untererthal {UNT-5085.43}. When her daughter Barbara was baptised in 1687, the godmother came from Machtilshausen {UNT-5086.35}. She had seven known children {UNT-5086.111}.
+
+Dorothea, wife of Johannes Schäfer, died at Untererthal on 21 March 1715, aged 61 {UNT-5086.80}.
+
+The place, the father, the forename and the age agree, so the baptism is probably hers [Probable]. The marriage entry does not say that her father was dead, as it usually would, although he had been buried in 1672 {LAN-2904.1}.
 
 ## Dates
 

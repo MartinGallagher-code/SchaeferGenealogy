@@ -11,9 +11,11 @@ sex: m
 
 # Philipp Schneider
 
-His son's wedding was entered in two parishes with two fathers' names, Philipp {DIE-0965.1} and Johannes {UNT-5086.3}; for why Philipp is preferred see Michael Schneider. The baptism of 1623 does not name the child, but the godfather was a Philipp {UNT-5085.5}. He would have been 27 at his marriage.
+Philipp Schneider was baptised at Untererthal on 4 December 1623, a son of Hans Schneider. The entry does not name the child, but the godfather was Philipp Seber, a son of Hans Seber [Probable] {UNT-5085.5}. Philipp Seber is an ancestor as well.
 
-Further records: {UNT-5085.35}.
+On 13 June 1651, aged 27, he married Anna Pfeuffer. His father was dead {UNT-5085.35}. A son of his was baptised in February 1661, with the godfather Michael Schäfer, and a daughter in October 1663, with a godmother Anna {UNT-5085.20 UNT-5085.82}. They were probably Michael and Anna, who married a sister and a brother from Untereschenbach on two days in February 1687. Philipp was dead by then {DIE-0965.1 DIE-0965.7}.
+
+The two parishes give Michael's father two different names. Diebach writes Philipp, and Untererthal writes Johannes {DIE-0965.1 UNT-5086.3}. Why Philipp is preferred is told with Michael Schneider.
 
 ## Dates
 

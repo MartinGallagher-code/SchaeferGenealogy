@@ -9,4 +9,4 @@ sex: f
 
 # Anna Margaretha
 
-Named at her son's baptism {MOE-3266.7}. Her burial {MOE-3267.8}.
+The wife of Sebastian Schmitt of Mönchberg and the mother of Johann Martin, baptised in June 1723 {MOE-3266.7}. She died on 4 February 1755, aged over sixty, so she was born before 1695 {MOE-3267.8}. Her marriage and her maiden name are not in the books that survive.

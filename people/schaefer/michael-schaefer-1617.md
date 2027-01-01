@@ -11,9 +11,21 @@ sex: m
 
 # Michael Schäfer
 
-The marriage calls him son of the late Hans Schäfer {UNT-5085.33}. The baptism of 1617 does not name the child, but the godfather was a Michael, and the burial of 1689 at the age of 72 fits that year exactly. The marriage entry says Tuesday 22 November and leaves out the year. Between 1636 and 1645 that was a Tuesday only in 1639 and 1644, and the bride's father had died in March 1639.
+### Life
 
-Further records: {UNT-5085.1 UNT-5086.65}.
+A son of Hans Schäfer was baptised at Untererthal on 20 March 1617, a little over a year after the oldest register begins. The clerk did not write the child's name. The godfather was Michael Spahn, a son of Hans Spahn {UNT-5085.1}. He is the first Schäfer of this line whose birth is known.
+
+He grew up in the Thirty Years' War. His father died in the plague of August 1635, when he was 18 {UNT-5085.50}. He married Catharina Herbart on a Tuesday, 22 November. Her father was dead too. The best men were Hans Pfeuffer of Erthal and Hans Helbig of Elfershausen {UNT-5085.33}.
+
+His son Johannes was baptised in January 1652 {UNT-5085.15}. In 1661 he was godfather to Michael Schneider, who is also an ancestor {UNT-5085.20}.
+
+His wife died on 7 July 1689 {UNT-5086.66}. He followed her on 23 September, aged 72 {UNT-5086.65}.
+
+### How the dates and the link are known
+
+The marriage entry calls him a son of the late Hans Schäfer and leaves out the year {UNT-5085.33}. The page belongs to the years from 1636 to 1645. In that time 22 November was a Tuesday only in 1639 and in 1644.
+
+The age of 72 in September 1689 leads back to 1617, and the child of that March had a godfather called Michael [Probable].
 
 ## Dates
 
