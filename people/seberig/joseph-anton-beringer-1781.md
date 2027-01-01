@@ -1,0 +1,11 @@
+---
+name: Joseph Anton Beringer
+line: seberig
+standing: Documented
+born: 22 November 1781
+sibling_of: margaretha-beringer-1792
+---
+
+# Joseph Anton Beringer
+
+Baptised 22 November 1781 {MOE-3268.5}.

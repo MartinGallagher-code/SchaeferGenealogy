@@ -1,0 +1,127 @@
+@font-face { font-family: "Gidole"; font-weight: 400; font-style: normal; font-display: swap; src: url(fonts/gidole-latin-400-normal.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212 }
+@font-face { font-family: "Gidole"; font-weight: 400; font-style: normal; font-display: swap; src: url(fonts/gidole-latin-ext-400-normal.woff2) format("woff2"); unicode-range: U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+2C60-2C7F }
+@font-face { font-family: "Vollkorn"; font-weight: 400; font-style: normal; font-display: swap; src: url(fonts/vollkorn-latin-400-normal.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212 }
+@font-face { font-family: "Vollkorn"; font-weight: 400; font-style: normal; font-display: swap; src: url(fonts/vollkorn-latin-ext-400-normal.woff2) format("woff2"); unicode-range: U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+2C60-2C7F }
+@font-face { font-family: "Vollkorn"; font-weight: 400; font-style: italic; font-display: swap; src: url(fonts/vollkorn-latin-400-italic.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212 }
+@font-face { font-family: "Vollkorn"; font-weight: 400; font-style: italic; font-display: swap; src: url(fonts/vollkorn-latin-ext-400-italic.woff2) format("woff2"); unicode-range: U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+2C60-2C7F }
+@font-face { font-family: "Vollkorn"; font-weight: 700; font-style: normal; font-display: swap; src: url(fonts/vollkorn-latin-700-normal.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212 }
+@font-face { font-family: "Vollkorn"; font-weight: 700; font-style: normal; font-display: swap; src: url(fonts/vollkorn-latin-ext-700-normal.woff2) format("woff2"); unicode-range: U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+2C60-2C7F }
+@font-face { font-family: "Overpass"; font-weight: 400; font-style: normal; font-display: swap; src: url(fonts/overpass-latin-400-normal.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212 }
+@font-face { font-family: "Overpass"; font-weight: 400; font-style: normal; font-display: swap; src: url(fonts/overpass-latin-ext-400-normal.woff2) format("woff2"); unicode-range: U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+2C60-2C7F }
+@font-face { font-family: "Overpass"; font-weight: 700; font-style: normal; font-display: swap; src: url(fonts/overpass-latin-700-normal.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212 }
+@font-face { font-family: "Overpass"; font-weight: 700; font-style: normal; font-display: swap; src: url(fonts/overpass-latin-ext-700-normal.woff2) format("woff2"); unicode-range: U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+2C60-2C7F }
+@font-face { font-family: "UnifrakturCook"; font-weight: 700; font-style: normal; font-display: swap; src: url(fonts/unifrakturcook-latin-700-normal.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212 }
+
+/* What the eye meets in these villages: limewashed walls, oxblood timber, town signs, blue enamel house numbers. */
+:root {
+  --wall: #eff2ed; --plaster: #fbfcfa; --ink: #1d1b19; --soft: #5c5a55; --beam: #5e1c17; --beam-deep: #3a0f0c; --enamel: #1b3f94;
+  --yellow: #ffce00; --rule: #c9cec6; --link: #1b3f94;
+  --schaefer: #9b2018; --schneider: #a56300; --basbagill: #1f6b3a; --seberig: #1b4593;
+  --text: "Vollkorn", Georgia, serif; --road: "Gidole", "DIN 1451", "Bahnschrift", "Arial Narrow", sans-serif; --ui: "Overpass", "Highway Gothic", Arial, sans-serif; --old: "UnifrakturCook", "Vollkorn", serif;
+}
+* { box-sizing: border-box }
+html { scroll-padding-top: 4.5rem; -webkit-text-size-adjust: 100% }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth } }
+body { margin: 0; background: var(--wall); color: var(--ink); font: 400 1.19rem/1.58 var(--text); font-variant-numeric: oldstyle-nums }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: .17em }
+a:hover { text-decoration-thickness: 2px }
+:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; box-shadow: 0 0 0 6px var(--ink) }
+img { display: block; max-width: 100%; height: auto }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+.skip { position: absolute; left: -99rem } .skip:focus { left: 1rem; top: 1rem; z-index: 9; background: #fff; padding: .5rem 1rem }
+
+/* the beam at the top */
+.top { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: .2rem 1.6rem; padding: .35rem clamp(1rem, 3vw, 2.2rem) .3rem; color: #fff;
+  background: linear-gradient(rgba(255,255,255,.14), transparent 12%, transparent 80%, rgba(0,0,0,.4)), repeating-linear-gradient(91.5deg, rgba(0,0,0,.09) 0 2px, transparent 2px 19px, rgba(255,255,255,.035) 19px 21px, transparent 21px 47px), var(--beam); border-bottom: 2px solid var(--beam-deep) }
+.top a { color: #fff; text-decoration: none }
+.brand { font: 700 1.42rem/1.4 var(--old); color: #f3dfae !important; letter-spacing: .01em }
+.top nav { display: flex; flex-wrap: wrap; gap: .1rem .3rem; font: 400 1rem/1 var(--ui); flex: 1 }
+.top nav a { padding: .55rem .5rem .42rem; border-radius: 3px } .top nav a:hover { background: rgba(0,0,0,.28) }
+.top nav a[aria-current] { background: var(--enamel); box-shadow: inset 0 0 0 1.5px #fff }
+.top .gap { flex: 1 } .menu { display: none }
+@media (max-width: 62rem) {
+  .menu { display: block; margin-left: auto; font: 700 1rem/1 var(--ui); color: #fff; background: var(--enamel); border: 1.5px solid #fff; border-radius: 4px; padding: .6rem .8rem .5rem }
+  .top nav { display: none; flex-basis: 100%; padding-bottom: .5rem } .top nav.open { display: grid; grid-template-columns: 1fr 1fr } .top .gap { display: none } .top nav a { padding: .8rem .6rem }
+}
+
+main { padding: 0 clamp(1rem, 4vw, 2.5rem) 4rem; max-width: 78rem; margin: 0 auto }
+.text > *, .lone, .used { max-width: 39rem; margin-inline: auto }
+.text > p { margin-block: 0 1.05em } .text > ul { padding-left: 1.3rem } .text li { margin-block: .35em }
+h1, h2, h3 { text-wrap: balance; font-variant-numeric: lining-nums }
+h3 { font: 700 1.42rem/1.25 var(--text); margin: 2.4rem auto .5rem }
+
+/* chapter and place headings */
+h2 { clear: both }
+h2.beam { max-width: none; margin: 4.2rem calc(50% - 50vw) 1.6rem; padding: .5rem 1rem .45rem; text-align: center; color: #f3dfae; font: 700 clamp(1.5rem, 4.4vw, 2.1rem)/1.2 var(--old); border-block: 2px solid var(--beam-deep);
+  background: linear-gradient(rgba(255,255,255,.14), transparent 12%, transparent 84%, rgba(0,0,0,.4)), repeating-linear-gradient(91.5deg, rgba(0,0,0,.09) 0 2px, transparent 2px 19px, rgba(255,255,255,.035) 19px 21px, transparent 21px 47px), var(--beam) }
+body { overflow-x: hidden } @supports (overflow: clip) { body { overflow-x: clip } }
+.sign { display: table; text-align: center; font-family: var(--road); font-weight: 400; line-height: 1.05; margin: 4.2rem auto 1.8rem; padding: .5rem 1.5rem .55rem; border-radius: .55rem; position: relative; font-variant-numeric: lining-nums }
+.sign b { display: block; font-weight: 400; font-size: clamp(1.9rem, 5.6vw, 2.9rem); letter-spacing: .005em } .sign small { display: block; font-size: 1.12rem; line-height: 1.25 }
+.sign.de { background: var(--yellow); color: #111; box-shadow: inset 0 0 0 4px var(--yellow), inset 0 0 0 7px #111, 0 1px 2px rgba(0,0,0,.35) }
+.sign.fr { background: #fff; color: #111; text-transform: uppercase; box-shadow: inset 0 0 0 7px #c8102e, 0 1px 2px rgba(0,0,0,.35); padding-block: .85rem .8rem } .sign.fr b { font-size: clamp(1.6rem, 4.8vw, 2.4rem) }
+.sign.cz { background: #fff; color: #111; box-shadow: inset 0 0 0 3px #fff, inset 0 0 0 6px #111, 0 1px 2px rgba(0,0,0,.35); padding-block: .85rem .8rem }
+.sign.us { background: #0c6b3f; color: #fff; font-family: var(--ui); box-shadow: inset 0 0 0 3px #0c6b3f, inset 0 0 0 6px #fff, 0 1px 2px rgba(0,0,0,.35); padding-block: 1rem .8rem } .sign.us b { font-weight: 700 }
+/* the two posts a town sign stands on */
+h2.sign::after, .text > h2.signs .sign::after { content: ""; position: absolute; top: 100%; left: 18%; right: 18%; height: 1.5rem; border-inline: 7px solid #a8aeb0; }
+h2.sign { margin-bottom: 2.9rem } h2.signs { display: flow-root; text-align: center; margin: 4.2rem auto 2.9rem; max-width: none } h2.signs .sign { display: inline-block; margin: .3rem .4rem 1.6rem; vertical-align: bottom } h2.signs .sign b { font-size: clamp(1.5rem, 4.4vw, 2.2rem) }
+
+.lintel { margin: 2.4rem auto 2rem; text-align: center } .lintel h1 { font: 700 clamp(2.6rem, 9vw, 4.9rem)/1.05 var(--old); margin: 0; color: var(--beam) } .lintel .years { margin: .3rem 0 0; font: 400 1.5rem/1.3 var(--text) } .lintel h1.sign { color: #111; font-family: var(--road); line-height: 1.05; margin: 1.2rem auto } .lintel h1.sign.us { color: #fff; font-family: var(--ui) } .lintel h1.sign b { font-size: clamp(2.4rem, 8vw, 4.2rem) }
+.lintel:not(.plain) { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1.6rem 3.4rem; text-align: left } .lintel:not(.plain) .sign { margin: 1.2rem 0 0 } .lintel .sign b { font-size: 1.7rem } .lintel:not(.plain) h1 { color: var(--line, var(--beam)) }
+.schaefer { --line: var(--schaefer) } .schneider { --line: var(--schneider) } .basbagill { --line: var(--basbagill) } .seberig { --line: var(--seberig) }
+/* a casement window with shutters for each of the four */
+.casement { position: relative; margin-inline: 4.6rem; border: 9px solid #fff; outline: 1.5px solid var(--ink); box-shadow: 0 14px 0 -3px #8a5a3b } .casement img { width: 12.5rem; height: 15.5rem; object-fit: cover; object-position: top }
+.casement::before, .casement::after { content: ""; position: absolute; top: -9px; bottom: -9px; width: 4rem; border: 1.5px solid var(--ink); background: repeating-linear-gradient(transparent 0 11px, rgba(0,0,0,.33) 11px 14px) content-box, var(--line); padding: 9px 8px } .casement::before { right: calc(100% + 13px) } .casement::after { left: calc(100% + 13px) }
+@media (max-width: 40rem) { .lintel:not(.plain) { text-align: center } .lintel:not(.plain) .sign { margin-inline: auto } }
+
+.here { max-width: 39rem; margin: 0 auto 1.6rem; columns: 2 13rem; column-gap: 2rem; font: 400 1rem/1.35 var(--ui) } .here b { display: block; column-span: all; margin-bottom: .3rem } .here a { display: block; padding: .28rem 0; break-inside: avoid }
+.key { max-width: 39rem; margin: 0 auto 2.4rem; font: 400 .98rem/1.5 var(--ui); display: flex; flex-wrap: wrap; gap: .1rem 1.1rem }
+
+/* how sure: a full, a half and an empty ring, and a quotation mark for what was told */
+.mark { display: inline-block; width: .62em; height: .62em; border: .105em solid var(--ink); border-radius: 50%; vertical-align: .04em; margin-inline: .08em; position: relative }
+.mark.doc { background: var(--ink) } .mark.prob { background: linear-gradient(90deg, var(--ink) 50%, transparent 50%) }
+.mark.trad { border: 0; width: .8em; border-radius: 0 } .mark.trad::after { content: "“"; position: absolute; left: 0; top: -.12em; font: 700 1.75em/1 var(--text) }
+.ref { font: 400 .68em/1 var(--ui); font-variant-numeric: lining-nums } .ref a { text-decoration: none; padding: .35em .16em; margin-left: .05em } .ref a:hover { background: var(--yellow); color: #111 }
+a.name { font-weight: 700; color: inherit; text-decoration-color: var(--line, var(--beam)) }
+
+figure { margin: 2.2rem auto } figcaption { max-width: 39rem; margin: .7rem auto 0; font: 400 1rem/1.42 var(--ui); color: var(--soft) } .credit { opacity: .9; font-size: .9em } .credit a { color: inherit }
+.text > .photo { max-width: 52rem } .text > .photo.tall { max-width: 27rem } .text > .photo.small { max-width: 24rem } .text > .photo.wide { max-width: 66rem }
+.photo img { width: 100%; border: 7px solid #fff; outline: 1.5px solid var(--ink); outline-offset: -1px }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 0 1.8rem; align-items: end } .text > .pair { max-width: 52rem } .pair .photo { margin-bottom: 1.4rem }
+.text > .plate { max-width: 62rem } .scroll { overflow-x: auto; padding: 2px } .chart { display: block; width: 100%; max-width: var(--w); margin: 0 auto; height: auto; font-family: var(--text) } .chart.map { border: 7px solid #fff; box-shadow: 0 0 0 1.5px var(--ink); margin: 2px auto } .chart .b, .house .b { font-weight: 700 } .chart .i { font-style: italic } .chart .din, .house .din { font-family: var(--road) }
+.chart a:hover text, .chart a:focus text { text-decoration: underline } .panel:hover rect { fill: #fff3c0 }
+.maps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 1.4rem; align-items: center } .elizabeth-region .chart { max-width: 40rem }
+@media (max-width: 48rem) { .top { flex-wrap: wrap; gap: 0 .6rem } .brand { font-size: 1.16rem } .menu { padding: .5rem .65rem .4rem } .plate:has(.chart:not(.map)) figcaption::before { content: "Slide the chart sideways to see all of it. " } .chart { width: max(100%, calc(var(--w) * .74)) } .chart.map { width: 100% } .europe .map, .columbus .map { width: 46rem } }
+table { border-collapse: collapse; width: 100%; font: 400 1rem/1.35 var(--ui); background: var(--plaster); outline: 1.5px solid var(--ink) } .text > .scroll { max-width: 60rem; margin-block: 1.8rem } th, td { text-align: left; vertical-align: top; padding: .55rem .8rem .45rem; border: 1px solid var(--rule) } thead th { background: #dfe5dc }
+
+/* the front page */
+.front { text-align: center; max-width: 52rem; margin: 2.4rem auto 2.2rem } .front h1 { font: 700 clamp(2.7rem, 8.6vw, 5.4rem)/1.02 var(--old); color: var(--beam); margin: 0 0 1rem } .lead { margin: 0 auto; max-width: 40rem; font-size: 1.28rem }
+.street { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 0 .3rem; max-width: 74rem; margin: 0 auto; border-bottom: 9px solid #85898a } .street > div { min-width: 0 } .house { display: block; width: 100%; height: auto; font-family: var(--text); overflow: visible }
+.house .fraktur { font-family: var(--old) } .house a { cursor: pointer } .house a:focus { outline: none } .house a:focus-visible rect, .house a:focus-visible path { stroke: var(--yellow); stroke-width: 4 } .tile:hover path { fill: var(--yellow) } .cell:hover rect { fill: #fff3c0 } .window:hover text, .cell:hover text { text-decoration: underline }
+@media (max-width: 47rem) { .street { border: 0; gap: 2rem } .street > div { border-bottom: 9px solid #85898a } }
+.caption { max-width: 46rem; margin: 1rem auto 0; font: 400 1rem/1.45 var(--ui); color: var(--soft); text-align: center } .front-text { margin-top: 2.6rem }
+.doors { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15.5rem), 1fr)); gap: 2.4rem 1.6rem; margin-top: 3.4rem } .doors .door { display: block; text-decoration: none; color: inherit; text-align: center } .doors .sign { margin: 0 auto .9rem } .doors .sign b { font-size: 1.75rem } .doors strong { display: block; font-size: 1.35rem; color: var(--line) } .doors a:hover strong { text-decoration: underline }
+
+/* yellow signpost arms lead on */
+.post { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; max-width: 52rem; margin: 4rem auto 0 } .go { text-align: center } .arm { display: inline-block; background: var(--yellow); color: #111; text-decoration: none; font: 400 1.55rem/1.1 var(--road); padding: .55rem 2.2rem .5rem 1.3rem; min-width: 13rem; text-align: left; clip-path: polygon(0 0, calc(100% - 1.5rem) 0, 100% 50%, calc(100% - 1.5rem) 100%, 0 100%); } .arm.left { clip-path: polygon(1.5rem 0, 100% 0, 100% 100%, 1.5rem 100%, 0 50%); padding: .55rem 1.3rem .5rem 2.2rem; text-align: right } .arm.right { margin-left: auto } .go .arm { margin: 0 } .arm small { display: block; font-size: 1rem } .arm:hover { background: #ffdd4d }
+
+/* people: door bells, and house numbers in enamel */
+.bells:has(> :only-child) { justify-content: center; grid-template-columns: 17rem !important }
+.bells { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr)); gap: .55rem; margin-block: 1rem 2rem } .bell { display: flex; align-items: center; gap: .7rem; background: var(--plaster); border: 1.5px solid #9fa59d; border-radius: 4px; padding: .5rem .7rem .4rem; text-decoration: none; color: inherit; line-height: 1.22; font-size: 1.08rem } .bell:hover { background: #fff3c0 } .bell small { display: block; font: 400 .9rem/1.3 var(--ui); color: var(--soft) } .bell.none { color: var(--soft); font-size: 1rem; border-style: dashed }
+.bell i, .plate:not(figure) { font: 400 1.08rem/1 var(--road); font-variant-numeric: lining-nums; color: #fff; background: radial-gradient(circle at 30% 15%, rgba(255,255,255,.32), transparent 45%), var(--enamel); border: 1.5px solid #fff; outline: 1.5px solid var(--enamel); border-radius: 3px; min-width: 2.3rem; padding: .34rem .3rem .3rem; text-align: center } .bell i { flex: none }
+.panel-of-bells { margin-bottom: 3rem } .find { max-width: 39rem; margin: 1.6rem auto; display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; font-family: var(--ui) } .find input { flex: 1; min-width: 12rem; font: 400 1.2rem/1.2 var(--ui); padding: .6rem .8rem .5rem; border: 2px solid var(--ink); border-radius: 4px; background: #fff; color: inherit }
+.card { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1.4rem; margin: 2.6rem auto 1.6rem } .card h1 { font: 700 clamp(2rem, 6vw, 3.2rem)/1.1 var(--text); margin: 0 } .card p { margin: .2rem 0 0; font-size: 1.3rem } .card .plate { font-size: 3.1rem; padding: .7rem 1rem .6rem; border-width: 4px; outline-width: 2px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,.35) }
+.facts { max-width: 39rem; margin: 0 auto 1rem; display: grid; grid-template-columns: max-content 1fr; gap: .35rem 1.4rem } .facts dt { font: 400 1rem/1.75 var(--ui); color: var(--soft) } .facts dd { margin: 0 }
+.small-tree { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.6rem 3rem; max-width: 62rem; margin: 0 auto } .couple { position: relative } .up { display: grid; grid-template-columns: 1fr 1fr; gap: .55rem; margin-bottom: 1.5rem; align-items: stretch } .couple > .bell { max-width: 17rem; margin: 0 auto } .couple::before { content: ""; position: absolute; left: 50%; bottom: 3rem; height: 1.8rem; border-left: 7px solid var(--beam); margin-left: -3px; z-index: -1 }
+
+.sign-wall { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1.3rem 1.5rem; margin-block: 1rem 2rem } .sign-wall a { text-decoration: none } .sign-wall .sign { margin: 0 } .sign-wall .sign b { font-size: 1.55rem } .sign-wall a:hover .sign { transform: translateY(-2px) }
+.books { max-width: 46rem; margin: 1rem auto 2rem; padding: 0; list-style: none } .books li { border-bottom: 1px solid var(--rule); padding: .5rem 0 } .books small { color: var(--soft); font: 400 .92rem var(--ui); white-space: nowrap } .weddings { max-width: 46rem; margin: 1rem auto; padding: 0; list-style: none } .weddings li { border-bottom: 1px solid var(--rule); padding: .45rem 0 } .weddings b { font-weight: 400; display: inline-block; min-width: 11rem }
+
+/* a page of records, ruled like a church book with the surnames in the margin */
+.register { max-width: 54rem; margin: 2rem auto; background: linear-gradient(90deg, transparent 8.6rem, #d79a93 8.6rem 8.72rem, transparent 8.72rem), var(--plaster); outline: 1.5px solid var(--ink); padding: .6rem 0 } .register article { display: grid; grid-template-columns: 8.6rem 1fr; border-bottom: 1px solid var(--rule); scroll-margin-top: 4.5rem } .register article:last-child { border: 0 } .register article:target { background: rgba(255,206,0,.28) } .register .margin { margin: 0; padding: .9rem .7rem; font-style: italic; text-align: right; line-height: 1.25 } .register article > div { padding: .8rem 1.2rem } .register p { margin: 0 0 .35rem } .register .where, .register .tools { font: 400 1rem/1.4 var(--ui); color: var(--soft) }
+@media (max-width: 40rem) { .register { background: linear-gradient(90deg, transparent 5.4rem, #d79a93 5.4rem 5.5rem, transparent 5.5rem), var(--plaster) } .register article { grid-template-columns: 5.4rem 1fr } .register .margin { font-size: .9rem; padding-inline: .3rem .45rem; overflow-wrap: anywhere; hyphens: auto } .register article > div { padding-inline: .9rem } }
+.gallery { columns: 3 17rem; column-gap: 1.6rem; margin-top: 2rem } .gallery figure { break-inside: avoid; margin: 0 0 1.8rem }
+
+.used { margin-top: 3.4rem; font: 400 1rem/1.42 var(--ui) } .used summary { cursor: pointer; font-weight: 700; padding: .5rem 0 } .used ol { padding-left: 2.4rem } .used li { margin-block: .5rem; overflow-wrap: anywhere }
+#slip { position: fixed; z-index: 6; right: clamp(0rem, 3vw, 2rem); bottom: clamp(0rem, 3vw, 2rem); width: min(27rem, 100%); max-height: 70vh; overflow: auto; background: #fffef2; color: #111; border: 1.5px solid var(--ink); border-left: 10px solid var(--enamel); padding: 1rem 1.2rem .9rem; font: 400 1.02rem/1.42 var(--ui); box-shadow: 0 8px 26px rgba(0,0,0,.3) } #slip[hidden] { display: none } #slip p { margin: 0 0 .6rem } #slip .says { font: 400 1.12rem/1.45 var(--text) } #slip button { float: right; font: 700 1rem/1 var(--ui); border: 1.5px solid var(--ink); background: none; color: inherit; border-radius: 3px; padding: .5rem .6rem .4rem; margin: -.2rem -.3rem .4rem .8rem; cursor: pointer }
+footer { background: #85898a; border-top: 9px solid #6b6f70; color: #fff; padding: 1.1rem clamp(1rem, 4vw, 2.5rem) 1.6rem; font: 400 1rem/1.5 var(--ui) } footer p { margin: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.8rem; justify-content: center } footer a { color: #111; }
+@media print { .top, .post, footer, #slip, .here, .menu { display: none !important } body { background: #fff; font-size: 11pt } .used { display: block } h2.beam { color: #000; background: none; margin-inline: 0 } .photo, .plate, .sign { break-inside: avoid } }
