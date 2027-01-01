@@ -37,6 +37,7 @@ if (q) {
     const words = plain(q.value).split(/\s+/).filter(Boolean);
     let n = 0;
     for (const [el, t] of bells) { const on = words.every((w) => t.includes(w)); el.hidden = !on; el.style.display = on ? "" : "none"; n += on; }
+    for (const part of document.querySelectorAll(".panel-of-bells")) part.hidden = words.length > 0 && ![...part.querySelectorAll(".bell")].some((el) => !el.hidden);
     document.getElementById("found").textContent = words.length ? `${n} found` : "";
   });
 }
