@@ -24,7 +24,7 @@ Mary Elizabeth | 1931–2012
 Richard Arthur | 1933–1999
 Robert | 1934–1935
 Fred | 1936–1978
-Shirley Ann | born 1937, married Raymond Gallagher (1934–1991)
+Shirley Ann | born 1937
 Donald Eugene | 1939–2023
 Frances | 1940–2026
 Beatrice Ann | 1943–2021

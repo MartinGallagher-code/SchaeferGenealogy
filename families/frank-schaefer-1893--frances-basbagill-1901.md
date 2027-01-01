@@ -5,7 +5,7 @@ married: 11 July 1928
 place: Columbus, Ohio
 standing: Documented
 children: joseph-francis-schaefer-1929 francis-william-schaefer-1930 mary-elizabeth-schaefer-1931 richard-arthur-schaefer-1933 robert-schaefer-1934 fred-schaefer-1936 donald-eugene-schaefer-1939 frances-schaefer-1940 beatrice-ann-schaefer-1943
-also: Shirley Ann, born in 1937, was the seventh of their ten children. She married Raymond Gallagher (1934–1991).
+also: Shirley Ann, born in 1937, was the seventh of their ten children.
 ---
 
 # Frank Schaefer and Frances Basbagill
@@ -26,4 +26,4 @@ They applied for the licence on 10 July 1928 and were married the next day by an
 - [Frances Schaefer](../people/columbus/frances-schaefer-1940.md)
 - [Beatrice Ann Schaefer](../people/columbus/beatrice-ann-schaefer-1943.md)
 
-Shirley Ann, born in 1937, was the seventh of their ten children. She married Raymond Gallagher (1934–1991).
+Shirley Ann, born in 1937, was the seventh of their ten children.
