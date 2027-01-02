@@ -2,7 +2,7 @@
 name: Johannes Nübling
 line: schaefer
 number: 30
-standing: Probable
+standing: Documented
 born: 4 May 1711, Untererthal
 father: peter-nuebling-1675
 mother: anna-scholl-1724

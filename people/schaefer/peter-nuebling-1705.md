@@ -2,7 +2,7 @@
 name: Peter Nübling
 line: schaefer
 number: 22 = 26
-standing: Probable
+standing: Documented
 born: December 1705, Untererthal
 died: 6 November 1785, Untererthal
 father: peter-nuebling-1675

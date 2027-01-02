@@ -3,7 +3,7 @@ husband: johannes-nuebling-1711
 wife: catharina-klebrich-1716
 married: 2 March 1745
 place: Untererthal
-standing: Probable
+standing: Documented
 children: johannes-nuebling-before-1749 catharina-nuebling-1749 johannes-nuebling-after-1749 johannes-nuebling-after-1749-2 peter-nuebling-after-1749
 half: adam-nuebling-after-1760 maria-margaretha-nuebling-after-1760 balthasar-nuebling-after-1760 peter-nuebling-after-1760 maria-eva-nuebling-after-1760
 ---

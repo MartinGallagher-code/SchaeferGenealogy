@@ -2,7 +2,7 @@
 name: Johannes Fischer
 line: schaefer
 number: 20 = 24
-standing: Probable
+standing: Documented
 born: 9 September 1717, Diebach
 died: 7 April 1764, Untererthal
 father: johann-georg-fischer-1716

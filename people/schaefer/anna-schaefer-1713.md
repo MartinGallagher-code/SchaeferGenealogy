@@ -2,7 +2,7 @@
 name: Anna Schäfer
 line: schaefer
 number: 21 = 25
-standing: Probable
+standing: Documented
 born: about 1713, Untererthal
 died: 24 February 1783, Untererthal
 father: martin-schaefer-1733

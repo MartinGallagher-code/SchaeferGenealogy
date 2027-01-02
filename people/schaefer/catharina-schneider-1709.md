@@ -2,7 +2,7 @@
 name: Catharina Schneider
 line: schaefer
 number: 23 = 27
-standing: Probable
+standing: Documented
 born: about 1709, Untererthal
 died: 20 December 1763, Untererthal
 father: michael-schneider-1661

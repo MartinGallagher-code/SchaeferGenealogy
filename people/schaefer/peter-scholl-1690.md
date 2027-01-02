@@ -2,7 +2,7 @@
 name: Peter Scholl
 line: schaefer
 number: 28
-standing: Probable
+standing: Documented
 born: September 1690, Untererthal
 died: 6 June 1767, Untererthal
 father: peter-scholl-1649

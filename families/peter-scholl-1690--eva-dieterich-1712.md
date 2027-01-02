@@ -3,7 +3,7 @@ husband: peter-scholl-1690
 wife: eva-dieterich-1712
 married: 20 November 1741
 place: Untererthal
-standing: Probable
+standing: Documented
 children: johannes-caspar-scholl-1744 elias-scholl-1745 maria-barbara-scholl-1747 johannes-matthaeus-scholl-1749 anna-christina-scholl-1751
 ---
 

@@ -2,7 +2,7 @@
 name: Catharina Klebrich
 line: schaefer
 number: 31
-standing: Probable
+standing: Documented
 born: 11 April 1716, Untererthal
 died: 5 June 1759, Untererthal
 father: johannes-klebrich-1687

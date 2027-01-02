@@ -3,7 +3,7 @@ husband: peter-nuebling-1705
 wife: catharina-schneider-1709
 married: 24 November 1733
 place: Untererthal
-standing: Probable
+standing: Documented
 children: anna-maria-nuebling-1750
 ---
 

@@ -2,7 +2,7 @@
 name: Eva Dieterich
 line: schaefer
 number: 29
-standing: Probable
+standing: Documented
 born: 6 July 1712, Untererthal
 father: philipp-dieterich-1670
 mother: cunigunda-klebrich-1677

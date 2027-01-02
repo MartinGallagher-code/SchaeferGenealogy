@@ -2,7 +2,7 @@
 
 **Adam Schaefer** was born on a farming estate in Bavaria on Christmas Eve 1865. His parents had come there from Untererthal, a village about fifty kilometres to the north, where the church books reach back to 1616.
 
-Adam, his parents and his four grandparents are [Documented]. So are both pairs of his mother's grandparents, and his father's mother's parents, who are one of those two pairs. Almost everything older is [Probable]. Untererthal was small, the same few names came back in every generation, and the priests seldom wrote more than a name and a date.
+Adam, his parents and his four grandparents are [Documented]. So are both pairs of his mother's grandparents, one of which is also his father's mother's parents, and the parents of all four of these people. Almost everything else that is so old or older is [Probable]. Untererthal was small, the same few names came back in every generation, and the priests seldom wrote more than a name and a date.
 
 ### The family tree, five generations
 
