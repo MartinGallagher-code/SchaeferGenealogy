@@ -1,6 +1,6 @@
 # About this history
 
-**Martin Joseph Gallagher** has been researching the genealogy of the Schaefers and Basbagills for over twenty-five years. He compiled the information for these pages, and maintains the related family trees.
+**Martin J. Gallagher** has been researching the genealogy of the Schaefers and Basbagills for over twenty-five years. He compiled the information for these pages, and maintains the related family trees.
 
 ## The family trees
 
