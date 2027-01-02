@@ -9,11 +9,14 @@ import html, json, math, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import charts
 import gedcom
+import proof
 from content import CHAPTER_LINE, CHILDREN, LINES, ROOT, Library, life, numbers, year
 from facade import street
 
 OUT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "_site"))
 SITE = "The Schaefers and the Basbagills"
+REPO = "MartinGallagher-code/SchaeferGenealogy"
+LAST = "Frank and Frances"
 lib = Library()
 esc = html.escape
 MARK = {"Documented": ("doc", "Documented: a record of the time says so"), "Probable": ("prob", "Probable: several records fit together"), "Tradition": ("trad", "Tradition: handed down in the family"), "Open": ("open", "Open: a lead, or the records disagree")}
@@ -181,8 +184,9 @@ def slips(tx):
     return f'<details class="used"><summary>The {len(tx.refs)} records used on this page</summary><ol>{items}</ol></details><script type="application/json" id="records">{json.dumps(info, ensure_ascii=False).replace("</", "<&#47;")}</script>' if len(tx.refs) > 1 else f'<details class="used"><summary>The record used on this page</summary><ol>{items}</ol></details><script type="application/json" id="records">{json.dumps(info, ensure_ascii=False)}</script>'
 
 
-NAV = "".join(f'<a href="{s}.html">{esc(SHORT[i])}</a>' for i, s, t in CHAPTERS if i > "2") + '<span class="gap"></span><a href="people.html">People</a><a href="places.html">Places</a><a href="records.html">Records</a>'
-LEGEND = '<p class="key"><b>Key</b> ' + " ".join(f"<span>{mark(w)} {w}</span>" for w in MARK) + ' <a href="introduction.html#how-sure-we-are">What the marks mean</a></p>'
+NAV = "".join(f'<a href="{s}.html">{esc(SHORT[i])}</a>' for i, s, t in CHAPTERS if i > "2") + '<span class="gap"></span><a href="people.html">People</a><a href="places.html">Places</a><a href="records.html">Records</a>' + ('<a href="arguments.html">Proof</a><a href="leads.html">Leads</a>' if lib.leads else '')
+LEGEND = '<p class="key"><b>Key</b> ' + " ".join(f"<span>{mark(w)} {w}</span>" for w in MARK) + ' <a href="' + ('proof.html' if lib.leads else 'introduction.html#how-sure-we-are') + '">What the marks mean</a></p>'
+RULES = '<a href="proof.html">How a step is proved</a> <a href="arguments.html">The arguments</a> <a href="leads.html">Help with the research</a>' if lib.leads else '<a href="introduction.html#how-sure-we-are">How sure we are</a>'
 
 
 def write(path, title, main, tx=None, cls="", about=""):
@@ -206,7 +210,7 @@ def write(path, title, main, tx=None, cls="", about=""):
 {main}
 {slips(tx) if tx else ""}
 </main>
-<footer><p class="by">Researched and compiled by <a href="about.html">Martin J. Gallagher</a></p><p><a href="about.html">About, and the family trees</a> <a href="documents.html">Documents to print</a> <a href="introduction.html#how-sure-we-are">How sure we are</a> <a href="pictures.html">Pictures and credits</a> <a href="https://github.com/MartinGallagher-code/SchaeferGenealogy">The files behind this site</a></p></footer>
+<footer><p class="by">Researched and compiled by <a href="about.html">Martin J. Gallagher</a></p><p><a href="about.html">About, and the family trees</a> <a href="documents.html">Documents to print</a> {RULES} <a href="pictures.html">Pictures and credits</a> <a href="https://github.com/MartinGallagher-code/SchaeferGenealogy">The files behind this site</a></p></footer>
 <div id="slip" role="dialog" aria-label="Record" hidden></div>
 <script src="site/site.js" defer></script>
 </body>
@@ -350,6 +354,7 @@ def person_pages():
             words = wedding(f)
             if words:
                 main += f"<h3>{'The marriage with ' + esc(other['name']) if other else 'The marriage'}</h3>" + render(words, tx)
+        main += proof.for_person(sys.modules[__name__], p, tx)
         if p["id"] in mentioned:
             main += "<h3>In the story</h3><p>" + ", ".join(f'<a href="{s}.html">{esc(next(t for c, x, t in CHAPTERS if x == s))}</a>' for s in mentioned[p["id"]]) + "</p>"
         main += "</div>" + small_tree(p)
@@ -446,6 +451,11 @@ def picture_page():
     write("pictures.html", f"Pictures · {SITE}", main, None, "index")
 
 
+def links(t):
+    """Turns [words](address) into a link."""
+    return re.sub(r"\[([^\]]+)\]\(((?:https:|[\w-]+\.html)[^)\s]*)\)", r'<a href="\2">\1</a>', t)
+
+
 def about_page():
     d = lib.story["about"]
     body = re.sub(r"\[([^\]]+)\]\((https:[^)]+)\)", lambda m: f"LINK{m[1]}LINK{m[2]}LINK", d["body"])
@@ -466,6 +476,8 @@ def main():
         shutil.copytree(os.path.join(ROOT, d), os.path.join(OUT, d), ignore=shutil.ignore_patterns("README.md"))
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     story_pages(), front(), people_page(), person_pages(), place_pages(), record_pages(), picture_page(), document_page(), about_page()
+    if lib.leads:
+        proof.pages(sys.modules[__name__])
     gedcom.write(lib, os.path.join(OUT, "schaefer-basbagill.ged"))
     print(sum(len(f) for _, _, f in os.walk(OUT)), "files in", OUT)
 

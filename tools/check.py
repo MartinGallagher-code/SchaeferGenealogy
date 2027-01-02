@@ -6,6 +6,7 @@
 import html, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import proof
 from content import CHILDREN, LINES, ROOT, Library, numbers, year
 
 problems = []
@@ -14,8 +15,8 @@ problems = []
 def documents():
     lib = Library()
     say = problems.append
-    for d in [*lib.story.values(), *lib.people.values(), *lib.families.values(), *lib.places.values()]:
-        for group in re.findall(r"\{([\w. -]+)\}", d["body"]):
+    for d in [*lib.story.values(), *lib.people.values(), *lib.families.values(), *lib.places.values(), *lib.proof.values(), *lib.arguments.values(), *lib.leads.values()]:
+        for group in re.findall(r"\{([\w. -]+)\}", d["body"] + d.get("needs", "") + d.get("settles", "")):
             for code in group.split():
                 if code not in lib.records:
                     say(f"{d['id']}: no record {code}")
@@ -49,6 +50,8 @@ def documents():
             say(f"{p['id']}: {p['sibling_of']} has no page")
         elif of and of not in sum(lib.siblings(p), []):
             say(f"{p['id']}: is in no family with {of['id']}")
+    if lib.leads:
+        proof.check(lib, say)
     for f in lib.families.values():
         for who in [f.get("husband"), f.get("wife"), *f.get("children", "").split(), *f.get("half", "").split()]:
             if who and who not in lib.people:
@@ -59,7 +62,7 @@ def documents():
     for name in os.listdir(os.path.join(ROOT, "pictures")):
         if name.endswith(".jpg") and name[:-4] not in lib.credits:
             say(f"pictures/{name}: no credit")
-    return f"{len(lib.people)} people, {len(lib.families)} families, {len(lib.places)} places, {len(lib.records)} records"
+    return f"{len(lib.people)} people, {len(lib.families)} families, {len(lib.places)} places, {len(lib.records)} records, {len(lib.arguments)} arguments, {len(lib.leads)} leads"
 
 
 def site(folder):

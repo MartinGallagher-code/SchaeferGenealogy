@@ -42,3 +42,10 @@ if (q) {
     document.getElementById("found").textContent = words.length ? `${n} found` : "";
   });
 }
+
+const kinds = [...document.querySelectorAll(".kinds button")];
+for (const b of kinds) b.addEventListener("click", () => {
+  for (const x of kinds) x.setAttribute("aria-pressed", x === b);
+  for (const c of document.querySelectorAll(".lead-card")) c.hidden = !!b.dataset.kind && c.dataset.kind !== b.dataset.kind;
+  for (const s of document.querySelectorAll(".leads")) s.hidden = ![...s.querySelectorAll(".lead-card")].some((c) => !c.hidden);
+});

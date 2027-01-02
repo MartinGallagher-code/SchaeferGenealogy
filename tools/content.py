@@ -65,6 +65,7 @@ class Library:
         self.people = folder("people/**/*.md")
         self.families = folder("families/*.md")
         self.places = folder("places/*.md")
+        self.proof, self.arguments, self.leads = folder("proof/*.md"), folder("proof/arguments/*.md"), folder("leads/*.md")
         self.books = folder("records/**/*.md")
         self.records = {}
         for book in self.books.values():

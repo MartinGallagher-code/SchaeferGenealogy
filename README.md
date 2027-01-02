@@ -22,6 +22,8 @@ Researched and compiled by **Martin J. Gallagher**, who also keeps these family 
 | [`families/`](families) | One document for each couple, with their children |
 | [`places/`](places) | One document for each village and town |
 | [`records/`](records) | The church books, censuses, ship's lists and papers, by region. Each entry has its page or image number, a summary in English and a link |
+| [`proof/`](proof) | How a step from a child to its parents is proved, and the argument for steps that are only probable, one family after another |
+| [`leads/`](leads) | One document for each open question that somebody could follow |
 | [`pictures/`](pictures) | The pictures, with their makers and licences in [`pictures/README.md`](pictures/README.md) |
 | [`documents/`](documents) | The history as Word files, to print |
 | [`site/`](site), [`tools/`](tools) | The look of the website and the program that builds it |
