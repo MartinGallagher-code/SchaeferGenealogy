@@ -206,7 +206,7 @@ def write(path, title, main, tx=None, cls="", about=""):
 {main}
 {slips(tx) if tx else ""}
 </main>
-<footer><p class="by">Researched and compiled by <a href="about.html">Martin Gallagher</a></p><p><a href="about.html">About, and the family trees</a> <a href="documents.html">Documents to print</a> <a href="introduction.html#how-sure-we-are">How sure we are</a> <a href="pictures.html">Pictures and credits</a> <a href="https://github.com/MartinGallagher-code/SchaeferGenealogy">The files behind this site</a></p></footer>
+<footer><p class="by">Researched and compiled by <a href="about.html">Martin J. Gallagher</a></p><p><a href="about.html">About, and the family trees</a> <a href="documents.html">Documents to print</a> <a href="introduction.html#how-sure-we-are">How sure we are</a> <a href="pictures.html">Pictures and credits</a> <a href="https://github.com/MartinGallagher-code/SchaeferGenealogy">The files behind this site</a></p></footer>
 <div id="slip" role="dialog" aria-label="Record" hidden></div>
 <script src="site/site.js" defer></script>
 </body>
@@ -258,7 +258,7 @@ def front():
     main = f"""<div class="front">
 <h1>{esc(SITE)}</h1>
 <p class="lead">Frank Schaefer and Frances Basbagill were married in Columbus, Ohio, on 11 July 1928. These are the families of their four parents, who came from a Bavarian farm, a village in the Palatinate, a village in Lorraine and a boatmen’s town on the Main.</p>
-<p class="by">Researched and compiled by <a href="about.html">Martin Gallagher</a></p>
+<p class="by">Researched and compiled by <a href="about.html">Martin J. Gallagher</a></p>
 </div>
 {street(lib)}
 <p class="caption">Frank and Frances live on the ground floor, their parents at the windows, their grandparents above. Each tile is an ancestor further back. Dark red is documented, pale red is probable, and the grey tiles are still blank. Every part of the houses can be opened.</p>
