@@ -3,7 +3,7 @@ code: OH-DEATHS
 title: Ohio death certificates and index
 region: ohio
 kept_by: State of Ohio. On FamilySearch and Ancestry.
-entries: 18
+entries: 19
 ---
 
 # Ohio death certificates and index
@@ -147,5 +147,13 @@ State of Ohio, certificate of death, no. 30246, Robert J. Schaefer, Columbus, 13
 State of Ohio, death records: 1978, certificate no. 002526, and 1999, certificate no. 050759. Ancestry, collection 5763 (index entries). Read 15 Sep 2026.
 
 > Fred C. Schaefer, 41, died at home in Columbus on 7 January 1978. Richard Arthur Schaefer died on 11 June 1999 in Licking County, aged 66; he had served in the army.
+
+<https://www.ancestry.com/search/collections/5763/>
+
+## OH-DEATHS.19
+
+State of Ohio, death records: 1970, certificate no. 067950, and 1987, certificate no. 083138. Ancestry, collection 5763 (index entries). Read 15 Sep 2026.
+
+> Frances C. Schaefer, 68, married, died at home in Columbus on 30 August 1970. Frank L. Schaefer, 94, widower, a buyer of farm products by trade, born in Ohio, died on 5 November 1987 in a care home in Franklin County.
 
 <https://www.ancestry.com/search/collections/5763/>

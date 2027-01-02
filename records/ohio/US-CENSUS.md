@@ -3,7 +3,7 @@ code: US-CENSUS
 title: United States census
 region: ohio
 kept_by: National Archives (US). On Ancestry, FamilySearch and elsewhere.
-entries: 18
+entries: 20
 ---
 
 # United States census
@@ -52,7 +52,7 @@ entries: 18
 
 1910 United States census, Columbus, Ward 1, enumeration district 40, sheet 6A, lines 24-30, 18 April 1910. National Archives (US), T624, roll 1180; Ancestry, collection 7884, record 21610968. Read 26 Nov 2026.
 
-> 757 Germania Street. Adam Schaefer, butcher in a packing house, working for wages, his year of arrival given as 1875; the house owned with a mortgage; Elisabeth, mother of five children, all living; married 22 years. 'Sellie' (Lillian) 21, Arthur 18, Frank 17, Anna 15, Casilda 7.
+> 757 Germania Street. Adam Schaefer, butcher in a packing house, working for wages, his year of arrival given as 1875; the house owned with a mortgage; Elisabeth, mother of five children, all living; married 22 years. 'Sellie' (Lillian) 21, Arthur 18, Frank 17, a labourer in a factory, Anna 15, Casilda 7.
 
 <https://www.ancestry.com/discoveryui-content/view/21610968:7884>
 
@@ -76,7 +76,7 @@ entries: 18
 
 1920 United States census, Columbus, Ward 3, enumeration district 68, sheet 9A, 265 Jaeger Street. National Archives (US), T625; Ancestry, collection 6061.
 
-> Joseph, 68, came in 1868, naturalised in 1872, no occupation, born in 'Alsace-Lorraine', mother tongue German. Elizabeth, 62, came in 1880, born at 'Mildeburg', laundress at home on her own account. Neither is entered as speaking English. Hattie, 20, and Frances, 18, machine operators in a shoe factory. The house is rented.
+> Joseph, 68, came in 1868, naturalised in 1872, no occupation, born in 'Alsace-Lorraine', mother tongue German. Elizabeth, 62, came in 1880, born at 'Mildeburg', laundress at home on her own account. Neither is entered as speaking English. Hattie, 20, and Frances, 18, machine operators in a shoe factory. Frances can read and write. The house is rented.
 
 <https://www.ancestry.com/search/collections/6061/>
 
@@ -140,7 +140,7 @@ United States census, Columbus, the household of John A. Schaefer: 1930, 701 Sie
 
 United States census, Columbus, the household of Frank L. Schaefer: 1940, Stewart Avenue, sheet 4B. Ancestry, collection 2442 (index entry). Read 15 Sep 2026.
 
-> Frank L. Schaefer, 48, and Frances, 30, with Joseph, 10, Mary Elizabeth, 8, Richard, 7, Freddie, 4, Shirley Ann, 2, and Donny, 1. The ages given for the parents are wrong.
+> Frank L. Schaefer, 48, and Frances, 30, with Joseph, 10, Mary Elizabeth, 8, Richard, 7, Freddie, 4, Shirley Ann, 2, and Donny, 1. The ages given for the parents are wrong. Frank drives a truck on his own account, 48 hours a week; he worked all 52 weeks of 1939 and earned 1,000 dollars. He finished the eighth grade and Frances the sixth. They own the house, worth 1,000 dollars. Frances answered the questions.
 
 <https://www.ancestry.com/search/collections/2442/>
 
@@ -148,4 +148,20 @@ United States census, Columbus, the household of Frank L. Schaefer: 1940, Stewar
 
 United States census, Columbus, the household of Frank L. Schaefer: 1950. Ancestry (index entry). Read 15 Sep 2026.
 
-> Frank L. Schaefer, 56, and Frances C., 48, with Joseph F., 20, a meat cutter, Mary E., 18, a mangle operator in a laundry, working 48 hours a week, Richard A., 17, Frederic C., 14, Shirley A., 12, Donald E., 10, Frances C., 9, and Beatrice A., 7.
+> Frank L. Schaefer, 56, livestock buyer, 50 hours a week: 'Buys up live stock sells them to stock yards.' Frances C., 48, keeps house. With them are Joseph F., 20, a meat cutter, Mary E., 18, a mangle operator in a laundry, working 48 hours a week, Richard A., 17, Frederic C., 14, Shirley A., 12, Donald E., 10, Frances C., 9, and Beatrice A., 7.
+
+## US-CENSUS.19
+
+1920 United States census, Columbus, Ward 1, enumeration district 25, sheet 2B, Stewart Avenue, household of Fred J. Schaaf. Ancestry, collection 6061 (index entry). Read 15 Sep 2026.
+
+> Fred J. Schaaf, 25, and Anna, 24, with her brothers and sister: Frank Schaefer, 26, single, truck driver for a brick company; Arthur J., 28; and Casilda, 16.
+
+<https://www.ancestry.com/search/collections/6061/>
+
+## US-CENSUS.20
+
+1930 United States census, Columbus, Ward 3, enumeration district 25, sheet 2A, 757 Stewart Avenue, household of Frank L. Schaefer. Ancestry, collection 6224 (index entry). Read 15 Sep 2026.
+
+> Frank L. Schaefer, 37, meat buyer for a meat shop, working for wages, a veteran of the World War; Frances, 28; Joseph, under one year; and Elizabeth Basbagill, 72, mother-in-law. He was 35 when he married and she 26. Both can read and write. The house is owned and worth 5,000 dollars. They have no radio.
+
+<https://www.ancestry.com/search/collections/6224/>

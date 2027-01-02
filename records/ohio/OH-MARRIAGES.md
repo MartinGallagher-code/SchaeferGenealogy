@@ -3,7 +3,7 @@ code: OH-MARRIAGES
 title: Marriage records of Franklin County
 region: ohio
 kept_by: Probate Court, Franklin County, Ohio. On FamilySearch and Ancestry.
-entries: 12
+entries: 14
 ---
 
 # Marriage records of Franklin County
@@ -101,3 +101,19 @@ Ohio, county marriage records, Franklin County: 28 February 1952, film 002251845
 > Richard Schaefer, 19; his parents are Frank L. Schaefer and Frances Basbagill. Joseph Francis Schaefer, 23; his parents are Frank L. Schaefer and Frances Basbagill (spelled 'Francds Bisbagill').
 
 <https://www.ancestry.com/search/collections/61378/>
+
+## OH-MARRIAGES.13
+
+Franklin County, Ohio, Probate Court, marriage record, pp. 94-95, no. 84794, 10 and 11 July 1928, a second look at the priests' names. Ancestry, collection 61378, record 901847703. Read 11 Sep 2026.
+
+> The application of Frank L. Schaefer and Frances C. Basbagill says that the Rev. Edmund A. B[urkley] is expected to marry them; only the first letter of his surname is sure. The certificate is signed by an assistant pastor, Geo. F. Dresche[r].
+
+<https://www.ancestry.com/search/collections/61378/>
+
+## OH-MARRIAGES.14
+
+Franklin County, Ohio, Probate Court, marriage record vol. 59, p. 367, no. 34937, 25 November 1914. FamilySearch, 'Ohio, County Marriages, 1789-2016', image 576 of 697. Read 4 Nov 2026.
+
+> Anna M. Seberig, daughter of Joseph Seberig and Mary Basbagill, is married by Edmund A. Burkley of St. Mary's Church.
+
+<https://www.familysearch.org/ark:/61903/1:1:ZZBV-FX3Z>
