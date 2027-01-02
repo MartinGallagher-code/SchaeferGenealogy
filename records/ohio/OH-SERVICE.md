@@ -24,4 +24,4 @@ World War I draft registration card, Draft Board 1, Columbus, 1917-18, Arthur Jo
 
 Service after 1945: U.S. Veterans' Gravesites, Fort Custer National Cemetery, Augusta, Michigan, section P1, plot 230; and the Department of Veterans Affairs death file (BIRLS). Ancestry (index entries). Read 15 Sep 2026.
 
-> Mary Schaefer Randall, airman first class, United States Air Force, Korean War period; a veteran in her own right. Richard Arthur Schaefer, born 7 January 1933, died 11 June 1999; enlisted in the army on 3 January 1955, discharged on 19 December 1956.
+> Mary Elizabeth Schaefer, airman first class, United States Air Force, Korean War period; a veteran in her own right. Richard Arthur Schaefer, born 7 January 1933, died 11 June 1999; enlisted in the army on 3 January 1955, discharged on 19 December 1956.

@@ -28,7 +28,7 @@ Told in the family, written down 26 November 2026.
 
 ## FAMILY.4
 
-Notes of Raymond Gallagher (1934-1991) on Frank Schaefer, Frances Basbagill and the house on Stewart Avenue, about 1986; in the family.
+Notes of a son-in-law on Frank Schaefer, Frances Basbagill and the house on Stewart Avenue, about 1986; in the family.
 
 > Frank was a livestock buyer who drove to farms in central Ohio and to Washington Court House, London and Circleville, and bought and sold live and slaughter animals. He liked to play baseball and sang in the choir of St. Leo's church, before Corpus Christi. He bought the house from his brother and sisters, enlarged it and added a garage with the help of his brother-in-law Fritz. He was always cheerful, and at 91, in a rest home, he was happy and fully aware of the world around him. He and Frances had ten children, of whom eight grew up.
 

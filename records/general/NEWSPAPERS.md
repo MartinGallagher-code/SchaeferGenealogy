@@ -60,7 +60,7 @@ Obituary of Beatrice Ann Schaefer, The Columbus Dispatch, 27 June 2021. Read 26 
 
 Obituary of Frances (Schaefer) Tallarico, Maeder-Quint-Tiberi Funeral Home, Columbus, November 2026. Read 26 Nov 2026.
 
-> Born 14 September 1940 at Columbus, daughter of Frank and Frances (Basbagill) Schaefer; died on 17 November 2026, aged 86. St. Mary's High School, class of 1958. Her husbands, Charles Woodruff and Ralph Tallarico, had died before her. Brothers and sisters: Mary, Beatrice, Joseph, Richard, Fred, Donald, the infants Frank and Robert, and Shirley. Buried at St. Joseph Cemetery, Lockbourne.
+> Born 14 September 1940 at Columbus, daughter of Frank and Frances (Basbagill) Schaefer; died on 17 November 2026, aged 86. St. Mary's High School, class of 1958. Brothers and sisters: Mary, Beatrice, Joseph, Richard, Fred, Donald, the infants Frank and Robert, and Shirley. Buried at St. Joseph Cemetery, Lockbourne.
 
 <https://www.maederquinttiberi.com/obituaries/frances-tallarico>
 
@@ -74,4 +74,4 @@ Obituary index and funeral notice of Donald E. Schaefer, The Columbus Dispatch, 
 
 Funeral record of Joseph Francis Schaefer, Columbus, 2008. Ancestry, 'U.S., Cemetery and Funeral Home Collection' (index entry). Read 15 Sep 2026.
 
-> Parents Frank and Frances Schaefer. Brothers and sisters: Mary Elizabeth Randall, Shirley, Francie, Bea, Donald, Frankie, Bobbie, Fred and Dick.
+> Parents Frank and Frances Schaefer. Brothers and sisters: Mary Elizabeth, Shirley, Francie, Bea, Donald, Frankie, Bobbie, Fred and Dick.

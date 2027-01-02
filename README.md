@@ -38,7 +38,7 @@ Each document starts with a few lines of facts between two `---`. Below them is 
 
 Pages of church registers are not copied here, because the archives do not allow it. The links lead to the pages themselves. Matricula and the Moselle and Bohemian archives are free. Archion and Ancestry charge.
 
-No living person is described here, apart from the compiler, who is named, and one daughter of Frank and Frances, who is named with the year of her birth.
+The history ends with Frank and Frances and their children. The husbands and wives of the children are not named, nor is anyone after them. No living person is described here, apart from the compiler, who is named, and one daughter of Frank and Frances, who is named with the year of her birth.
 
 ## To change something
 

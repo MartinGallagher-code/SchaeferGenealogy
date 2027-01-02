@@ -98,6 +98,6 @@ Franklin County, Ohio, Probate Court, marriage record, pp. 52-53, no. 63110, 21 
 
 Ohio, county marriage records, Franklin County: 28 February 1952, film 002251845, and 18 July 1953, film 002251936. Ancestry, collection 61378 (index entries). Read 15 Sep 2026.
 
-> Richard Schaefer, 19, and Mary Ann Lott; his parents are Frank L. Schaefer and Frances Basbagill. Joseph Francis Schaefer, 23, and Patricia Ann Draudt; his parents are Frank L. Schaefer and Frances Basbagill (spelled 'Francds Bisbagill').
+> Richard Schaefer, 19; his parents are Frank L. Schaefer and Frances Basbagill. Joseph Francis Schaefer, 23; his parents are Frank L. Schaefer and Frances Basbagill (spelled 'Francds Bisbagill').
 
 <https://www.ancestry.com/search/collections/61378/>
